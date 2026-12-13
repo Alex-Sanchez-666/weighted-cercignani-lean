@@ -1,0 +1,1 @@
+PAPER_CHECK modules=720 constants=5204 theorem_constants=4003 axioms=[Quot.sound, propext, Classical.choice]

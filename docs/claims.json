@@ -1,0 +1,324 @@
+[
+  {
+    "tex": "main.tex",
+    "lines": [
+      94,
+      113
+    ],
+    "label": "main",
+    "sha256": "51ec023916d2e0c5410a4d7c0fc684d4211231784387c094bb0786093fd2969d",
+    "theorems": [
+      "sphereMain",
+      "spherePhysical",
+      "sphereExceptional",
+      "forcedOne",
+      "forcedThree",
+      "exceptionalCancellation",
+      "SphereWitness.schwartz"
+    ],
+    "definitions": [
+      "SphereWitness",
+      "SphereFailure",
+      "BothEnergies",
+      "FixedMoments",
+      "FixedWeightedEnergy",
+      "FirstOrder",
+      "entropy3",
+      "density"
+    ]
+  },
+  {
+    "tex": "main.tex",
+    "lines": [
+      154,
+      166
+    ],
+    "label": "range",
+    "sha256": "5e8f35e40b2d4e67389d9104359f8eb65e7e51be1fbeae4b0d06f5a6df18ebd1",
+    "theorems": [
+      "paperCompatibility",
+      "paperAllTargets",
+      "paperRange",
+      "closedShell"
+    ],
+    "definitions": [
+      "Realizes"
+    ]
+  },
+  {
+    "tex": "main.tex",
+    "lines": [
+      191,
+      202
+    ],
+    "label": "algebra",
+    "sha256": "0dba20907cb135406ebce8316e8732aa79915fb2b621f4e9b78fce4078bd1df3",
+    "theorems": [
+      "physical",
+      "algebra",
+      "exceptional",
+      "forcedOne",
+      "forcedThree"
+    ],
+    "definitions": [
+      "Relation"
+    ]
+  },
+  {
+    "tex": "main.tex",
+    "lines": [
+      265,
+      273
+    ],
+    "label": "estimate",
+    "sha256": "4291bcda0df58271b6f03e6af2247b157de40d7a91055b3f7b455d96cf60c29e",
+    "theorems": [
+      "paperEstimate",
+      "strictSphereQ",
+      "sphereDEq",
+      "sphereQEq"
+    ],
+    "definitions": [
+      "FiniteAngular",
+      "angularMoment",
+      "relativeMoment",
+      "allD",
+      "allQ"
+    ]
+  },
+  {
+    "tex": "main.tex",
+    "lines": [
+      317,
+      328
+    ],
+    "label": "criterion",
+    "sha256": "eea7b941f34efbb3af056e9806d7e585d103ede5a06fc5ce474b42f3547dded9",
+    "theorems": [
+      "paperVariation",
+      "paperFailure"
+    ],
+    "definitions": [
+      "RationalOn",
+      "tests",
+      "weighted3"
+    ]
+  },
+  {
+    "tex": "main.tex",
+    "lines": [
+      334,
+      336
+    ],
+    "label": "powcor",
+    "sha256": "cab58cac51ad71bbb1db15eceea44c3c7aac3e650031dd7a17cad318bb34fa61",
+    "theorems": [
+      "paperPower"
+    ],
+    "definitions": [
+      "powerW"
+    ]
+  },
+  {
+    "tex": "sharp.tex",
+    "lines": [
+      29,
+      36
+    ],
+    "label": "threshold",
+    "sha256": "15e73829202c42bffba4b70139cccaf56d913541c0fab82218265ac1690f47d4",
+    "theorems": [
+      "paperThreshold",
+      "paperProfiles",
+      "paperRadialFailure",
+      "paperProjection"
+    ],
+    "definitions": [
+      "PaperRegime",
+      "CutoffRegime",
+      "GrazingRegime",
+      "RatioClass",
+      "Physical",
+      "Projects",
+      "E",
+      "Phi"
+    ]
+  },
+  {
+    "tex": "sharp.tex",
+    "lines": [
+      113,
+      118
+    ],
+    "label": "classification",
+    "sha256": "553540f83998e6c2b229de232c5b97cf45066c2a1391282d4e88049fa880d048",
+    "theorems": [
+      "paperClassification",
+      "splitRaw"
+    ],
+    "definitions": [
+      "represented",
+      "profiles",
+      "Matches",
+      "raw"
+    ]
+  },
+  {
+    "tex": "hard-spheres.tex",
+    "lines": [
+      36,
+      49
+    ],
+    "label": "cloud",
+    "sha256": "33cc54aaa5f7f35b13dbfacc4c909414a73f771cbe7014f667b09eddbcc3416a",
+    "theorems": [
+      "gasProfileExists",
+      "paperGas",
+      "paperCloudExists",
+      "GasMild.unique",
+      "GasMild.impactLaw",
+      "CloudWindow.paperBudget",
+      "CloudWindow.hTheorem"
+    ],
+    "definitions": [
+      "GasProfile",
+      "PaperCloud",
+      "CloudWindow",
+      "GasMild",
+      "slowScore",
+      "fastScore",
+      "movingEntropy",
+      "gasBudget"
+    ]
+  },
+  {
+    "tex": "hard-spheres.tex",
+    "lines": [
+      93,
+      99
+    ],
+    "label": "particles",
+    "sha256": "4102889b1273d09929ef5d16c5ae0142ddecd29e29afcdba9c8661820ad3588e",
+    "theorems": [
+      "CloudWindow.powerMSE",
+      "PaperCloud.particles",
+      "CloudWindow.evolved",
+      "CloudWindow.physicalDensity"
+    ],
+    "definitions": [
+      "PhysicalPower",
+      "empiricalVelocity",
+      "fourReadings",
+      "diameterPower",
+      "windowAverage"
+    ]
+  },
+  {
+    "tex": "hard-spheres.tex",
+    "lines": [
+      120,
+      126
+    ],
+    "label": "test",
+    "sha256": "dd944d85013b04b0125747554c88827e18a63ba3f7851823d0adff6131646cf5",
+    "theorems": [
+      "movingSnapshotTesting",
+      "trajectoryTesting",
+      "movieSmall",
+      "CloudWindow.testingInformation",
+      "kineticInitialEq"
+    ],
+    "definitions": [
+      "bayes",
+      "risks",
+      "observedError",
+      "snapshotFlow",
+      "movie",
+      "normalCDF",
+      "kineticInitial"
+    ]
+  },
+  {
+    "tex": "information.tex",
+    "lines": [
+      14,
+      23
+    ],
+    "label": "defect",
+    "sha256": "4a648176a8cf775661be80c73e0db4a35245c1893e4523f72aa53cead5439e99",
+    "theorems": [
+      "PaperCloud.paperDefect",
+      "PaperCloud.fixedInformation",
+      "CloudWindow.unorderedInformation"
+    ],
+    "definitions": [
+      "snapshotCost",
+      "InformationBounds",
+      "informationRise",
+      "bridgeScale"
+    ]
+  },
+  {
+    "tex": "information.tex",
+    "lines": [
+      62,
+      68
+    ],
+    "label": "twoscores",
+    "sha256": "61165a2ec7bdfe1089db9e50baf919f91682aa270974e28c16799ce1271a3f09",
+    "theorems": [
+      "PaperCloud.uniformTwoScores",
+      "paperJoint"
+    ],
+    "definitions": [
+      "JointScale",
+      "compared",
+      "speedReading"
+    ]
+  },
+  {
+    "tex": "sampling.tex",
+    "lines": [
+      13,
+      25
+    ],
+    "label": "best",
+    "sha256": "f2c0363a02c0a925b85815f61779e4e559a3b8cab42486967a62ceefae9cade5",
+    "theorems": [
+      "PaperCloud.paperBest",
+      "CloudWindow.paperOptimizer",
+      "CloudWindow.initialPool",
+      "PaperCloud.bestLimit",
+      "CloudWindow.samplingBounds"
+    ],
+    "definitions": [
+      "SamplerProfile",
+      "optimalCost",
+      "unorderedRisk",
+      "InitialSamplingBounds",
+      "SamplingBounds",
+      "pooledTuple"
+    ]
+  },
+  {
+    "tex": "sampling.tex",
+    "lines": [
+      105,
+      111
+    ],
+    "label": "ordinary",
+    "sha256": "6ab95ee5feb2c78e97453b0d69b2720bbe1215d382b9b6d5d5884cf40f2f5703",
+    "theorems": [
+      "PaperCloud.ordinaryLimit",
+      "CloudWindow.samplingBounds"
+    ],
+    "definitions": [
+      "ordinaryLaw",
+      "draw",
+      "drawNormalized",
+      "eligible",
+      "eventTV",
+      "tupleCount"
+    ]
+  }
+]
