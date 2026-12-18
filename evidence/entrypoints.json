@@ -1,0 +1,801 @@
+{
+  "sublevel-power": [
+    {
+      "name": "P23081.V3.PrintedPolar.main",
+      "module": "PrintedPolar",
+      "line": 32
+    },
+    {
+      "name": "P23081.V3.PolarClass.same_order",
+      "module": "PolarClass",
+      "line": 24
+    },
+    {
+      "name": "P23081.Alignment.comparableCriterion",
+      "module": "ComparableCollisions",
+      "line": 58
+    }
+  ],
+  "exact": [
+    {
+      "name": "P23081.V3.Angular.exact",
+      "module": "AngularCriterion",
+      "line": 42
+    },
+    {
+      "name": "P23081.V3.Angular.strong",
+      "module": "StrongAngular",
+      "line": 21
+    },
+    {
+      "name": "P23081.Alignment.supportDefectExact",
+      "module": "AuthorAlgebra",
+      "line": 10
+    }
+  ],
+  "accumulate": [
+    {
+      "name": "P23081.V3.accumulation",
+      "module": "Accumulation",
+      "line": 66
+    }
+  ],
+  "expo": [
+    {
+      "name": "P23081.V3.Angular.expo",
+      "module": "ExponentialCriterion",
+      "line": 38
+    },
+    {
+      "name": "P23081.V3.PolarClass.expo_power",
+      "module": "PolarClass",
+      "line": 36
+    },
+    {
+      "name": "P23081.V3.border_gain",
+      "module": "TableProfiles",
+      "line": 40
+    },
+    {
+      "name": "P23081.Alignment.momentSquare",
+      "module": "MomentSquare",
+      "line": 87
+    },
+    {
+      "name": "P23081.Alignment.shellCost",
+      "module": "MomentSquare",
+      "line": 181
+    },
+    {
+      "name": "P23081.Alignment.invariantPositivePart",
+      "module": "AuthorAlgebra",
+      "line": 27
+    }
+  ],
+  "uniform": [
+    {
+      "name": "P23081.V3.uniform_lower",
+      "module": "PrintedUniform",
+      "line": 7
+    },
+    {
+      "name": "P23081.V3.landau_criterion",
+      "module": "LandauCriterion",
+      "line": 23
+    },
+    {
+      "name": "P23081.V3.LandRep.integral",
+      "module": "LandauValue",
+      "line": 29
+    },
+    {
+      "name": "P23081.V3.landau_inf",
+      "module": "LandauValue",
+      "line": 36
+    }
+  ],
+  "wp": [
+    {
+      "name": "P23081.V3.Window.wp",
+      "module": "WpCriteria",
+      "line": 10
+    },
+    {
+      "name": "P23081.V3.Window.strong",
+      "module": "WpCriteria",
+      "line": 18
+    },
+    {
+      "name": "P23081.V3.Window.symbol",
+      "module": "SymbolLaw",
+      "line": 22
+    }
+  ],
+  "coupled": [
+    {
+      "name": "P23081.V3.PrintedFloor.ordinary",
+      "module": "PrintedCoupled",
+      "line": 17
+    },
+    {
+      "name": "P23081.V3.PrintedFloor.exponential",
+      "module": "PrintedCoupled",
+      "line": 26
+    }
+  ],
+  "window-exp": [
+    {
+      "name": "P23081.V3.Window.wp_exp",
+      "module": "WpCriteria",
+      "line": 30
+    },
+    {
+      "name": "P23081.V3.Window.wp_exp_power",
+      "module": "WpCriteria",
+      "line": 39
+    }
+  ],
+  "main": [
+    {
+      "name": "P23081.V3.first_variations",
+      "module": "MainVariations",
+      "line": 54
+    },
+    {
+      "name": "P23081.V3.witness_form",
+      "module": "MainVariations",
+      "line": 19
+    },
+    {
+      "name": "P23081.V3.denominator_expansions",
+      "module": "DenominatorExpansion",
+      "line": 63
+    },
+    {
+      "name": "P23081.spherePhysical",
+      "module": "SphereMain",
+      "line": 56
+    }
+  ],
+  "range": [
+    {
+      "name": "P23081.paperCompatibility",
+      "module": "ReviewRange",
+      "line": 15
+    },
+    {
+      "name": "P23081.paperAllTargets",
+      "module": "ReviewRange",
+      "line": 35
+    }
+  ],
+  "algebra": [
+    {
+      "name": "P23081.physical",
+      "module": "Algebra",
+      "line": 24
+    },
+    {
+      "name": "P23081.algebra",
+      "module": "Algebra",
+      "line": 5
+    },
+    {
+      "name": "P23081.exceptional",
+      "module": "Algebra",
+      "line": 39
+    }
+  ],
+  "estimate": [
+    {
+      "name": "P23081.paperEstimate",
+      "module": "PaperEstimate",
+      "line": 8
+    },
+    {
+      "name": "P23081.strictSphereQ",
+      "module": "NonradialStrict",
+      "line": 38
+    },
+    {
+      "name": "P23081.V3.diss_folding",
+      "module": "FoldDissipation",
+      "line": 29
+    }
+  ],
+  "criterion": [
+    {
+      "name": "P23081.V3.annular_criterion",
+      "module": "ShellIntegrable",
+      "line": 26
+    },
+    {
+      "name": "P23081.paperVariation",
+      "module": "ReviewVariation",
+      "line": 7
+    },
+    {
+      "name": "P23081.paperFailure",
+      "module": "ReviewVariation",
+      "line": 35
+    }
+  ],
+  "powcor": [
+    {
+      "name": "P23081.paperPower",
+      "module": "ReviewVariation",
+      "line": 27
+    }
+  ],
+  "threshold": [
+    {
+      "name": "P23081.V3.SharpLaw.unconstrained",
+      "module": "BareThresholds",
+      "line": 20
+    },
+    {
+      "name": "P23081.V3.SharpLaw.moment_threshold",
+      "module": "MomentClassification",
+      "line": 28
+    },
+    {
+      "name": "P23081.V3.SharpLaw.sharp_radial",
+      "module": "SharpThreshold",
+      "line": 26
+    }
+  ],
+  "linear-tail": [
+    {
+      "name": "P23081.V3.SharpLaw.linear_tail",
+      "module": "LinearTailTheorem",
+      "line": 37
+    }
+  ],
+  "angular-tail": [
+    {
+      "name": "P23081.V3.Angular.capped_from_one",
+      "module": "FromOne",
+      "line": 36
+    },
+    {
+      "name": "P23081.V3.Angular.moments_from_one",
+      "module": "FromOne",
+      "line": 42
+    }
+  ],
+  "classification": [
+    {
+      "name": "P23081.V3.SharpLaw.moment_classification",
+      "module": "MomentClassification",
+      "line": 35
+    },
+    {
+      "name": "P23081.V3.physical_matches",
+      "module": "MassEnergyProfiles",
+      "line": 47
+    },
+    {
+      "name": "P23081.V3.change_field_int",
+      "module": "RadialMoments",
+      "line": 19
+    },
+    {
+      "name": "P23081.Alignment.powerSplit",
+      "module": "FiniteWeightedSplit",
+      "line": 33
+    }
+  ],
+  "shell": [
+    {
+      "name": "P23081.V3.Angular.shell",
+      "module": "EnergyThreshold",
+      "line": 30
+    },
+    {
+      "name": "P23081.V3.AngularFamily.shell",
+      "module": "EnergyThreshold",
+      "line": 35
+    },
+    {
+      "name": "P23081.V3.sup_energy_fin",
+      "module": "EnergySup",
+      "line": 29
+    }
+  ],
+  "wp-energy": [
+    {
+      "name": "P23081.V3.Window.wp_energy",
+      "module": "WpEnergy",
+      "line": 10
+    }
+  ],
+  "cloud": [
+    {
+      "name": "P23081.V3.paper_family",
+      "module": "CloudFamily",
+      "line": 32
+    },
+    {
+      "name": "P23081.V3.common_family",
+      "module": "CloudFamily",
+      "line": 20
+    },
+    {
+      "name": "P23081.V3.cloud",
+      "module": "CloudStatement",
+      "line": 16
+    },
+    {
+      "name": "P23081.GasMild.unique",
+      "module": "GasMild",
+      "line": 40
+    }
+  ],
+  "particles": [
+    {
+      "name": "P23081.V3.SelectedCloud.readings",
+      "module": "CloudFamily",
+      "line": 47
+    },
+    {
+      "name": "P23081.PaperCloud.particles",
+      "module": "CommonWindow",
+      "line": 8
+    },
+    {
+      "name": "P23081.CloudWindow.evolved",
+      "module": "EvolvePath",
+      "line": 43
+    }
+  ],
+  "test": [
+    {
+      "name": "P23081.movingSnapshotTesting",
+      "module": "PhysicalTesting",
+      "line": 5
+    },
+    {
+      "name": "P23081.trajectoryTesting",
+      "module": "WholeTrajectory",
+      "line": 30
+    },
+    {
+      "name": "P23081.movieSmall",
+      "module": "WholeTrajectory",
+      "line": 43
+    }
+  ],
+  "defect": [
+    {
+      "name": "P23081.V3.SelectedCloud.defect",
+      "module": "ObservedCost",
+      "line": 27
+    },
+    {
+      "name": "P23081.V3.SelectedCloud.defect_limit",
+      "module": "ObservedCost",
+      "line": 41
+    },
+    {
+      "name": "P23081.CloudWindow.unorderedInformation",
+      "module": "UnorderedInformation",
+      "line": 9
+    }
+  ],
+  "twoscores": [
+    {
+      "name": "P23081.V3.SelectedCloud.twoscores",
+      "module": "ObservedScores",
+      "line": 10
+    },
+    {
+      "name": "P23081.PaperCloud.uniformTwoScores",
+      "module": "ReviewUniform",
+      "line": 8
+    }
+  ],
+  "best": [
+    {
+      "name": "P23081.V3.SelectedCloud.best",
+      "module": "ObservedSamples",
+      "line": 12
+    },
+    {
+      "name": "P23081.V3.SelectedCloud.optimizer",
+      "module": "ObservedSamples",
+      "line": 40
+    },
+    {
+      "name": "P23081.CloudWindow.initialPool",
+      "module": "ReviewBest",
+      "line": 12
+    }
+  ],
+  "ordinary": [
+    {
+      "name": "P23081.V3.uniform_ordinary",
+      "module": "UniformSampling",
+      "line": 50
+    },
+    {
+      "name": "P23081.V3.SelectedCloud.best",
+      "module": "ObservedSamples",
+      "line": 12
+    },
+    {
+      "name": "P23081.V3.ordinary_optimum",
+      "module": "DrawOptimizer",
+      "line": 21
+    }
+  ],
+  "conventions": [
+    {
+      "name": "P23081.V3.gas_iff_original",
+      "module": "GasEquiv",
+      "line": 15
+    },
+    {
+      "name": "P23081.V3.Gas.signed_info",
+      "module": "EntropyConvention",
+      "line": 25
+    },
+    {
+      "name": "P23081.V3.controls_representatives",
+      "module": "GasRepresentatives",
+      "line": 47
+    }
+  ],
+  "orders": [
+    {
+      "name": "P23081.V3.PolarClass.strong_order",
+      "module": "StrongOrder",
+      "line": 12
+    },
+    {
+      "name": "P23081.V3.strong_order_soft",
+      "module": "StrongOrder",
+      "line": 22
+    },
+    {
+      "name": "P23081.V3.Angular.spheres",
+      "module": "StrongOrder",
+      "line": 30
+    }
+  ],
+  "compact": [
+    {
+      "name": "P23081.V3.Angular.fixed_gap",
+      "module": "AngularGap",
+      "line": 55
+    },
+    {
+      "name": "P23081.V3.compact_density",
+      "module": "InvariantLimit",
+      "line": 38
+    },
+    {
+      "name": "P23081.V3.compact_variation",
+      "module": "VariationLimit",
+      "line": 41
+    },
+    {
+      "name": "P23081.V3.Angular.zero_limit",
+      "module": "ZeroDissipation",
+      "line": 10
+    },
+    {
+      "name": "P23081.V3.HasBand.spikes",
+      "module": "SpikeBound",
+      "line": 32
+    }
+  ],
+  "temperatures": [
+    {
+      "name": "P23081.V3.HeatAngular.two_temperature",
+      "module": "HeatDissipation",
+      "line": 11
+    },
+    {
+      "name": "P23081.V3.HeatPath.in_class",
+      "module": "HeatSublevel",
+      "line": 42
+    },
+    {
+      "name": "P23081.V3.PolarClass.heat_witnesses",
+      "module": "HeatWitnesses",
+      "line": 19
+    }
+  ],
+  "radial-law": [
+    {
+      "name": "P23081.V3.RadialFactor.exact",
+      "module": "RadialCriterion",
+      "line": 10
+    },
+    {
+      "name": "P23081.V3.RadialFactor.power_law",
+      "module": "RadialCriterion",
+      "line": 16
+    }
+  ],
+  "decay": [
+    {
+      "name": "P23081.V3.Controls.relaxation",
+      "module": "Relaxation",
+      "line": 11
+    },
+    {
+      "name": "P23081.V3.Angular.relaxation",
+      "module": "Relaxation",
+      "line": 29
+    },
+    {
+      "name": "P23081.Alignment.decayFromSublevel",
+      "module": "InitialEntropy",
+      "line": 11
+    },
+    {
+      "name": "P23081.Alignment.zeroInitial",
+      "module": "InitialEntropy",
+      "line": 26
+    }
+  ],
+  "counts": [
+    {
+      "name": "P23081.V3.Angular.cumulative",
+      "module": "CutComparison",
+      "line": 10
+    },
+    {
+      "name": "P23081.V3.Angular.cut_double",
+      "module": "CutRecurrence",
+      "line": 25
+    },
+    {
+      "name": "P23081.V3.Angular.table",
+      "module": "TableProfiles",
+      "line": 29
+    }
+  ],
+  "border": [
+    {
+      "name": "P23081.V3.NearLog.border_count",
+      "module": "BorderCount",
+      "line": 9
+    },
+    {
+      "name": "P23081.V3.NearLog.strong_border",
+      "module": "LogQuadratic",
+      "line": 35
+    }
+  ],
+  "created": [
+    {
+      "name": "P23081.V3.PolarClass.rate_of_creation",
+      "module": "CreatedRate",
+      "line": 12
+    },
+    {
+      "name": "P23081.V3.dilate_moment",
+      "module": "EnergyUnits",
+      "line": 27
+    }
+  ],
+  "diffusion": [
+    {
+      "name": "P23081.V3.grazing_mass",
+      "module": "GrazingMass",
+      "line": 19
+    },
+    {
+      "name": "P23081.V3.landau_belts",
+      "module": "UniformGrazing",
+      "line": 19
+    },
+    {
+      "name": "P23081.V3.landau_trial",
+      "module": "LandauTrial",
+      "line": 10
+    }
+  ],
+  "windows": [
+    {
+      "name": "P23081.V3.Window.transitions",
+      "module": "WindowTransition",
+      "line": 10
+    },
+    {
+      "name": "P23081.V3.Window.singular_step",
+      "module": "WindowTransition",
+      "line": 17
+    },
+    {
+      "name": "P23081.V3.Window.two_example",
+      "module": "WindowExamples",
+      "line": 10
+    }
+  ],
+  "peaks": [
+    {
+      "name": "P23081.V3.peak_profiles",
+      "module": "PeakProfiles",
+      "line": 23
+    },
+    {
+      "name": "P23081.V3.peak_limits",
+      "module": "PeakLimits",
+      "line": 7
+    },
+    {
+      "name": "P23081.V3.no_inward_both",
+      "module": "NoInward",
+      "line": 24
+    }
+  ],
+  "signs": [
+    {
+      "name": "P23081.weightedIdentity",
+      "module": "WeightedIdentity",
+      "line": 8
+    },
+    {
+      "name": "P23081.Family.weightedSigns",
+      "module": "WeightedSigns",
+      "line": 21
+    },
+    {
+      "name": "P23081.V3.second_order",
+      "module": "DenominatorExpansion",
+      "line": 35
+    },
+    {
+      "name": "P23081.Alignment.finiteSplit",
+      "module": "FiniteWeightedSplit",
+      "line": 10
+    },
+    {
+      "name": "P23081.Alignment.compensatedForm",
+      "module": "FiniteWeightedSplit",
+      "line": 28
+    },
+    {
+      "name": "P23081.Alignment.powerSplit",
+      "module": "FiniteWeightedSplit",
+      "line": 33
+    },
+    {
+      "name": "P23081.Alignment.entropyIdentity",
+      "module": "ArbitraryWeight",
+      "line": 9
+    },
+    {
+      "name": "P23081.Alignment.fixedBoth",
+      "module": "ArbitraryWeight",
+      "line": 41
+    }
+  ],
+  "fold": [
+    {
+      "name": "P23081.V3.diss_folding",
+      "module": "FoldDissipation",
+      "line": 29
+    },
+    {
+      "name": "P23081.V3.sphereQ_agrees",
+      "module": "FormConvention",
+      "line": 41
+    },
+    {
+      "name": "P23081.V3.kernel_angular",
+      "module": "FoldMoment",
+      "line": 33
+    }
+  ],
+  "near-gaussian": [
+    {
+      "name": "P23081.V3.Capped.equivalent",
+      "module": "CappedEntropy",
+      "line": 27
+    },
+    {
+      "name": "P23081.V3.NearLog.debye_tail",
+      "module": "DebyeCriterion",
+      "line": 26
+    }
+  ],
+  "energy-examples": [
+    {
+      "name": "P23081.V3.Angular.instant",
+      "module": "InstantEnergy",
+      "line": 15
+    },
+    {
+      "name": "P23081.V3.Angular.finite_energy",
+      "module": "ShellExamples",
+      "line": 12
+    },
+    {
+      "name": "P23081.V3.PowerAngular.border_energy",
+      "module": "ShellExamples",
+      "line": 20
+    },
+    {
+      "name": "P23081.V3.landau_shell",
+      "module": "LandauShell",
+      "line": 47
+    }
+  ],
+  "inverse-powers": [
+    {
+      "name": "P23081.V3.inverse_exponents",
+      "module": "CriticalOrders",
+      "line": 16
+    },
+    {
+      "name": "P23081.V3.inverse_strong",
+      "module": "InverseGas",
+      "line": 25
+    },
+    {
+      "name": "P23081.V3.inverse_capped_three",
+      "module": "InverseGas",
+      "line": 33
+    }
+  ],
+  "cloud-model": [
+    {
+      "name": "P23081.V3.cloud_int",
+      "module": "CloudDissipation",
+      "line": 13
+    },
+    {
+      "name": "P23081.V3.cloud_budget",
+      "module": "CloudDissipation",
+      "line": 39
+    },
+    {
+      "name": "P23081.CloudWindow.paperBudget",
+      "module": "ReviewSampler",
+      "line": 30
+    },
+    {
+      "name": "P23081.GasMild.weightedRelative",
+      "module": "GasRemainder",
+      "line": 44
+    }
+  ],
+  "information": [
+    {
+      "name": "P23081.kineticCubic",
+      "module": "InformationExpansion",
+      "line": 20
+    },
+    {
+      "name": "P23081.cloudCubic",
+      "module": "InformationExpansion",
+      "line": 38
+    },
+    {
+      "name": "P23081.CloudWindow.testingInformation",
+      "module": "ReviewTesting",
+      "line": 7
+    }
+  ],
+  "limits": [
+    {
+      "name": "P23081.V3.sampling_limits",
+      "module": "SampleLimits",
+      "line": 12
+    },
+    {
+      "name": "P23081.PaperCloud.bestLimit",
+      "module": "ReviewLimits",
+      "line": 7
+    },
+    {
+      "name": "P23081.V3.SelectedCloud.defect_limit",
+      "module": "ObservedCost",
+      "line": 41
+    }
+  ]
+}

@@ -1,0 +1,230 @@
+[
+  [
+    "The critical line and all power weights",
+    "The comparison of kernels may hold almost everywhere on the folded collision space. Both cutoff and logarithmic divergence are allowed at ν = 0."
+  ],
+  [
+    "Exact angular criterion",
+    "The angular second moment is finite and strictly positive. The cold and fast balls impose separate conditions on K(R)/R²."
+  ],
+  [
+    "Accumulation of small deflections",
+    "One transition law works for every test function. The reversibility is a statement about the joint measure."
+  ],
+  [
+    "Sharp weight under an exponential moment",
+    "The cap exceeds the Maxwellian value and a < 1/2 at η = 2. The supplementary square bound is pointwise."
+  ],
+  [
+    "Uniform bounds up to diffusion",
+    "Constants are chosen jointly on the stated parameter range. The diffusion endpoint uses weak derivatives."
+  ],
+  [
+    "Shrinking angular range",
+    "Fix p before choosing the constants. The proof uses the next criterion."
+  ],
+  [
+    "Speed-dependent angular laws",
+    "Use dyadic comparability of the two angular integrals in the relevant case, without assuming monotonicity of the kernel."
+  ],
+  [
+    "A shrinking window with an exponential moment",
+    "Two competing angular scales enter the threshold."
+  ],
+  [
+    "First variations of both logarithms",
+    "One direction satisfies both weighted-energy constraints. The unweighted case and exceptional relations are retained."
+  ],
+  [
+    "Realizing a finite list of moments",
+    "The closed annulus includes the endpoints. Linear relations constrain the allowable targets."
+  ],
+  [
+    "Relations between the power weights",
+    "The cases κ = 0, 1, 2, 3 are distinguished."
+  ],
+  [
+    "Dissipation expansion",
+    "Strict positivity requires a nonzero perturbation and positive angular moment."
+  ],
+  [
+    "Vanishing of the first variation",
+    "The rational relation is tested on an open annulus. Failure gives a moment-preserving direction."
+  ],
+  [
+    "Nonconstant powers",
+    "The statement excludes q = 0."
+  ],
+  [
+    "Sharp weight under comparison with M",
+    "Extra constraints are finite. The support of the perturbation may move with R."
+  ],
+  [
+    "Projection onto collision invariants",
+    "The comparison constant is independent of the projected function."
+  ],
+  [
+    "A Gaussian upper bound alone",
+    "Dimension three. The density may vanish."
+  ],
+  [
+    "Classification without compensation",
+    "Membership in the span of the prescribed moments and the exponent bound are separate requirements."
+  ],
+  [
+    "Energy outside a speed range",
+    "The supremum runs over states under common entropy and production caps. It may use different states at different radii."
+  ],
+  [
+    "Energy and the angular window",
+    "Both caps are fixed and strictly positive."
+  ],
+  [
+    "Two speed measurements in a hard-sphere cloud",
+    "Uniqueness concerns the specified Gaussian ball. Time and constants are common to the family."
+  ],
+  [
+    "Particle measurements and averages",
+    "The joint event concerns a prescribed time and two time averages. The mean-square estimate is uniform in time. See the literature note."
+  ],
+  [
+    "Optimal error for observing a trajectory",
+    "Equal priors. A complete trajectory contains its initial condition. The microscopic flow is reversible almost surely."
+  ],
+  [
+    "Information of an unlabelled cloud",
+    "The reference count is Poisson and the cost is scaled by δ². The limiting increment fixes a small positive perturbation."
+  ],
+  [
+    "Information from two speed scores",
+    "The joint limit retains the logarithmic factor in the smallness condition."
+  ],
+  [
+    "Optimal independent sampling of a cloud",
+    "Keep the actual count law. The optimum uses the pooled marginal and the cost is per expected particle. See the literature note."
+  ],
+  [
+    "Ordinary sampling without replacement",
+    "Condition on N ≥ s first. The optimal product uses the ordinary one-label marginal, which need not equal the pooled marginal."
+  ],
+  [
+    "Measurable representatives and compensation",
+    "Changing a density on a null set preserves the relevant integrals.",
+    "§1.1",
+    "29-35"
+  ],
+  [
+    "Moment threshold and hard spheres",
+    "The predicted order can exceed two. In that case no allowed order reaches the threshold.",
+    "§§1.3–1.4",
+    "63-70,89-89"
+  ],
+  [
+    "Compactness and quantitative stability",
+    "The square-root estimate, compactness, linearized limit and density spikes have separate roles.",
+    "§2",
+    "1-203"
+  ],
+  [
+    "Two temperature tests",
+    "A cold core obstructs the inequality. A fast shell bounds the power of the weight.",
+    "§§3.1–3.3",
+    "1-66"
+  ],
+  [
+    "Other radial factors",
+    "Retain local integrability at zero, a lower bound on compact annuli and power comparison at infinity.",
+    "§3.4",
+    "69-70"
+  ],
+  [
+    "Exponential decay along a given trajectory",
+    "Assume conservation, absolutely continuous entropy and the entropy inequality. General existence is outside this implication.",
+    "§3.4",
+    "72-74"
+  ],
+  [
+    "Angular integrals and logarithmic corrections",
+    "The two angular counts can have different orders.",
+    "§4.1",
+    "9-23,39-62,68-68"
+  ],
+  [
+    "A borderline singularity",
+    "For the displayed logarithmically softened inverse cube the strong threshold is strict.",
+    "§4.1",
+    "3-7,63-66"
+  ],
+  [
+    "Decay after moment production",
+    "Use the quoted moment bounds at positive times and the corresponding change of variables. See the literature note.",
+    "§5.4",
+    "166-172"
+  ],
+  [
+    "Grazing and Landau estimates",
+    "The passage to weak derivatives is away from the diagonal. The converse uses translated Gaussians.",
+    "§6",
+    "6-18,33-115"
+  ],
+  [
+    "Displacements and the window transition",
+    "Both the kinetic factor and the angular support vary with speed.",
+    "§7",
+    "1-25,37-63,167-176"
+  ],
+  [
+    "Dips between speed shells",
+    "Dyadic comparability alone does not guarantee the indicated inward comparison.",
+    "§7, last example",
+    "178-196"
+  ],
+  [
+    "Signed logarithms and variations",
+    "The entropy difference can also contain a weighted mass term. The splitting identities include their integrability conditions.",
+    "§8",
+    "30-35,74-76,161-168,265-273"
+  ],
+  [
+    "Folding the collision sphere",
+    "The two hemispheres and the factor in the dissipation are kept in the comparison.",
+    "§8",
+    "37-50,169-187,198-224"
+  ],
+  [
+    "Upper envelope and logarithmic weights",
+    "Square-root distance and compensated entropy are comparable under the upper bound. Zeros are allowed.",
+    "§9",
+    "65-75,118-134"
+  ],
+  [
+    "Energy tails and diffusion",
+    "A time-integrated estimate assumes the indicated trajectory and entropy inequality. The lower examples concern single states.",
+    "§10",
+    "43-58,86-89"
+  ],
+  [
+    "Inverse-power potentials",
+    "The relation between a potential and the scattering exponents is a physical input. The stated thresholds follow by substitution.",
+    "§10",
+    "60-69"
+  ],
+  [
+    "Collision law for the cloud",
+    "Includes normalization, local moments and entropy balance for the constructed family.",
+    "Appendix A",
+    "3-35,53-98"
+  ],
+  [
+    "Testing and information",
+    "The time argument uses the law of the microscopic flow. Information about a complete cloud has a different normalization from an ordinary sample.",
+    "Appendices A–B",
+    "1-74"
+  ],
+  [
+    "Small samples versus the entire cloud",
+    "The sample size and time may vary with diameter. A positive full-cloud increment is asserted for fixed small ε at time T.",
+    "Appendix C",
+    "104-107,187-190"
+  ]
+]

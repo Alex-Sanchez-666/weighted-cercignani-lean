@@ -1,0 +1,931 @@
+[
+ {
+  "label": "sublevel-power",
+  "title": "熵上限下的临界线与最优幂权",
+  "proofs": [
+   "PrintedPolar.main",
+   "PrintedPolar.polar",
+   "angular_of_cutoff",
+   "angular_of_power",
+   "PolarClass.sublevel_power",
+   "PolarClass.same_order",
+   "PolarClass.heat_witnesses"
+  ],
+  "definitions": [
+   "PrintedPolar",
+   "polarWeight",
+   "nearBound",
+   "PolarClass",
+   "PowerAngular",
+   "Angular",
+   "beta",
+   "product",
+   "sameOrder",
+   "Gas",
+   "Controls",
+   "entropy",
+   "diss",
+   "jump",
+   "bracket"
+  ],
+  "note": "先把截断角密度或零点附近的幂次上下界转为有限正二阶角矩。截断和对数发散都允许 ν = 0。对每个实数 q，固定 H₀ 后在整个气体类上取同一个正常数。换成与原核双边可比的可测核时，充要条件保持不变。"
+ },
+ {
+  "label": "exact",
+  "title": "一般角核的充要条件",
+  "proofs": [
+   "angular_of_secondMass",
+   "Angular.exact",
+   "Angular.strong",
+   "ratio_iff",
+   "single_scale"
+  ],
+  "definitions": [
+   "secondMass",
+   "K",
+   "H",
+   "J",
+   "A",
+   "positiveRatio",
+   "Profile",
+   "Radial",
+   "Below",
+   "quotientCost"
+  ],
+  "note": "角核只需有限且严格正的二阶角矩。正的实值积分在 Lean 的约定下已保证可积。先检验 K(s)/s² 的下极限，再比较给定权。取常数权后只剩第一项。"
+ },
+ {
+  "label": "accumulate",
+  "title": "小偏转如何累积",
+  "proofs": [
+   "accumulation",
+   "Angular.accumulate",
+   "AngularFamily.marginals"
+  ],
+  "definitions": [
+   "advance",
+   "inc",
+   "surf",
+   "surfPair",
+   "foldB"
+  ],
+  "note": "同一个概率核对所有实值可测代表成立，因而覆盖球面 L²。支撑以概率一表述，交换两个角变量保持联合测度。常数先于 L、r 和测试函数选取。"
+ },
+ {
+  "label": "expo",
+  "title": "指数矩带来的精确增益",
+  "proofs": [
+   "Angular.expo",
+   "PolarClass.expo_power",
+   "CountLaw.gain_index",
+   "border_gain",
+   "gaussian_gain",
+   "Angular.cutoff_order_one"
+  ],
+  "definitions": [
+   "gain",
+   "expGas",
+   "moment"
+  ],
+  "note": "保留严格高于 Maxwellian 值的矩上界。η = 2 时要求 a < 1/2。β 与 1/θ 同阶且 η < 2 时单列对数增益，η = 2 时所有允许角核的增益都与 R^γ 同阶。"
+ },
+ {
+  "label": "uniform",
+  "title": "掠射碰撞与 Landau 端点的一致估计",
+  "proofs": [
+   "uniform_lower",
+   "uniform",
+   "landau_criterion",
+   "critical_grazing",
+   "LandRep.integral",
+   "landau_inf",
+   "PositiveC1.landau_formula",
+   "grazing_mass"
+  ],
+  "definitions": [
+   "LandRep",
+   "generator",
+   "grazingLaw",
+   "grazingD",
+   "landau",
+   "upperCost",
+   "LandauControls"
+  ],
+  "note": "先给定 d、H₀、Γ、ν₀，再选正实常数，同时控制所有满足临界线的 γ、ν、δ。ν = 2 使用弱旋转导数定义。若不存在有限能量代表，耗散取无穷。另证固定 γ 时的 Landau 充要条件。"
+ },
+ {
+  "label": "wp",
+  "title": "角窗随速度收缩时的临界指数",
+  "proofs": [
+   "Window.wp",
+   "Window.strong",
+   "Window.high_speed",
+   "Window.grazing",
+   "Window.symbol"
+  ],
+  "definitions": [
+   "Window",
+   "windowB",
+   "wpCritical",
+   "windowWeight"
+  ],
+  "note": "从角窗的定义与支撑限制导出积分代价。强不等式取常数权，一般权还必须满足无穷远的上界。固定 p 后再选择估计常数。"
+ },
+ {
+  "label": "coupled",
+  "title": "角核依赖相对速度时的两个判据",
+  "proofs": [
+   "PrintedFloor.ordinary",
+   "PrintedFloor.exponential",
+   "PrintedFloor.floor",
+   "fromPolar_meas",
+   "fromPolar_eq",
+   "AngularFloor.ordinary",
+   "AngularFloor.exponential"
+  ],
+  "definitions": [
+   "PrintedFloor",
+   "DyadComparable",
+   "AngularFloor",
+   "AngularFamily",
+   "SecondBound",
+   "coupled",
+   "rawA",
+   "rawK",
+   "rawQ",
+   "momentCost"
+  ],
+  "note": "共同下界位于离开零角的正测度集合，二阶角矩有统一上界。两行分别只假设各自的两个积分代价在二倍区间上可比。其正性和可测性已由角核假设推出。成本函数只在 R ≥ 1 参与比较。"
+ },
+ {
+  "label": "window-exp",
+  "title": "角窗与指数矩的共同作用",
+  "proofs": [
+   "Window.wp_exp",
+   "Window.wp_exp_power",
+   "Window.order_one"
+  ],
+  "definitions": [
+   "wpIndex"
+  ],
+  "note": "同时保留 2 − η 和 (2 − ν) max(1 − η/2,p) 两个尺度，取较小者。权的比较允许一般径向权，幂权形式另列。"
+ },
+ {
+  "label": "main",
+  "title": "两个未补偿权的第一变分",
+  "proofs": [
+   "denominator_expansions",
+   "first_variations",
+   "witness_form",
+   "witness_nonzero",
+   "witness_sobolev",
+   "witness_moments",
+   "@spherePhysical",
+   "@SphereWitness.schwartz",
+   "@sphereExceptional"
+  ],
+  "definitions": [
+   "@c₃",
+   "@c₄",
+   "@SphereWitness",
+   "@BothEnergies",
+   "@FixedMoments",
+   "@FixedWeightedEnergy",
+   "@FirstOrder",
+   "@entropy3",
+   "@density",
+   "sphereLaw",
+   "SecondOrder"
+  ],
+  "note": "同一个非零径向扰动同时满足两项加权能量约束。展开系数按 κ 分类，耗散的二次主项有限且严格正，余项为三阶。仅保留物理矩时另用 spherePhysical。"
+ },
+ {
+  "label": "range",
+  "title": "闭环带上有限个矩的可实现性",
+  "proofs": [
+   "@paperCompatibility",
+   "@paperAllTargets",
+   "@paperRange",
+   "@closedShell"
+  ],
+  "definitions": [
+   "@Realizes",
+   "@Relation"
+  ],
+  "note": "检验给定目标向量是否消去所有模约束空间的关系，并单独列出任意目标均可实现的条件。支集可以触及闭环带的端点。"
+ },
+ {
+  "label": "algebra",
+  "title": "幂权的线性关系与四个例外",
+  "proofs": [
+   "@physical",
+   "@algebra",
+   "@exceptional",
+   "@forcedOne",
+   "@forcedThree",
+   "@exceptionalCancellation"
+  ],
+  "definitions": [
+   "@Relation",
+   "@c₃",
+   "@c₄"
+  ],
+  "note": "物理矩和额外加权能量对应两个不同的约束空间。κ 为 0、1、2、3 时分别处理关系，特别保留 κ 为 1、3 时两个系数之间的限制。"
+ },
+ {
+  "label": "estimate",
+  "title": "小扰动的二次型与三阶余项",
+  "proofs": [
+   "@paperEstimate",
+   "@strictSphereQ",
+   "@sphereDEq",
+   "@sphereQEq",
+   "sphereQ_agrees",
+   "diss_folding"
+  ],
+  "definitions": [
+   "@FiniteAngular",
+   "@angularMoment",
+   "@relativeMoment",
+   "@allD",
+   "@allQ",
+   "linearForm"
+  ],
+  "note": "把三维全角球面积分与前半球折叠表示相连。上界使用 9/4 和梯度界。严格正性另外要求角矩为正且扰动非零。"
+ },
+ {
+  "label": "criterion",
+  "title": "第一变分消失的有理函数判据",
+  "proofs": [
+   "annular_criterion",
+   "@paperVariation",
+   "@paperFailure"
+  ],
+  "definitions": [
+   "@RationalOn",
+   "@tests",
+   "@weighted3"
+  ],
+  "note": "按本节约定在闭环带附近取光滑权，在开环带上为正。用实际一元导数刻画变分为零。条件失败时构造保矩族，并沿正方向 ε 趋于零取比值极限。"
+ },
+ {
+  "label": "powcor",
+  "title": "所有非零幂权都违反有理函数条件",
+  "proofs": [
+   "@paperPower"
+  ],
+  "definitions": [
+   "@powerW",
+   "@RationalOn"
+  ],
+  "note": "量词覆盖每个正内径、有限外径的非空开环带以及所有非零实指数。常数权 q = 0 排除在外。"
+ },
+ {
+  "label": "threshold",
+  "title": "双边密度比约束下的最优幂与对数权",
+  "proofs": [
+   "PrintedPolar.sharp",
+   "SharpLaw.unconstrained",
+   "SharpLaw.moment_threshold",
+   "SharpLaw.sharp_radial",
+   "SharpLaw.threshold",
+   "exact_moments"
+  ],
+  "definitions": [
+   "SharpLaw",
+   "logWeight",
+   "sandwich",
+   "momentRatios",
+   "MomentProfiles",
+   "SatisfiesMoments",
+   "Capped",
+   "radialTests",
+   "@RatioClass",
+   "@Physical"
+  ],
+  "note": "无额外矩与任意有限组额外矩分别给出。指数相等时检验对数阶，只有 ν = 0 的对数发散角核给 j = 1。必要性可限制在光滑、紧支撑的径向扰动上，各扰动的支集允许变化。"
+ },
+ {
+  "label": "linear-tail",
+  "title": "投影掉碰撞不变量后的线性估计",
+  "proofs": [
+   "SharpLaw.linear_tail",
+   "Angular.spectral"
+  ],
+  "definitions": [
+   "@Projects",
+   "@mode",
+   "GaussianL2",
+   "normMW",
+   "linearForm"
+  ],
+  "note": "使用高斯 L² 的可测代表，证明向碰撞不变量空间的正交投影存在且唯一。加权积分以扩展实数表述，覆盖原文假设加权平方可积的情形。常数与被投影函数无关。"
+ },
+ {
+  "label": "angular-tail",
+  "title": "允许密度为零时的最优权",
+  "proofs": [
+   "Angular.capped_from_one",
+   "Angular.moments_from_one",
+   "Angular.capped_criterion",
+   "Angular.capped_moments",
+   "Angular.angular_tail",
+   "Radial.from_one"
+  ],
+  "definitions": [
+   "Capped",
+   "NormalGas",
+   "momentRatios",
+   "A"
+  ],
+  "note": "只保留 Maxwellian 倍数上界，允许零值。分别处理有、无额外矩两种类。权的比较直接从半径 1 开始，已用二倍区间可比性和局部有界性补上有限区间。"
+ },
+ {
+  "label": "classification",
+  "title": "未补偿权的完整分类",
+  "proofs": [
+   "SharpLaw.moment_classification",
+   "SharpLaw.classification",
+   "physical_matches",
+   "change_field_int",
+   "RawLog.split"
+  ],
+  "definitions": [
+   "@represented",
+   "@profiles",
+   "@Matches",
+   "massEnergy",
+   "changeField",
+   "RawLog"
+  ],
+  "note": "把质量、能量和规定的额外矩拼成同一个有限维向量。权必须属于这些约束的线性张成，且 q 不超过 γ + ν。右端可能有符号，取正部与对非负耗散要求原下界等价。"
+ },
+ {
+  "label": "shell",
+  "title": "高速能量上确界的双边估计",
+  "proofs": [
+   "Angular.shell",
+   "AngularFamily.shell",
+   "sup_energy_fin",
+   "Angular.instant"
+  ],
+  "definitions": [
+   "SharpTail",
+   "energyCeiling",
+   "energySup",
+   "lowerTail",
+   "tailScale",
+   "tailEnergy"
+  ],
+  "note": "在共同的 H₀、D₀ 下对所有气体取上确界。比较量先在 s ≥ R 上取下确界，允许 K(s)/s² 非单调。同时证明高速能量趋于零恰好对应这一比值趋于无穷。"
+ },
+ {
+  "label": "wp-energy",
+  "title": "收缩角窗下的高速能量",
+  "proofs": [
+   "Window.wp_energy"
+  ],
+  "definitions": [
+   "windowWeight",
+   "energyCeiling"
+  ],
+  "note": "代入角窗对应的速度代价，得到与 1/(1 + Wₚ(R)) 同阶的双边界。H₀、D₀ 都固定且为正。"
+ },
+ {
+  "label": "cloud",
+  "title": "硬球气体的两个速度信号和熵产生",
+  "proofs": [
+   "paper_family",
+   "common_family",
+   "cloud",
+   "SelectedCloud.regular",
+   "continuous_cloud",
+   "cloud_budget",
+   "@gasProfileExists",
+   "@GasMild.unique",
+   "@GasMild.impactLaw",
+   "@CloudWindow.hTheorem"
+  ],
+  "definitions": [
+   "SelectedCloud",
+   "@GasProfile",
+   "@PaperCloud",
+   "@CloudWindow",
+   "@GasMild",
+   "@slowScore",
+   "@fastScore",
+   "@movingEntropy"
+  ],
+  "note": "先取统一时间窗和常数，再让 ε 趋于零。两项信号是一阶，时间积分后的熵产生是二阶。相对于随时间移动的参照密度，两个带符号权的展开对整个时间窗一致。"
+ },
+ {
+  "label": "particles",
+  "title": "粒子读数和时间平均的联合检测",
+  "proofs": [
+   "SelectedCloud.readings",
+   "@PaperCloud.particles",
+   "@CloudWindow.physicalDensity",
+   "@uniformPower",
+   "@diameterPowerRange",
+   "@CloudWindow.evolved"
+  ],
+  "definitions": [
+   "@diameterPower",
+   "@PhysicalPower",
+   "@empiricalVelocity",
+   "@fourReadings",
+   "@windowAverage"
+  ],
+  "note": "在整个时间窗上给出共同的均方上界，可以取 θ = 1/128。给定一个观测时刻，两个信号和两个时间平均同时越过阈值。这里没有把给定时刻的结论加强成所有时刻联合越界。"
+ },
+ {
+  "label": "test",
+  "title": "最优判别误差与完整轨道",
+  "proofs": [
+   "@movingSnapshotTesting",
+   "@trajectoryTesting",
+   "@movieSmall",
+   "@CloudWindow.testingInformation",
+   "@kineticInitialEq"
+  ],
+  "definitions": [
+   "@bayes",
+   "@risks",
+   "@observedError",
+   "@snapshotFlow",
+   "@movie",
+   "@normalCDF",
+   "@kineticInitial"
+  ],
+  "note": "等先验，任意非负时刻。分别检验 ε/δ 的有限极限（含零）和发散到无穷的情况。完整轨道包含初始时刻，误差在取极限之前已经相等。"
+ },
+ {
+  "label": "defect",
+  "title": "无标号快照的信息缺口",
+  "proofs": [
+   "SelectedCloud.defect",
+   "SelectedCloud.defect_limit",
+   "@CloudWindow.unorderedInformation",
+   "@PaperCloud.paperDefect"
+  ],
+  "definitions": [
+   "@snapshotCost",
+   "@bridgeScale",
+   "@InformationBounds",
+   "@informationRise"
+  ],
+  "note": "J 使用 Poisson 粒子数作参照并乘 δ²。对所有小 ε、δ 及窗内各时刻用同一个误差界，等价于上确界估计。另列初值的精确一阶系数和固定 ε 的极限。"
+ },
+ {
+  "label": "twoscores",
+  "title": "两个速度读数与信息增量",
+  "proofs": [
+   "SelectedCloud.twoscores",
+   "@PaperCloud.uniformTwoScores",
+   "@paperJoint"
+  ],
+  "definitions": [
+   "@JointScale",
+   "@compared",
+   "@speedReading"
+  ],
+  "note": "保留 δ^θ(1 + |log δ|) = o(ε²) 的联合极限。扰动律下同一个事件同时比较两个读数的平方。参照律下分别验证相对 ε 的依概率收敛。"
+ },
+ {
+  "label": "best",
+  "title": "最优独立采样及其初值",
+  "proofs": [
+   "SelectedCloud.best",
+   "SelectedCloud.optimizer",
+   "@CloudWindow.initialPool",
+   "@PaperCloud.bestLimit",
+   "@CloudWindow.paperOptimizer",
+   "@CloudWindow.samplingBounds"
+  ],
+  "definitions": [
+   "@SamplerProfile",
+   "@optimalCost",
+   "@unorderedRisk",
+   "@InitialSamplingBounds",
+   "@SamplingBounds",
+   "@pooledTuple"
+  ],
+  "note": "保留真实粒子数分布，按平均粒子数归一化。最小化在无标号配置上进行，最优密度是汇集所有粒子后的单粒子边缘，唯一性到几乎处处。少样本估计、计数代价、单粒子误差和初始相关代价分别回读。"
+ },
+ {
+  "label": "ordinary",
+  "title": "普通无放回抽样与最优边缘",
+  "proofs": [
+   "uniform_ordinary",
+   "sampling_limits",
+   "ordinary_optimum",
+   "SelectedCloud.best"
+  ],
+  "definitions": [
+   "OrdinaryBounds",
+   "LabelOptimizer",
+   "drawEx",
+   "sampleInf",
+   "@ordinaryLaw",
+   "@draw",
+   "@drawNormalized",
+   "@eligible",
+   "@eventTV",
+   "@tupleCount"
+  ],
+  "note": "先条件化到 N ≥ s，再从有序的互异粒子编号中均匀抽取。核对总变差、相对熵和乘积近似的下确界，最优分布取本抽样规则下的单个编号边缘。样本数和观测时刻可以随直径变化。"
+ },
+ {
+  "label": "conventions",
+  "title": "密度代表、零值和权的约定",
+  "proofs": [
+   "gas_iff_original",
+   "Gas.signed_info",
+   "lebesgue_gas",
+   "outgoing_ae",
+   "diss_congr_ae",
+   "entropy_congr_ae",
+   "moment_congr_ae",
+   "landau_congr_ae",
+   "controls_representatives",
+   "weight_convention"
+  ],
+  "definitions": [
+   "OriginalGas",
+   "LebesgueGas",
+   "plusSpeed"
+  ],
+  "note": "用带符号的相对熵恢复论文的分布类。由碰撞前后对称性处理零测集，分布改选可测代表后各积分保持不变。两种速度权只对补偿后的非负积分作比较。",
+  "extra": "opening.tex"
+ },
+ {
+  "label": "orders",
+  "title": "指数矩的临界阶与硬球特例",
+  "proofs": [
+   "PolarClass.strong_order",
+   "strong_order_soft",
+   "gaussian_exponent_identity",
+   "strong_order_spheres",
+   "Angular.spheres"
+  ],
+  "definitions": [
+   "strongOrder"
+  ],
+  "note": "区分临界阶不大于零、临界阶在 (0,2] 内，以及软势导致临界阶大于 2 的情形。硬球情形的临界阶为 1。",
+  "extra": "opening.tex"
+ },
+ {
+  "label": "compact",
+  "title": "从小耗散到定量稳定性",
+  "proofs": [
+   "Angular.fixed_gap",
+   "Angular.uniform_gap",
+   "Angular.a_tail",
+   "compact_density",
+   "compact_variation",
+   "Angular.zero_limit",
+   "Angular.exp_zero_limit",
+   "Angular.free_stable",
+   "Angular.heavy_stability",
+   "HasBand.spikes"
+  ],
+  "definitions": [
+   "HasBand"
+  ],
+  "note": "这一组是主证明中使用的中间结论。先取带正质量的角区间，再用平方根的紧性、极限的碰撞不变性和带权稳定性控制熵。修订稿说明了如何处理固定角带和密度尖峰。",
+  "extra": "direct.tex"
+ },
+ {
+  "label": "temperatures",
+  "title": "两温度族与两种失效机制",
+  "proofs": [
+   "HeatTest.gas",
+   "HeatAngular.two_temperature",
+   "HeatPath.in_class",
+   "HeatPath.local_limit",
+   "HeatPath.core",
+   "HeatTest.regular",
+   "PolarClass.heat_index",
+   "PolarClass.heat_witnesses",
+   "HeatFailure.uncontrolled"
+  ],
+  "definitions": [
+   "twoMix",
+   "coldVar",
+   "bulkShare",
+   "rareShare",
+   "HeatFailure"
+  ],
+  "note": "低于强不等式临界线时，保留冷核中的熵缺口。超过最优幂权时，改用高速壳上的熵。每个固定参数下的密度光滑、严格为正，并有全部多项式矩。",
+  "extra": "mixtures.tex"
+ },
+ {
+  "label": "radial-law",
+  "title": "一般径向碰撞因子",
+  "proofs": [
+   "RadialFactor.exact",
+   "RadialFactor.power_law"
+  ],
+  "definitions": [
+   "RadialFactor"
+  ],
+  "note": "小相对速度只要求带径向 Jacobian 的局部可积性。另需紧环上控制及大速度处的双边幂次比较。",
+  "extra": "mixtures.tex"
+ },
+ {
+  "label": "decay",
+  "title": "沿给定轨道的指数衰减",
+  "proofs": [
+   "EntropyTrajectory.decreasing",
+   "EntropyTrajectory.level",
+   "EntropyTrajectory.loss",
+   "Controls.relaxation",
+   "Angular.relaxation"
+  ],
+  "definitions": [
+   "EntropyTrajectory"
+  ],
+  "note": "输入是满足论文熵不等式及时间正则性条件的轨道。推出熵上限保持、区间耗散控制与指数衰减。这里并未断言一般核的解存在。",
+  "extra": "mixtures.tex"
+ },
+ {
+  "label": "counts",
+  "title": "截断积分、二倍尺度估计和临界对数修正",
+  "proofs": [
+   "Angular.cumulative",
+   "Angular.cut_gap",
+   "Angular.cut_double",
+   "Angular.vanish_count",
+   "Angular.vanish_log",
+   "Angular.cost_to_count",
+   "Angular.count_floor",
+   "Angular.table",
+   "NearLog.orders",
+   "NearLog.exact_limits",
+   "NearLog.borderline"
+  ],
+  "definitions": [
+   "NearLog"
+  ],
+  "note": "先比较角积分和累积截面，再区分两个角积分各自的渐近阶。对于 0 < ν < 2，保留临界线上的对数修正及其符号。",
+  "extra": "endpoint.tex"
+ },
+ {
+  "label": "border",
+  "title": "近二次奇异性的边界例子",
+  "proofs": [
+   "invLog_integral",
+   "NearLog.border_count",
+   "NearLog.border_orders",
+   "NearLog.borderkinetic",
+   "NearLog.strong_border"
+  ],
+  "definitions": [
+   "invLogMoment"
+  ],
+  "note": "处理 θ⁻³ log⁻²(1/θ) 的模型，检验有限二阶角矩、两个角积分的增长及严格阈值 γ > 0。",
+  "extra": "endpoint.tex"
+ },
+ {
+  "label": "created",
+  "title": "给定矩产生估计后的衰减",
+  "proofs": [
+   "created_cutoff",
+   "created_gain",
+   "PolarClass.positive_time",
+   "PolarClass.rate_of_creation",
+   "dilate_energy",
+   "dilate_moment",
+   "dilate_product"
+  ],
+  "definitions": [
+   "createdOrder",
+   "stateLaw",
+   "lawWeight"
+  ],
+  "note": "验证临界指数、单位能量约定下的伸缩和时间变换，并由给定的矩界推出正时间以后的指数衰减。文中引用的矩产生定理仍是输入。",
+  "extra": "moments.tex"
+ },
+ {
+  "label": "diffusion",
+  "title": "掠射归一化、弱导数和最优性",
+  "proofs": [
+   "grazing_angular",
+   "grazing_mass",
+   "uniform_boltzmann",
+   "belt_limit",
+   "landau_belts",
+   "landau_trial",
+   "landau_necessary"
+  ],
+  "definitions": [
+   "GrazingBound",
+   "classicalField"
+  ],
+  "note": "二阶角矩归一为 1。用离开对角线的逼近把角带估计传给弱导数。反向估计比较三个同温、不同中心的高斯分量。",
+  "extra": "grazing.tex"
+ },
+ {
+  "label": "windows",
+  "title": "收缩角窗的过渡速度和位移",
+  "proofs": [
+   "Window.transitions",
+   "Window.singular_step",
+   "narrow_step_limit",
+   "Window.order_one",
+   "Window.two_example",
+   "Window.p_one",
+   "Window.p_two"
+  ],
+  "definitions": [
+   "stepLog",
+   "wpIndex"
+  ],
+  "note": "核对角窗内小步偏转的位移和大速度的分段代价，以及 p 和 η 的专门取值。",
+  "extra": "window.tex"
+ },
+ {
+  "label": "peaks",
+  "title": "壳层间的陡降例子",
+  "proofs": [
+   "peak_floor",
+   "peak_profiles",
+   "peak_both",
+   "no_inward_both",
+   "peak_limits",
+   "peak_not_strong",
+   "peak_exponential"
+  ],
+  "definitions": [
+   "peakB",
+   "PeakContrast"
+  ],
+  "note": "两个积分代价都满足二倍区间可比性，却可违反从较大速度向内比较的估计。沿两条速度序列考察比值的差异，并分别检查有、无指数矩时的结果。",
+  "extra": "window.tex"
+ },
+ {
+  "label": "signs",
+  "title": "二阶展开、符号与扰动的正则性",
+  "proofs": [
+   "denominator_expansions",
+   "second_order",
+   "weighted_cubic",
+   "@Family.weightedSlope",
+   "@Family.weightedSigns",
+   "@weightedIdentity",
+   "@sphereMain",
+   "@SphereWitness.normalized",
+   "@SphereWitness.uniformBounds"
+  ],
+  "definitions": [
+   "SecondOrder",
+   "@energy",
+   "@entropyChange",
+   "@weightedH",
+   "@Family",
+   "@SphereFailure"
+  ],
+  "note": "同一个方向上的两项分母都有显式二阶系数和三阶余项。ε 取正或取负均允许。加权的绝对熵之差还带有质量项，符号可能与加权相对对数相反。",
+  "extra": "weighted.tex"
+ },
+ {
+  "label": "fold",
+  "title": "全角积分与折叠约定",
+  "proofs": [
+   "maxwell_three",
+   "sphere_three",
+   "full_moment",
+   "kernel_angular",
+   "fold_angular",
+   "sphere_agrees",
+   "sphere_smooth",
+   "sphereQ_agrees",
+   "diss_folding"
+  ],
+  "definitions": [
+   "foldDensity",
+   "@Kernel",
+   "@sphereD",
+   "@sphereQ"
+  ],
+  "note": "核实三维的 Maxwellian、球面测度、角矩中出现的圆周因子以及耗散的 1/4。交换碰撞后的速度允许把后半球并入前半球。",
+  "extra": "weighted.tex"
+ },
+ {
+  "label": "near-gaussian",
+  "title": "密度上界、补偿熵及 Debye–Yukawa 例子",
+  "proofs": [
+   "Capped.log_bound",
+   "Capped.equivalent",
+   "capped_every_gaussian",
+   "NearLog.debye_count",
+   "NearLog.debye_delta",
+   "NearLog.debye_double",
+   "NearLog.debye_profile",
+   "NearLog.debye_tail"
+  ],
+  "definitions": [
+   "Capped",
+   "normCost"
+  ],
+  "note": "允许密度在集合上为零，核对平方根距离与补偿熵的等价性。分别检验累积截面的增量、二倍尺度条件和最优对数权。",
+  "extra": "sharp.tex"
+ },
+ {
+  "label": "energy-examples",
+  "title": "能量尾的特例和扩散端点",
+  "proofs": [
+   "Angular.instant",
+   "Angular.finite_energy",
+   "PowerAngular.border_energy",
+   "PowerAngular.critical_energy",
+   "landau_shell"
+  ],
+  "definitions": [
+   "InstantTail",
+   "SharpTail"
+  ],
+  "note": "区分正下极限与趋于无穷。有限角质量、对数发散、幂次临界线和 Landau 碰撞分别回读。",
+  "extra": "closing.tex"
+ },
+ {
+  "label": "inverse-powers",
+  "title": "逆幂势的临界阶和例外参数",
+  "proofs": [
+   "model_interaction",
+   "inverse_exponents",
+   "critical_powers",
+   "inverse_failure",
+   "inverse_moment",
+   "inverse_strong",
+   "inverse_capped_three",
+   "order_decreases",
+   "order_tends"
+  ],
+  "definitions": [
+   "kineticExponent",
+   "angularExponent",
+   "inverseGain",
+   "criticalOrder"
+  ],
+  "note": "由论文给定的物理散射指数推出各阈值、临界阶的单调性与极限。散射指数本身作为物理模型输入。另列出第 8 节使用的具体角核。",
+  "extra": "closing.tex"
+ },
+ {
+  "label": "cloud-model",
+  "title": "硬球云的碰撞测度与熵收支",
+  "proofs": [
+   "cloud_int",
+   "cloud_point",
+   "cloud_rate",
+   "cloud_budget",
+   "continuous_cloud",
+   "@GasMild.weightedRelative",
+   "@CloudWindow.paperBudget",
+   "@SphereWitness.localMoments"
+  ],
+  "definitions": [
+   "cloudKernel",
+   "cloudEntropy",
+   "@initialCloud",
+   "@freeCloud"
+  ],
+  "note": "从截面到全空间及任意观测时间的耗散使用同一非负球面积分。核对初始局部矩、正性和时间连续性。",
+  "extra": "hard-spheres.tex"
+ },
+ {
+  "label": "information",
+  "title": "统计信息、流不变性和观测",
+  "proofs": [
+   "@kineticCubic",
+   "@cloudCubic",
+   "@CloudWindow.testingInformation",
+   "@GasProfile.informationPos",
+   "@kineticInitialEq",
+   "@CloudWindow.evolvedInformation",
+   "@PaperCloud.fixedInformation"
+  ],
+  "definitions": [
+   "@initialEnsemble",
+   "@evolve",
+   "@countLaw"
+  ],
+  "note": "按时间可逆演化和初始条件独立性核对判别问题。动理学初始相对熵和全体粒子的相对熵分别展开。保留无标号快照的计数分布。",
+  "extra": "information.tex"
+ },
+ {
+  "label": "limits",
+  "title": "随直径变化的抽样极限",
+  "proofs": [
+   "sampling_limits",
+   "@PaperCloud.bestLimit",
+   "SelectedCloud.defect_limit"
+  ],
+  "definitions": [
+   "sampleInf",
+   "OrdinaryBounds"
+  ],
+  "note": "允许观测时间、扰动幅度、样本数都随直径变化。少样本的总变差和相对熵趋于零，固定小扰动的整团信息增量仍为正。",
+  "extra": "sampling.tex"
+ }
+]

@@ -1,0 +1,35 @@
+COMPILER Powers P23081.ev._unsafe_rec
+REPEATED Velocity PiLp.normedAddCommGroup.congr_simp
+REPLAY 100 / 1364 CloudNorm
+REPLAY 200 / 1364 SecantBounds
+REPEATED Symmetry P23081.jump.eq_1
+REPEATED ShellForm P23081.base.eq_1
+REPLAY 300 / 1364 ShellEnergy
+COMPILER RegularRays P23081.badRay._unsafe_rec
+COMPILER RaySaturation P23081.preRays._unsafe_rec
+COMPILER FlightCode P23081.ValidCode._unsafe_rec
+COMPILER FlightCode P23081.runCode._unsafe_rec
+COMPILER RouteVolume P23081.undoList._unsafe_rec
+REPLAY 400 / 1364 PhysicalOptimizer
+COMPILER StableLines P23081.historyBad._unsafe_rec
+REPLAY 500 / 1364 InternalCode
+COMPILER DeepHistory P23081.deepHistory._unsafe_rec
+REPLAY 600 / 1364 PairFlow
+REPLAY 700 / 1364 WindowGeometry
+REPLAY 800 / 1364 SmallCharge
+REPEATED SmoothQuad P23081.V3.pairTest.eq_1
+REPLAY 900 / 1364 VolumeInverse
+REPLAY 1000 / 1364 PolarField
+REPEATED GrazingAngles P23081.V3.belt.eq_1
+REPEATED GrazingMass P23081.V3.grazingLaw.eq_1
+REPEATED FoldMoment P23081.V3.polarWeight.eq_1
+REPLAY 1100 / 1364 LandauTest
+REPLAY 1200 / 1364 AverageDraw
+REPEATED DrawClose P23081.bridgeScale.eq_1
+REPEATED NullCollision P23081.V3.collisions.eq_1
+REPEATED LandauValue P23081.V3.landau.eq_1
+REPEATED SpeedRotation P23081.V3.rate.eq_1
+REPEATED RadialSuffices P23081.V3.rawK.eq_1
+REPLAY 1300 / 1364 RadialCriterion
+REPEATED SymbolLaw P23081.V3.rawK.eq_1
+REPLAY_OK modules=1364 constants=9775 theorem_constants=7607 duplicates=13 compiler=8

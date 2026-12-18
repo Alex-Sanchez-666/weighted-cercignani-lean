@@ -1,0 +1,4976 @@
+{
+  "zenodo_doi": "10.5281/zenodo.25298887",
+  "groups": [
+    {
+      "id": "1.1",
+      "label": "sublevel-power",
+      "title": "The critical line and all power weights",
+      "comment": "The comparison of kernels may hold almost everywhere on the folded collision space. Both cutoff and logarithmic divergence are allowed at ν = 0.",
+      "title_zh": "熵上限下的临界线与最优幂权",
+      "entries": [
+        "P23081.V3.PrintedPolar.main",
+        "P23081.V3.PolarClass.same_order",
+        "P23081.Alignment.comparableCriterion"
+      ],
+      "proofs": [
+        "P23081.V3.PrintedPolar.main",
+        "P23081.V3.PrintedPolar.polar",
+        "P23081.V3.angular_of_cutoff",
+        "P23081.V3.angular_of_power",
+        "P23081.V3.PolarClass.sublevel_power",
+        "P23081.V3.PolarClass.same_order",
+        "P23081.V3.PolarClass.heat_witnesses"
+      ],
+      "definitions": [
+        "P23081.V3.PrintedPolar",
+        "P23081.V3.polarWeight",
+        "P23081.V3.nearBound",
+        "P23081.V3.PolarClass",
+        "P23081.V3.PowerAngular",
+        "P23081.V3.Angular",
+        "P23081.V3.beta",
+        "P23081.V3.product",
+        "P23081.V3.sameOrder",
+        "P23081.V3.Gas",
+        "P23081.V3.Controls",
+        "P23081.V3.entropy",
+        "P23081.V3.diss",
+        "P23081.V3.jump",
+        "P23081.V3.bracket"
+      ],
+      "additional_modules": [
+        "ComparableCollisions"
+      ],
+      "kind": "theorem",
+      "statement": "\\begin{theorem}[Strong inequality and sharp weights]\\label{sublevel-power}\nFor every real $q$, there exists a constant $c=c(d,B,H_0,q)>0$ such that\n\\[\n D_B(f)\\ge c E_q(f)\\qquad(f\\in\\mathcal F_{H_0})\n\\]\nif and only if\n\\[\n \\boxed{\\quad\\gamma+\\nu\\ge2\\qquad\\text{and}\\qquad q\\le\\gamma+\\nu-2.\\quad}\n\\]\nThe same criterion holds for kernels bounded above and below by positive multiples of $B$.\n\\end{theorem}",
+      "sha256": "72efe28d70aec4b22b6e6f5b4c88ab911de58807055540a5b0c686cd2229990d",
+      "zenodo": {
+        "page": 3,
+        "file": "opening.tex",
+        "first": 49,
+        "last": 59
+      }
+    },
+    {
+      "id": "4.1",
+      "label": "exact",
+      "title": "Exact angular criterion",
+      "comment": "The angular second moment is finite and strictly positive. The cold and fast balls impose separate conditions on K(R)/R².",
+      "title_zh": "一般角核的充要条件",
+      "entries": [
+        "P23081.V3.Angular.exact",
+        "P23081.V3.Angular.strong",
+        "P23081.Alignment.supportDefectExact"
+      ],
+      "proofs": [
+        "P23081.V3.angular_of_secondMass",
+        "P23081.V3.Angular.exact",
+        "P23081.V3.Angular.strong",
+        "P23081.V3.ratio_iff",
+        "P23081.V3.single_scale"
+      ],
+      "definitions": [
+        "P23081.V3.secondMass",
+        "P23081.V3.K",
+        "P23081.V3.H",
+        "P23081.V3.J",
+        "P23081.V3.A",
+        "P23081.V3.positiveRatio",
+        "P23081.V3.Profile",
+        "P23081.V3.Radial",
+        "P23081.V3.Below",
+        "P23081.V3.quotientCost"
+      ],
+      "additional_modules": [
+        "AuthorAlgebra"
+      ],
+      "kind": "theorem",
+      "statement": "\\begin{theorem}[Angular criterion]\\label{exact}\nUnder~\\eqref{moment-angle}, there exists $c>0$ such that $D_B(f)\\ge c E_W(f)$ for every $f\\in\\mathcal F_{H_0}$ if and only if\n\\begin{equation}\\label{optimal}\n \\liminf_{s\\to\\infty}\\frac{K(s)}{s^2}>0\n \\qquad\\text{and}\\qquad W(s)\\le C\\,\\frac{K(s)}{s^2}\\quad(s\\gg1).\n\\end{equation}\nIn particular, the first condition alone characterizes the strong inequality.\n\\end{theorem}",
+      "sha256": "5d9fdd5a682007c56b653277fdee2e2dc1454de7501117348d7b8d65b8e2eba0",
+      "zenodo": {
+        "page": 11,
+        "file": "endpoint.tex",
+        "first": 28,
+        "last": 35
+      }
+    },
+    {
+      "id": "4.2",
+      "label": "accumulate",
+      "title": "Accumulation of small deflections",
+      "comment": "One transition law works for every test function. The reversibility is a statement about the joint measure.",
+      "title_zh": "小偏转如何累积",
+      "entries": [
+        "P23081.V3.accumulation"
+      ],
+      "proofs": [
+        "P23081.V3.accumulation",
+        "P23081.V3.Angular.accumulate",
+        "P23081.V3.AngularFamily.marginals"
+      ],
+      "definitions": [
+        "P23081.V3.advance",
+        "P23081.V3.inc",
+        "P23081.V3.surf",
+        "P23081.V3.surfPair",
+        "P23081.V3.foldB"
+      ],
+      "additional_modules": [],
+      "kind": "lemma",
+      "statement": "\\begin{lemma}[Accumulation of small deflections]\\label{accumulate}\nFor $L\\ge1$ and $r\\ge4L$ there is a symmetric angular probability $p_r(k,\\dd\\sigma)$ supported on $L/r\\le\\theta\\le\\pi/2$ such that for every $Z\\in L^2(\\mathbb S^{d-1})$,\n\\[\n A(r)\\int\\dd k\\int p_r(k,\\dd\\sigma)|Z(k)-Z(\\sigma)|^2\n \\le C L^2 r^\\gamma\\iint b(\\theta)|Z(k)-Z(\\sigma)|^2\\dd k\\dd\\sigma .\n\\]\nHere the estimate itself holds for every fixed $\\gamma>-d$.\n\\end{lemma}",
+      "sha256": "65546647631abcbf2f2d611728617e8598355b8aef322db3f14ffeadc794b864",
+      "zenodo": {
+        "page": 12,
+        "file": "endpoint.tex",
+        "first": 66,
+        "last": 73
+      }
+    },
+    {
+      "id": "5.1",
+      "label": "expo",
+      "title": "Sharp weight under an exponential moment",
+      "comment": "The cap exceeds the Maxwellian value and a < 1/2 at η = 2. The supplementary square bound is pointwise.",
+      "title_zh": "指数矩带来的精确增益",
+      "entries": [
+        "P23081.V3.Angular.expo",
+        "P23081.V3.PolarClass.expo_power",
+        "P23081.V3.border_gain",
+        "P23081.Alignment.momentSquare",
+        "P23081.Alignment.shellCost",
+        "P23081.Alignment.invariantPositivePart"
+      ],
+      "proofs": [
+        "P23081.V3.Angular.expo",
+        "P23081.V3.PolarClass.expo_power",
+        "P23081.V3.CountLaw.gain_index",
+        "P23081.V3.border_gain",
+        "P23081.V3.gaussian_gain",
+        "P23081.V3.Angular.cutoff_order_one"
+      ],
+      "definitions": [
+        "P23081.V3.gain",
+        "P23081.V3.expGas",
+        "P23081.V3.moment"
+      ],
+      "additional_modules": [
+        "MomentSquare",
+        "AuthorAlgebra"
+      ],
+      "kind": "theorem",
+      "statement": "\\begin{theorem}[Sharp gain from an exponential moment]\\label{expo}\nLet $B=r^\\gamma b(\\theta)$ with $\\gamma>-d$ and assume~\\eqref{moment-angle}. For every profile $W$ as in Theorem~\\ref{exact},\n$D_B\\ge c E_W$ uniformly on $\\mathcal E$ for some $c>0$ if and only if\n\\[\n W(R)\\lesssim W_\\eta(R):=R^{\\gamma+\\eta-2} H_*(R^{1-\\eta/2})\n \\qquad(R\\ge1).\n\\]\nIn particular, for $0<\\nu<2$ and $\\beta(\\theta)\\asymp\\theta^{-1-\\nu}$ near zero the largest power is\n\\begin{equation}\\label{gain}\n q_\\eta=\\gamma+\\nu-2+(1-\\nu/2)\\eta .\n\\end{equation}\nFor finite angular mass the largest power is $\\gamma+\\eta-2$. For $\\beta(\\theta)\\asymp\\theta^{-1}$ near zero the optimal weight acquires an additional factor $\\log R$ if $\\eta<2$. At $\\eta=2$ the optimal weight is comparable to $R^\\gamma$ for every law satisfying~\\eqref{moment-angle}.\n\\end{theorem}",
+      "sha256": "9fbccc73756f82a57cdd9801180dae9d64b5c1652279d698849b19165e1a753c",
+      "zenodo": {
+        "page": 15,
+        "file": "moments.tex",
+        "first": 12,
+        "last": 24
+      }
+    },
+    {
+      "id": "6.1",
+      "label": "uniform",
+      "title": "Uniform bounds up to diffusion",
+      "comment": "Constants are chosen jointly on the stated parameter range. The diffusion endpoint uses weak derivatives.",
+      "title_zh": "掠射碰撞与 Landau 端点的一致估计",
+      "entries": [
+        "P23081.V3.uniform_lower",
+        "P23081.V3.landau_criterion",
+        "P23081.V3.LandRep.integral",
+        "P23081.V3.landau_inf"
+      ],
+      "proofs": [
+        "P23081.V3.uniform_lower",
+        "P23081.V3.uniform",
+        "P23081.V3.landau_criterion",
+        "P23081.V3.critical_grazing",
+        "P23081.V3.LandRep.integral",
+        "P23081.V3.landau_inf",
+        "P23081.V3.PositiveC1.landau_formula",
+        "P23081.V3.grazing_mass"
+      ],
+      "definitions": [
+        "P23081.V3.LandRep",
+        "P23081.V3.generator",
+        "P23081.V3.grazingLaw",
+        "P23081.V3.grazingD",
+        "P23081.V3.landau",
+        "P23081.V3.upperCost",
+        "P23081.V3.LandauControls"
+      ],
+      "additional_modules": [],
+      "kind": "theorem",
+      "statement": "\\begin{theorem}\\label{uniform}\nFix $\\Gamma>0$. There is $c=c(d,H_0,\\nu_0,\\Gamma)>0$ such that for all $f\\in\\mathcal F_{H_0}$, $0\\le\\gamma\\le\\Gamma$, $\\nu_0\\le\\nu\\le2$, $\\gamma+\\nu\\ge2$ and $0<\\delta\\le1$,\n\\[\n \\mathcal D(f)\\ge c E_{\\gamma+\\nu-2}(f),\\qquad\n \\mathcal D=\\begin{cases}\n D_{\\gamma,\\nu,\\delta}&\\nu<2,\\\\\n D_{L,\\gamma}&\\nu=2.\n \\end{cases}\n\\]\nFor each fixed $\\gamma>-d$ the uniform Landau inequality $D_{L,\\gamma}\\ge cE_q$ on $\\mathcal F_{H_0}$ holds exactly for $\\gamma\\ge0$ and $q\\le\\gamma$.\n\\end{theorem}",
+      "sha256": "8a079caa68cbc8b5ce54ccf814de634e7ae11129a265586fd5c578187d4ca396",
+      "zenodo": {
+        "page": 19,
+        "file": "grazing.tex",
+        "first": 19,
+        "last": 29
+      }
+    },
+    {
+      "id": "7.1",
+      "label": "wp",
+      "title": "Shrinking angular range",
+      "comment": "Fix p before choosing the constants. The proof uses the next criterion.",
+      "title_zh": "角窗随速度收缩时的临界指数",
+      "entries": [
+        "P23081.V3.Window.wp",
+        "P23081.V3.Window.strong",
+        "P23081.V3.Window.symbol"
+      ],
+      "proofs": [
+        "P23081.V3.Window.wp",
+        "P23081.V3.Window.strong",
+        "P23081.V3.Window.high_speed",
+        "P23081.V3.Window.grazing",
+        "P23081.V3.Window.symbol"
+      ],
+      "definitions": [
+        "P23081.V3.Window",
+        "P23081.V3.windowB",
+        "P23081.V3.wpCritical",
+        "P23081.V3.windowWeight"
+      ],
+      "additional_modules": [],
+      "kind": "theorem",
+      "statement": "\\begin{theorem}[Shrinking angular range]\\label{wp}\nFor $B_p$ in~\\eqref{wp-kernel}, the strong inequality on $\\mathcal F_{H_0}$ holds if and only if $\\gamma\\ge h_p$. More generally, let $W$ be positive, measurable, bounded above on compact subsets of $[0,\\infty)$ and uniformly comparable on $[s,2s]$ for $s\\ge1$. Then\n\\[\n \\big[\\,\\exists c>0\\ \\forall f\\in\\mathcal F_{H_0}:\\ \n D_{B_p}(f)\\ge cE_W(f)\\,\\big]\n \\quad\\Longleftrightarrow\\quad\n \\gamma\\ge h_p\\ \\text{ and }\\ W(s)\\lesssim W_p(s)\\quad(s\\gg1).\n\\]\nAll constants may depend on the fixed kernel. No uniformity as $p$ varies is asserted.\n\\end{theorem}",
+      "sha256": "1a39c53da3b2681e779eaa23bb0ba56e9926a842473ee474d68d75446e5603e6",
+      "zenodo": {
+        "page": 21,
+        "file": "window.tex",
+        "first": 26,
+        "last": 35
+      }
+    },
+    {
+      "id": "7.2",
+      "label": "coupled",
+      "title": "Speed-dependent angular laws",
+      "comment": "Use dyadic comparability of the two angular integrals in the relevant case, without assuming monotonicity of the kernel.",
+      "title_zh": "角核依赖相对速度时的两个判据",
+      "entries": [
+        "P23081.V3.PrintedFloor.ordinary",
+        "P23081.V3.PrintedFloor.exponential"
+      ],
+      "proofs": [
+        "P23081.V3.PrintedFloor.ordinary",
+        "P23081.V3.PrintedFloor.exponential",
+        "P23081.V3.PrintedFloor.floor",
+        "P23081.V3.fromPolar_meas",
+        "P23081.V3.fromPolar_eq",
+        "P23081.V3.AngularFloor.ordinary",
+        "P23081.V3.AngularFloor.exponential"
+      ],
+      "definitions": [
+        "P23081.V3.PrintedFloor",
+        "P23081.V3.DyadComparable",
+        "P23081.V3.AngularFloor",
+        "P23081.V3.AngularFamily",
+        "P23081.V3.SecondBound",
+        "P23081.V3.coupled",
+        "P23081.V3.rawA",
+        "P23081.V3.rawK",
+        "P23081.V3.rawQ",
+        "P23081.V3.momentCost"
+      ],
+      "additional_modules": [],
+      "kind": "theorem",
+      "statement": "\\begin{theorem}[Speed-dependent angular laws]\\label{coupled}\nAssume~\\eqref{floor}. Choose one row of the following table.\n\\[\n\\begin{array}{c|c|c}\n \\text{class} & \\text{angular cost }\\mathcal K & \\text{additional condition}\\\\ \\hline\n \\mathcal F_{H_0} & K_B & \\displaystyle\\liminf_{R\\to\\infty}\\mathcal K(R)/R^2>0\\\\[3pt]\n \\mathcal E\\ \\text{of Section~\\ref{moments-section}} & K_{B,\\eta} & \\text{none}\n\\end{array}\n\\]\nSuppose $A_B$ and $\\mathcal K$ are comparable on dyadic intervals. For each $W$ as in Theorem~\\ref{exact}, a uniform inequality $D_B\\ge c E_W$ holds on the chosen class if and only if the additional condition in that row holds and\n\\[\n W(R)\\lesssim \\mathcal K(R)/R^2\\qquad (R\\ge1).\n\\]\n\\end{theorem}",
+      "sha256": "abb724a360bed2c851f86b5089887d2734853186b216d210c4f10d637bb65e16",
+      "zenodo": {
+        "page": 24,
+        "file": "window.tex",
+        "first": 135,
+        "last": 148
+      }
+    },
+    {
+      "id": "7.3",
+      "label": "window-exp",
+      "title": "A shrinking window with an exponential moment",
+      "comment": "Two competing angular scales enter the threshold.",
+      "title_zh": "角窗与指数矩的共同作用",
+      "entries": [
+        "P23081.V3.Window.wp_exp",
+        "P23081.V3.Window.wp_exp_power"
+      ],
+      "proofs": [
+        "P23081.V3.Window.wp_exp",
+        "P23081.V3.Window.wp_exp_power",
+        "P23081.V3.Window.order_one"
+      ],
+      "definitions": [
+        "P23081.V3.wpIndex"
+      ],
+      "additional_modules": [],
+      "kind": "corollary",
+      "statement": "\\begin{corollary}\\label{window-exp}\nFor $B_p$ and the exponential moment class, the optimal weight is comparable at infinity to $R^{\\gamma-h_{p,\\eta}}$, where\n\\[\n h_{p,\\eta}=\\min\\{2-\\eta,\\,(2-\\nu)\\max(1-\\eta/2,p)\\}.\n\\]\n\\end{corollary}",
+      "sha256": "1ffb9f5c3c5c9b13419645ba977d0fd4b53b953b4056ebed8322900e780b210d",
+      "zenodo": {
+        "page": 26,
+        "file": "window.tex",
+        "first": 261,
+        "last": 266
+      }
+    },
+    {
+      "id": "8.1",
+      "label": "main",
+      "title": "First variations of both logarithms",
+      "comment": "One direction satisfies both weighted-energy constraints. The unweighted case and exceptional relations are retained.",
+      "title_zh": "两个未补偿权的第一变分",
+      "entries": [
+        "P23081.V3.first_variations",
+        "P23081.V3.witness_form",
+        "P23081.V3.denominator_expansions",
+        "P23081.spherePhysical"
+      ],
+      "proofs": [
+        "P23081.V3.denominator_expansions",
+        "P23081.V3.first_variations",
+        "P23081.V3.witness_form",
+        "P23081.V3.witness_nonzero",
+        "P23081.V3.witness_sobolev",
+        "P23081.V3.witness_moments",
+        "P23081.spherePhysical",
+        "P23081.SphereWitness.schwartz",
+        "P23081.sphereExceptional"
+      ],
+      "definitions": [
+        "P23081.c₃",
+        "P23081.c₄",
+        "P23081.SphereWitness",
+        "P23081.BothEnergies",
+        "P23081.FixedMoments",
+        "P23081.FixedWeightedEnergy",
+        "P23081.FirstOrder",
+        "P23081.entropy3",
+        "P23081.density",
+        "P23081.V3.sphereLaw",
+        "P23081.V3.SecondOrder"
+      ],
+      "additional_modules": [],
+      "kind": "theorem",
+      "statement": "\\begin{theorem}[First variations of the two weights]\\label{main}\nLet $\\gamma>-3$ and assume~\\eqref{Jb}. For any real $\\kappa$ put $q_3=\\kappa-2$, $q_4=\\kappa$. There is a nonzero smooth radial $h$ supported on $1\\le |v|\\le2$ such that $f_\\eps=M(1+\\eps h)$ satisfies, for all sufficiently small $|\\eps|$,\n\\begin{align}\n &\\tfrac12 M\\leq f_\\eps\\leq\\tfrac32 M,\\qquad\n \\int_{\\R^3}(f_\\eps-M)(1,v,|v|^2)\\dd v=0, \\label{physical}\\\\\n &\\int_{\\R^3}(f_\\eps-M)|v|^2 w_q(|v|)\\dd v=0\n                 \\quad(q=q_3,q_4). \\label{extra}\n\\end{align}\nWith $Q_B$ defined in~\\eqref{Q}, we have $0<Q_B(h)<\\infty$ and\n\\begin{equation}\\label{asym}\n \\W_{q_i}(f_\\eps)=c_i\\eps+O(\\eps^2)\\quad(i=3,4),\\qquad\n \\D_B(f_\\eps)=\\eps^2 Q_B(h)+O(|\\eps|^3).\n\\end{equation}\nThe coefficients can be chosen as follows:\n\\[\n \\begin{array}{c|ccccc}\n \\kappa &0&1&2&3&\\text{all other values}\\\\ \\hline\n (c_3,c_4)&(1,0)&(-1,1)&(0,1)&(1,3)&(1,1)\n \\end{array}\n\\]\nWith~\\eqref{physical} alone one can take $(1,1)$ for all $\\kappa\\notin\\{0,2\\}$.\n\\end{theorem}",
+      "sha256": "a6eb228615f685301bbcb56f651845ce2a75f2ade59724b5d25a1688faca2930",
+      "zenodo": {
+        "page": 28,
+        "file": "weighted.tex",
+        "first": 49,
+        "last": 70
+      }
+    },
+    {
+      "id": "8.2",
+      "label": "range",
+      "title": "Realizing a finite list of moments",
+      "comment": "The closed annulus includes the endpoints. Linear relations constrain the allowable targets.",
+      "title_zh": "闭环带上有限个矩的可实现性",
+      "entries": [
+        "P23081.paperCompatibility",
+        "P23081.paperAllTargets"
+      ],
+      "proofs": [
+        "P23081.paperCompatibility",
+        "P23081.paperAllTargets",
+        "P23081.paperRange",
+        "P23081.closedShell"
+      ],
+      "definitions": [
+        "P23081.Realizes",
+        "P23081.Relation"
+      ],
+      "additional_modules": [],
+      "kind": "proposition",
+      "statement": "\\begin{proposition}\\label{range}\nLet $I=(a,b)$ with $0<a<b<\\infty$, and let $S$ be a finite-dimensional\nspace of smooth real functions on a neighborhood of $\\overline I$.\nLet $a_1,\\ldots,a_m$ be smooth there as well. A vector $y\\in\\R^m$ can be\nrealized as $(\\M_{a_j}(h))_{j=1}^m$ by a smooth radial $h$ supported\nin $\\overline I$ with $\\M_s(h)=0$ for every $s\\in S$ if and only if\n\\begin{equation}\\label{compat}\n \\sum_{j=1}^m z_ja_j\\in S\\ \\text{on }I\n \\quad\\Longrightarrow\\quad z\\cdot y=0 .\n\\end{equation}\nIn particular, every $y\\in\\R^m$ is attainable if and only if $a_1,\\ldots,a_m$ are linearly\nindependent modulo $S$ on $I$.\n\\end{proposition}",
+      "sha256": "5e8f35e40b2d4e67389d9104359f8eb65e7e51be1fbeae4b0d06f5a6df18ebd1",
+      "zenodo": {
+        "page": 29,
+        "file": "weighted.tex",
+        "first": 86,
+        "last": 98
+      }
+    },
+    {
+      "id": "8.3",
+      "label": "algebra",
+      "title": "Relations between the power weights",
+      "comment": "The cases κ = 0, 1, 2, 3 are distinguished.",
+      "title_zh": "幂权的线性关系与四个例外",
+      "entries": [
+        "P23081.physical",
+        "P23081.algebra",
+        "P23081.exceptional"
+      ],
+      "proofs": [
+        "P23081.physical",
+        "P23081.algebra",
+        "P23081.exceptional",
+        "P23081.forcedOne",
+        "P23081.forcedThree",
+        "P23081.exceptionalCancellation"
+      ],
+      "definitions": [
+        "P23081.Relation",
+        "P23081.c₃",
+        "P23081.c₄"
+      ],
+      "additional_modules": [],
+      "kind": "lemma",
+      "statement": "\\begin{lemma}\\label{algebra}\nPut $x=1+r\\in(2,3)$.\n\\begin{enumerate}\n\\item Modulo $S_{\\rm phys}$, the pair $(w_{\\kappa-2},w_\\kappa)$ is linearly independent on $I$ for every $\\kappa\\in\\R\\setminus\\{0,2\\}$.\n\\item Modulo $S_\\kappa$, the pair $(w_{\\kappa-2},w_\\kappa)$ is linearly independent on $I$ for every $\\kappa\\in\\R\\setminus\\{0,1,2,3\\}$. At the four exceptional integers, the relations $\\sum_{j\\in\\{3,4\\}} z_j w_{q_j}\\in S_\\kappa$ on $I$ are generated as follows. At $\\kappa=0$ we have $w_0=1\\in S_0$. For $\\kappa=1,3$ the generators are\n\\begin{equation}\\label{rel13}\n w_1+w_{-1}=2+r^2w_{-1}\\in S_1\\quad(\\kappa=1),\\qquad\n w_3-3w_1=-2+2r^2+r^2w_1\\in S_3\\quad(\\kappa=3),\n\\end{equation}\nand the remaining relation is $w_0=1\\in S_2$ ($\\kappa=2$).\n\\end{enumerate}\n\\end{lemma}",
+      "sha256": "05930090024be19661df5f6d0ef6f8e1a542cbec5b49edbd4fe99082d120db9b",
+      "zenodo": {
+        "page": 30,
+        "file": "weighted.tex",
+        "first": 123,
+        "last": 134
+      }
+    },
+    {
+      "id": "8.4",
+      "label": "estimate",
+      "title": "Dissipation expansion",
+      "comment": "Strict positivity requires a nonzero perturbation and positive angular moment.",
+      "title_zh": "小扰动的二次型与三阶余项",
+      "entries": [
+        "P23081.paperEstimate",
+        "P23081.strictSphereQ",
+        "P23081.V3.diss_folding"
+      ],
+      "proofs": [
+        "P23081.paperEstimate",
+        "P23081.strictSphereQ",
+        "P23081.sphereDEq",
+        "P23081.sphereQEq",
+        "P23081.V3.sphereQ_agrees",
+        "P23081.V3.diss_folding"
+      ],
+      "definitions": [
+        "P23081.FiniteAngular",
+        "P23081.angularMoment",
+        "P23081.relativeMoment",
+        "P23081.allD",
+        "P23081.allQ",
+        "P23081.V3.linearForm"
+      ],
+      "additional_modules": [],
+      "kind": "lemma",
+      "statement": "\\begin{lemma}\\label{estimate}\nSuppose $B(u,\\sigma)=|u|^\\gamma b(\\theta)$ with $\\gamma>-3$, $b\\geq 0$ measurable, and $J_b<\\infty$ in~\\eqref{Jb}. If $h\\in C_c^\\infty(\\R^3)$ with $H=\\|h\\|_\\infty$ and $L=\\|\\nabla h\\|_\\infty$, then for $|\\eps|H\\leq 1/2$,\n\\begin{equation}\\label{bound}\n 0\\leq\\D_B(M(1+\\eps h))\n \\leq\\frac94\\eps^2 L^2 J_b\n      \\iint_{\\R^3\\times\\R^3} MM_*|u|^{\\gamma+2}\\dd v\\dd v_* < \\infty ,\n\\end{equation}\nand $\\D_B(M(1+\\eps h))=\\eps^2Q_B(h)+O(|\\eps|^3)$. Moreover, if $J_b>0$ and $h$ is not identically zero, then $0<Q_B(h)<\\infty$.\n\\end{lemma}",
+      "sha256": "4291bcda0df58271b6f03e6af2247b157de40d7a91055b3f7b455d96cf60c29e",
+      "zenodo": {
+        "page": 31,
+        "file": "weighted.tex",
+        "first": 186,
+        "last": 194
+      }
+    },
+    {
+      "id": "8.5",
+      "label": "criterion",
+      "title": "Vanishing of the first variation",
+      "comment": "The rational relation is tested on an open annulus. Failure gives a moment-preserving direction.",
+      "title_zh": "第一变分消失的有理函数判据",
+      "entries": [
+        "P23081.V3.annular_criterion",
+        "P23081.paperVariation",
+        "P23081.paperFailure"
+      ],
+      "proofs": [
+        "P23081.V3.annular_criterion",
+        "P23081.paperVariation",
+        "P23081.paperFailure"
+      ],
+      "definitions": [
+        "P23081.RationalOn",
+        "P23081.tests",
+        "P23081.weighted3"
+      ],
+      "additional_modules": [],
+      "kind": "proposition",
+      "statement": "\\begin{proposition}\\label{criterion}\nOn a fixed open annulus $I=(a,b)$ with $0<a<b<\\infty$, the first variation\nof $\\mathcal{F}_w$ at $M$ vanishes along every smooth radial perturbation supported in\n$[a,b]$ preserving the moments $1,r^2,r^2w$ if and only if there exist real constants\n$\\alpha,\\beta,\\delta$ such that\n\\begin{equation}\\label{rational}\n (1-\\delta r^2)w(r)=\\alpha+\\beta r^2\\qquad(a<r<b).\n\\end{equation}\nWhenever~\\eqref{rational} fails on $I$, every kernel satisfying Lemma~\\ref{estimate} with $J_b>0$\nadmits a family $f_\\eps=M(1+\\eps h)$ ($\\operatorname{supp}h\\subset[a,b]$) preserving mass, momentum, energy, and the $w$-weighted energy such that\n$\\mathcal{F}_w(f_\\eps)\\geq\\eps$ and $\\D_B(f_\\eps)/\\mathcal{F}_w(f_\\eps)\\to 0$ as $\\eps\\downarrow 0$.\n\\end{proposition}",
+      "sha256": "eea7b941f34efbb3af056e9806d7e585d103ede5a06fc5ce474b42f3547dded9",
+      "zenodo": {
+        "page": 32,
+        "file": "weighted.tex",
+        "first": 238,
+        "last": 249
+      }
+    },
+    {
+      "id": "8.6",
+      "label": "powcor",
+      "title": "Nonconstant powers",
+      "comment": "The statement excludes q = 0.",
+      "title_zh": "所有非零幂权都违反有理函数条件",
+      "entries": [
+        "P23081.paperPower"
+      ],
+      "proofs": [
+        "P23081.paperPower"
+      ],
+      "definitions": [
+        "P23081.powerW",
+        "P23081.RationalOn"
+      ],
+      "additional_modules": [],
+      "kind": "corollary",
+      "statement": "\\begin{corollary}\\label{powcor}\nFor $w_q(r)=(1+r)^q$ and every real $q\\neq 0$, condition~\\eqref{rational} fails on every annulus $0<a<b<\\infty$.\n\\end{corollary}",
+      "sha256": "cab58cac51ad71bbb1db15eceea44c3c7aac3e650031dd7a17cad318bb34fa61",
+      "zenodo": {
+        "page": 32,
+        "file": "weighted.tex",
+        "first": 255,
+        "last": 257
+      }
+    },
+    {
+      "id": "9.1",
+      "label": "threshold",
+      "title": "Sharp weight under comparison with M",
+      "comment": "Extra constraints are finite. The support of the perturbation may move with R.",
+      "title_zh": "双边密度比约束下的最优幂与对数权",
+      "entries": [
+        "P23081.V3.SharpLaw.unconstrained",
+        "P23081.V3.SharpLaw.moment_threshold",
+        "P23081.V3.SharpLaw.sharp_radial"
+      ],
+      "proofs": [
+        "P23081.V3.PrintedPolar.sharp",
+        "P23081.V3.SharpLaw.unconstrained",
+        "P23081.V3.SharpLaw.moment_threshold",
+        "P23081.V3.SharpLaw.sharp_radial",
+        "P23081.V3.SharpLaw.threshold",
+        "P23081.V3.exact_moments"
+      ],
+      "definitions": [
+        "P23081.V3.SharpLaw",
+        "P23081.V3.logWeight",
+        "P23081.V3.sandwich",
+        "P23081.V3.momentRatios",
+        "P23081.V3.MomentProfiles",
+        "P23081.V3.SatisfiesMoments",
+        "P23081.V3.Capped",
+        "P23081.V3.radialTests",
+        "P23081.RatioClass",
+        "P23081.Physical"
+      ],
+      "additional_modules": [],
+      "kind": "theorem",
+      "statement": "\\begin{theorem}\\label{threshold}\nFix $0<m<1<L$. Let $f=Mp$ have the mass, momentum and energy of $M$ and satisfy $m\\le p\\le L$ almost everywhere. For fixed $q,b\\in\\R$ the criterion on this class $\\mathcal C$ is\n\\[\n [\\,\\exists c>0\\ \\forall f\\in\\mathcal C:\\ \\D_B(f)\\ge c E_{W_{q,b}}(f)\\,]\n \\quad\\Longleftrightarrow\\quad\n q<\\kappa\\quad\\text{or}\\quad(q=\\kappa,\\ b\\le j).\n\\]\nHere the equivalence concerns existence of the uniform bound. It remains true under any finite collection of additional constraints $\\int(f-M)a(|v|)\\dd v=0$ for real-analytic profiles on $(0,\\infty)$ bounded near zero and of at most polynomial growth at infinity. The negative statements already hold for radial $p$ with $p-1$ smooth and compactly supported, allowing the support to vary.\n\\end{theorem}",
+      "sha256": "a5002ee441614b5f83300467ddc99d38a0688aadef90501b62b3354106fadee7",
+      "zenodo": {
+        "page": 33,
+        "file": "sharp.tex",
+        "first": 25,
+        "last": 33
+      }
+    },
+    {
+      "id": "9.2",
+      "label": "linear-tail",
+      "title": "Projection onto collision invariants",
+      "comment": "The comparison constant is independent of the projected function.",
+      "title_zh": "投影掉碰撞不变量后的线性估计",
+      "entries": [
+        "P23081.V3.SharpLaw.linear_tail"
+      ],
+      "proofs": [
+        "P23081.V3.SharpLaw.linear_tail",
+        "P23081.V3.Angular.spectral"
+      ],
+      "definitions": [
+        "P23081.Projects",
+        "P23081.mode",
+        "P23081.V3.GaussianL2",
+        "P23081.V3.normMW",
+        "P23081.V3.linearForm"
+      ],
+      "additional_modules": [],
+      "kind": "lemma",
+      "statement": "\\begin{lemma}\\label{linear-tail}\nLet $\\Pi$ be the orthogonal projection in $L^2(M\\dd v)$ onto $\\spn\\{1,v_1,v_2,v_3,|v|^2\\}$. For $g$ in that space of square-integrable functions with $\\int MW_*g^2<\\infty$,\n\\begin{equation}\\label{gs}\n Q_B(g)\\ge c_B \\int M W_* (g-\\Pi g)^2 .\n\\end{equation}\n\\end{lemma}",
+      "sha256": "e767a08020bcdc369ab77f4621207d5ca6c33750be4451f56126fd2cf4455059",
+      "zenodo": {
+        "page": 34,
+        "file": "sharp.tex",
+        "first": 37,
+        "last": 42
+      }
+    },
+    {
+      "id": "9.3",
+      "label": "angular-tail",
+      "title": "A Gaussian upper bound alone",
+      "comment": "Dimension three. The density may vanish.",
+      "title_zh": "允许密度为零时的最优权",
+      "entries": [
+        "P23081.V3.Angular.capped_from_one",
+        "P23081.V3.Angular.moments_from_one"
+      ],
+      "proofs": [
+        "P23081.V3.Angular.capped_from_one",
+        "P23081.V3.Angular.moments_from_one",
+        "P23081.V3.Angular.capped_criterion",
+        "P23081.V3.Angular.capped_moments",
+        "P23081.V3.Angular.angular_tail",
+        "P23081.V3.Radial.from_one"
+      ],
+      "definitions": [
+        "P23081.V3.Capped",
+        "P23081.V3.NormalGas",
+        "P23081.V3.momentRatios",
+        "P23081.V3.A"
+      ],
+      "additional_modules": [],
+      "kind": "corollary",
+      "statement": "\\begin{corollary}\\label{angular-tail}\nIn dimension three let $\\gamma>-3$ and assume only~\\eqref{moment-angle} for the folded density. Fix $L>1$. Among densities with the same mass, momentum and energy as $M$ and with $0\\le f\\le LM$, with or without the additional constraints of Theorem~\\ref{threshold}, one has $\\D_B\\ge cE_W$ uniformly for some $c>0$ if and only if\n\\[\n W(r)\\lesssim A(r) \\qquad(r\\ge1)\n\\]\nfor the profiles of Theorem~\\ref{exact}.\n\\end{corollary}",
+      "sha256": "7236a00e2b7b26c48b551fdb9578af8706cf1c8f7bcde7e83a9af81489be1235",
+      "zenodo": {
+        "page": 36,
+        "file": "sharp.tex",
+        "first": 129,
+        "last": 135
+      }
+    },
+    {
+      "id": "9.4",
+      "label": "classification",
+      "title": "Classification without compensation",
+      "comment": "Membership in the span of the prescribed moments and the exponent bound are separate requirements.",
+      "title_zh": "未补偿权的完整分类",
+      "entries": [
+        "P23081.V3.SharpLaw.moment_classification",
+        "P23081.V3.physical_matches",
+        "P23081.V3.change_field_int",
+        "P23081.Alignment.powerSplit"
+      ],
+      "proofs": [
+        "P23081.V3.SharpLaw.moment_classification",
+        "P23081.V3.SharpLaw.classification",
+        "P23081.V3.physical_matches",
+        "P23081.V3.change_field_int",
+        "P23081.V3.RawLog.split"
+      ],
+      "definitions": [
+        "P23081.represented",
+        "P23081.profiles",
+        "P23081.Matches",
+        "P23081.V3.massEnergy",
+        "P23081.V3.changeField",
+        "P23081.V3.RawLog"
+      ],
+      "additional_modules": [
+        "FiniteWeightedSplit"
+      ],
+      "kind": "corollary",
+      "statement": "\\begin{corollary}\\label{classification}\nUnder the hypotheses of Theorem~\\ref{threshold} with any prescribed finite family of real-analytic radial moment constraints, let $S$ denote the span on $(0,\\infty)$ of $1$, $r^2$, and the prescribed constraint profiles. A uniform bound $\\D_B(f)\\geq \\lambda\\,\\W_q(f)$ ($\\lambda>0$) holds on the class of Theorem~\\ref{threshold} if and only if\n\\[\n w_q\\in S\\qquad\\text{and}\\qquad q\\leq\\gamma+\\nu .\n\\]\n\\end{corollary}",
+      "sha256": "553540f83998e6c2b229de232c5b97cf45066c2a1391282d4e88049fa880d048",
+      "zenodo": {
+        "page": 37,
+        "file": "sharp.tex",
+        "first": 145,
+        "last": 150
+      }
+    },
+    {
+      "id": "10.1",
+      "label": "shell",
+      "title": "Energy outside a speed range",
+      "comment": "The supremum runs over states under common entropy and production caps. It may use different states at different radii.",
+      "title_zh": "高速能量上确界的双边估计",
+      "entries": [
+        "P23081.V3.Angular.shell",
+        "P23081.V3.AngularFamily.shell",
+        "P23081.V3.sup_energy_fin"
+      ],
+      "proofs": [
+        "P23081.V3.Angular.shell",
+        "P23081.V3.AngularFamily.shell",
+        "P23081.V3.sup_energy_fin",
+        "P23081.V3.Angular.instant"
+      ],
+      "definitions": [
+        "P23081.V3.SharpTail",
+        "P23081.V3.energyCeiling",
+        "P23081.V3.energySup",
+        "P23081.V3.lowerTail",
+        "P23081.V3.tailScale",
+        "P23081.V3.tailEnergy"
+      ],
+      "additional_modules": [],
+      "kind": "theorem",
+      "statement": "\\begin{theorem}[Energy above a speed threshold]\\label{shell}\nUnder~\\eqref{moment-angle}, fix any $D_0>0$. Put\n\\[\n \\ell(R)=\\inf_{s\\ge R}\\frac{K(s)}{s^2},\\qquad\n \\mathcal T(R)=\n \\sup_{\\substack{f\\in\\mathcal F_{H_0}\\\\D_B(f)\\le D_0}}\n \\int_{|v|>R}|v|^2f(v)\\dd v .\n\\]\nThen, as $R\\to\\infty$,\n\\[\n \\boxed{\\displaystyle \\mathcal T(R)\\asymp\\frac{1}{1+\\ell(R)}.}\n\\]\nIn particular the energies are uniformly integrable at high speeds exactly when $K(s)/s^2\\to\\infty$.\n\\end{theorem}",
+      "sha256": "2115f80d3791a36b88ebd3d24773d8bf67a2d6cbcf4d93a36d1eda88b6ec60f8",
+      "zenodo": {
+        "page": 37,
+        "file": "closing.tex",
+        "first": 4,
+        "last": 17
+      }
+    },
+    {
+      "id": "10.2",
+      "label": "wp-energy",
+      "title": "Energy and the angular window",
+      "comment": "Both caps are fixed and strictly positive.",
+      "title_zh": "收缩角窗下的高速能量",
+      "entries": [
+        "P23081.V3.Window.wp_energy"
+      ],
+      "proofs": [
+        "P23081.V3.Window.wp_energy"
+      ],
+      "definitions": [
+        "P23081.V3.windowWeight",
+        "P23081.V3.energyCeiling"
+      ],
+      "additional_modules": [],
+      "kind": "corollary",
+      "statement": "\\begin{corollary}\\label{wp-energy}\nFor the nonproduct kernels~\\eqref{wp-kernel}, define $\\mathcal T_p(R)$ as in Theorem~\\ref{shell} with $B=B_p$. For every fixed $H_0,D_0>0$,\n\\[\n \\mathcal T_p(R)\\asymp\\frac{1}{1+W_p(R)}\\qquad(R\\to\\infty).\n\\]\n\\end{corollary}",
+      "sha256": "9f8acf156cf08c3c245ed9bb99c139762fdd8c435ac6a256e837c5f9fb1f3e91",
+      "zenodo": {
+        "page": 38,
+        "file": "closing.tex",
+        "first": 59,
+        "last": 64
+      }
+    },
+    {
+      "id": "A.1",
+      "label": "cloud",
+      "title": "Two speed measurements in a hard-sphere cloud",
+      "comment": "Uniqueness concerns the specified Gaussian ball. Time and constants are common to the family.",
+      "title_zh": "硬球气体的两个速度信号和熵产生",
+      "entries": [
+        "P23081.V3.paper_family",
+        "P23081.V3.common_family",
+        "P23081.V3.cloud",
+        "P23081.GasMild.unique"
+      ],
+      "proofs": [
+        "P23081.V3.paper_family",
+        "P23081.V3.common_family",
+        "P23081.V3.cloud",
+        "P23081.V3.SelectedCloud.regular",
+        "P23081.V3.continuous_cloud",
+        "P23081.V3.cloud_budget",
+        "P23081.gasProfileExists",
+        "P23081.GasMild.unique",
+        "P23081.GasMild.impactLaw",
+        "P23081.CloudWindow.hTheorem"
+      ],
+      "definitions": [
+        "P23081.V3.SelectedCloud",
+        "P23081.GasProfile",
+        "P23081.PaperCloud",
+        "P23081.CloudWindow",
+        "P23081.GasMild",
+        "P23081.slowScore",
+        "P23081.fastScore",
+        "P23081.movingEntropy"
+      ],
+      "additional_modules": [],
+      "kind": "theorem",
+      "statement": "\\begin{theorem}\\label{cloud}\nThere exist constants $T,c,C>0$ independent of $\\eps$ such that, for all sufficiently small $\\eps>0$, the mild solution $f_\\eps$ to the hard-sphere Boltzmann equation on $[0,T]\\times\\R^6$ satisfies\n\\begin{align}\n \\tfrac12\\eps\\leq S_a(t)&\\leq \\tfrac32\\eps\n       &&(a=a_-,a_+,\\quad 0\\leq t\\leq T),\\label{signal}\\\\\n c\\eps^2\\leq\\int_0^T\\mathcal P(t)\\dd t&\\leq C\\eps^2 .\\label{budget}\n\\end{align}\nMoreover, uniformly for $t\\in[0,T]$ and $q\\in\\{-1,1\\}$,\n\\begin{equation}\\label{moving}\n \\int_{\\R^6} w_q(|v|) f_\\eps(t,z)\\log\\frac{f_\\eps(t,z)}{F(t,z)}\\dd z\n   =\\int_{\\R^6} w_q(|v|)\\big(f_\\eps(t,z)-F(t,z)\\big)\\dd z+O(\\eps^2)\n   =\\eps+O(t\\eps+\\eps^2).\n\\end{equation}\n\\end{theorem}",
+      "sha256": "33cc54aaa5f7f35b13dbfacc4c909414a73f771cbe7014f667b09eddbcc3416a",
+      "zenodo": {
+        "page": 39,
+        "file": "hard-spheres.tex",
+        "first": 36,
+        "last": 49
+      }
+    },
+    {
+      "id": "A.2",
+      "label": "particles",
+      "title": "Particle measurements and averages",
+      "comment": "The joint event concerns a prescribed time and two time averages. The mean-square estimate is uniform in time. See the literature note.",
+      "title_zh": "粒子读数和时间平均的联合检测",
+      "entries": [
+        "P23081.V3.SelectedCloud.readings",
+        "P23081.PaperCloud.particles",
+        "P23081.CloudWindow.evolved"
+      ],
+      "proofs": [
+        "P23081.V3.SelectedCloud.readings",
+        "P23081.PaperCloud.particles",
+        "P23081.CloudWindow.physicalDensity",
+        "P23081.uniformPower",
+        "P23081.diameterPowerRange",
+        "P23081.CloudWindow.evolved"
+      ],
+      "definitions": [
+        "P23081.diameterPower",
+        "P23081.PhysicalPower",
+        "P23081.empiricalVelocity",
+        "P23081.fourReadings",
+        "P23081.windowAverage"
+      ],
+      "additional_modules": [],
+      "kind": "corollary",
+      "statement": "\\begin{corollary}\\label{particles}\nThere exists an exponent $\\theta\\in(0,1]$ such that, uniformly for $t\\in[0,T]$ and small $\\eps,\\delta>0$,\n\\[\n \\mathbb E\\big|X_a(t)-S_a(t)\\big|^2 \\leq C\\|a\\|_\\infty^2\\delta^\\theta .\n\\]\nAt any prescribed time $t\\in[0,T]$, if $\\delta^\\theta=o(\\eps^2)$, both empirical readings $X_{a_-}(t)$ and $X_{a_+}(t)$ (as well as their time averages over $[0,T]$) simultaneously exceed $\\eps/4$ with probability tending to~$1$.\n\\end{corollary}",
+      "sha256": "4102889b1273d09929ef5d16c5ae0142ddecd29e29afcdba9c8661820ad3588e",
+      "zenodo": {
+        "page": 41,
+        "file": "hard-spheres.tex",
+        "first": 93,
+        "last": 99
+      }
+    },
+    {
+      "id": "A.3",
+      "label": "test",
+      "title": "Optimal error for observing a trajectory",
+      "comment": "Equal priors. A complete trajectory contains its initial condition. The microscopic flow is reversible almost surely.",
+      "title_zh": "最优判别误差与完整轨道",
+      "entries": [
+        "P23081.movingSnapshotTesting",
+        "P23081.trajectoryTesting",
+        "P23081.movieSmall"
+      ],
+      "proofs": [
+        "P23081.movingSnapshotTesting",
+        "P23081.trajectoryTesting",
+        "P23081.movieSmall",
+        "P23081.CloudWindow.testingInformation",
+        "P23081.kineticInitialEq"
+      ],
+      "definitions": [
+        "P23081.bayes",
+        "P23081.risks",
+        "P23081.observedError",
+        "P23081.snapshotFlow",
+        "P23081.movie",
+        "P23081.normalCDF",
+        "P23081.kineticInitial"
+      ],
+      "additional_modules": [],
+      "kind": "proposition",
+      "statement": "\\begin{proposition}\\label{test}\nAssign the two preparations equal prior probabilities $1/2$. As $\\delta,\\eps\\downarrow 0$ with $\\eps/\\delta\\to\\tau\\in[0,\\infty]$, the minimal Bayes error probability for distinguishing $P_\\eps^\\delta(t)$ from $P_0^\\delta(t)$ at any time $t\\geq 0$ converges to\n\\[\n G\\!\\left(-\\tfrac12\\tau\\sqrt{I_h}\\right)\n\\]\n(interpreted as $0$ when $\\tau=\\infty$). Observing the entire microscopic trajectory over time yields the exact same optimal error probability.\n\\end{proposition}",
+      "sha256": "dd944d85013b04b0125747554c88827e18a63ba3f7851823d0adff6131646cf5",
+      "zenodo": {
+        "page": 41,
+        "file": "hard-spheres.tex",
+        "first": 120,
+        "last": 126
+      }
+    },
+    {
+      "id": "B.1",
+      "label": "defect",
+      "title": "Information of an unlabelled cloud",
+      "comment": "The reference count is Poisson and the cost is scaled by δ². The limiting increment fixes a small positive perturbation.",
+      "title_zh": "无标号快照的信息缺口",
+      "entries": [
+        "P23081.V3.SelectedCloud.defect",
+        "P23081.V3.SelectedCloud.defect_limit",
+        "P23081.CloudWindow.unorderedInformation"
+      ],
+      "proofs": [
+        "P23081.V3.SelectedCloud.defect",
+        "P23081.V3.SelectedCloud.defect_limit",
+        "P23081.CloudWindow.unorderedInformation",
+        "P23081.PaperCloud.paperDefect"
+      ],
+      "definitions": [
+        "P23081.snapshotCost",
+        "P23081.bridgeScale",
+        "P23081.InformationBounds",
+        "P23081.informationRise"
+      ],
+      "additional_modules": [],
+      "kind": "theorem",
+      "statement": "\\begin{theorem}\\label{defect}\nWith the exponent $\\theta\\in(0,1]$ of Corollary~\\ref{particles}, for all sufficiently small $\\delta>0$,\n\\begin{equation}\\label{bridge}\n \\sup_{0\\leq t\\leq T}\n \\left|J_\\delta(t)-J_\\delta(0)-\\int_0^t\\mathcal P(s)\\dd s\\right|\n \\leq C\\delta^\\theta(1+|\\log\\delta|),\\qquad\n J_\\delta(0)=\\frac{\\delta}{12\\sqrt\\pi}+O(\\delta^2) ,\n\\end{equation}\nwith constants uniform over the preparations in Theorem~\\ref{cloud}. In particular, at fixed small $\\eps>0$, the limiting dynamical increase in global information cost over $[0,T]$ is $\\Theta(\\eps^2)$, whereas both macroscopic speed signals $S_{a_\\pm}(t)$ remain $\\Theta(\\eps)$.\n\\end{theorem}",
+      "sha256": "4a648176a8cf775661be80c73e0db4a35245c1893e4523f72aa53cead5439e99",
+      "zenodo": {
+        "page": 43,
+        "file": "information.tex",
+        "first": 16,
+        "last": 25
+      }
+    },
+    {
+      "id": "B.2",
+      "label": "twoscores",
+      "title": "Information from two speed scores",
+      "comment": "The joint limit retains the logarithmic factor in the smallness condition.",
+      "title_zh": "两个速度读数与信息增量",
+      "entries": [
+        "P23081.V3.SelectedCloud.twoscores",
+        "P23081.PaperCloud.uniformTwoScores"
+      ],
+      "proofs": [
+        "P23081.V3.SelectedCloud.twoscores",
+        "P23081.PaperCloud.uniformTwoScores",
+        "P23081.paperJoint"
+      ],
+      "definitions": [
+        "P23081.JointScale",
+        "P23081.compared",
+        "P23081.speedReading"
+      ],
+      "additional_modules": [],
+      "kind": "corollary",
+      "statement": "\\begin{corollary}\\label{twoscores}\nIn the joint limit $\\delta,\\eps\\downarrow 0$ with $\\delta^\\theta(1+|\\log\\delta|)=o(\\eps^2)$, there exist constants $0<c<C$ such that with probability tending to~$1$ under $P_\\eps^\\delta$, simultaneously for $a=a_-$ and $a=a_+$,\n\\[\n c\\,X_a(T)^2\\leq J_\\delta(T)-J_\\delta(0)\\leq C\\,X_a(T)^2 ,\n\\]\nwhereas under the reference law $P_0^\\delta$ both readings satisfy $X_a(T)=o(\\eps)$ in probability.\n\\end{corollary}",
+      "sha256": "61165a2ec7bdfe1089db9e50baf919f91682aa270974e28c16799ce1271a3f09",
+      "zenodo": {
+        "page": 45,
+        "file": "information.tex",
+        "first": 64,
+        "last": 70
+      }
+    },
+    {
+      "id": "C.1",
+      "label": "best",
+      "title": "Optimal independent sampling of a cloud",
+      "comment": "Keep the actual count law. The optimum uses the pooled marginal and the cost is per expected particle. See the literature note.",
+      "title_zh": "最优独立采样及其初值",
+      "entries": [
+        "P23081.V3.SelectedCloud.best",
+        "P23081.V3.SelectedCloud.optimizer",
+        "P23081.CloudWindow.initialPool"
+      ],
+      "proofs": [
+        "P23081.V3.SelectedCloud.best",
+        "P23081.V3.SelectedCloud.optimizer",
+        "P23081.CloudWindow.initialPool",
+        "P23081.PaperCloud.bestLimit",
+        "P23081.CloudWindow.paperOptimizer",
+        "P23081.CloudWindow.samplingBounds"
+      ],
+      "definitions": [
+        "P23081.SamplerProfile",
+        "P23081.optimalCost",
+        "P23081.unorderedRisk",
+        "P23081.InitialSamplingBounds",
+        "P23081.SamplingBounds",
+        "P23081.pooledTuple"
+      ],
+      "additional_modules": [],
+      "kind": "theorem",
+      "statement": "\\begin{theorem}\\label{best}\nAfter decreasing $T>0$ if necessary, let $L_\\delta=1+|\\log\\delta|$ and take $\\theta\\in(0,1]$ as in Corollary~\\ref{particles} (reducing $\\theta$ if needed). For all sufficiently small $\\eps,\\delta>0$, uniformly for $0\\leq t\\leq T$ and $1\\leq s\\leq|\\log\\delta|$, with $f_t=f_\\eps(t)$,\n\\begin{align}\n \\operatorname{KL}(g_{s,t}\\mid f_t^{\\otimes s})\n    &\\leq C\\delta^\\theta L_\\delta ,\\label{few}\\\\\n \\left|C_\\delta(t)-C_\\delta(0)-\\int_0^t\\mathcal P(r)\\dd r\\right|\n    &\\leq C\\delta^\\theta L_\\delta .\\label{many}\n\\end{align}\nFor each $t\\in[0,T]$, the infimum defining $C_\\delta(t)$ is uniquely attained (up to Lebesgue-null sets) at $g=g_{1,t}$. Moreover, at $t=0$ one has $\\operatorname{KL}(\\pi_\\delta\\mid\\operatorname{Pois}(\\delta^{-2}))=O(1)$, $\\operatorname{KL}(g_{1,0}\\mid f_0)=O(\\delta^2)$, and the exact initial correlation cost\n\\begin{equation}\\label{initC}\n C_\\delta(0)=\\frac{\\delta}{12\\sqrt\\pi}+O(\\delta^2).\n\\end{equation}\n\\end{theorem}",
+      "sha256": "3207c718960c0d28135e41fed3a8560305166f5fcc451676121354206baec821",
+      "zenodo": {
+        "page": 45,
+        "file": "sampling.tex",
+        "first": 13,
+        "last": 25
+      }
+    },
+    {
+      "id": "C.2",
+      "label": "ordinary",
+      "title": "Ordinary sampling without replacement",
+      "comment": "Condition on N ≥ s first. The optimal product uses the ordinary one-label marginal, which need not equal the pooled marginal.",
+      "title_zh": "普通无放回抽样与最优边缘",
+      "entries": [
+        "P23081.V3.uniform_ordinary",
+        "P23081.V3.SelectedCloud.best",
+        "P23081.V3.ordinary_optimum"
+      ],
+      "proofs": [
+        "P23081.V3.uniform_ordinary",
+        "P23081.V3.sampling_limits",
+        "P23081.V3.ordinary_optimum",
+        "P23081.V3.SelectedCloud.best"
+      ],
+      "definitions": [
+        "P23081.V3.OrdinaryBounds",
+        "P23081.V3.LabelOptimizer",
+        "P23081.V3.drawEx",
+        "P23081.V3.sampleInf",
+        "P23081.ordinaryLaw",
+        "P23081.draw",
+        "P23081.drawNormalized",
+        "P23081.eligible",
+        "P23081.eventTV",
+        "P23081.tupleCount"
+      ],
+      "additional_modules": [],
+      "kind": "corollary",
+      "statement": "\\begin{corollary}\\label{ordinary}\nLet $U_{s,t}$ denote the law of an ordered uniform sample of $s$ particles drawn without replacement conditional on $N\\geq s$. In the regime of Theorem~\\ref{best}, uniformly for $0\\leq t\\leq T$ and $1\\leq s\\leq|\\log\\delta|$,\n\\[\n \\|U_{s,t}-g_{1,t}^{\\otimes s}\\|_{\\rm TV}\n \\leq C(\\delta^{\\theta/2}+s\\delta^\\theta).\n\\]\nFor the kinetic product there is also a relative entropy estimate. Put $\\xi=\\min(\\theta,1/3)$. Then\n\\[\n \\inf_g\\operatorname{KL}(U_{s,t}\\mid g^{\\otimes s})\n \\le\\operatorname{KL}(U_{s,t}\\mid f_t^{\\otimes s})\n \\le C\\delta^\\xi L_\\delta .\n\\]\nThe optimizer is the one-label marginal of this sampling protocol.\n\\end{corollary}",
+      "sha256": "2b2f9859c8a3592522a0c291ef2250aecced1aeb528bfef5d2da6040946a4876",
+      "zenodo": {
+        "page": 47,
+        "file": "sampling.tex",
+        "first": 105,
+        "last": 118
+      }
+    },
+    {
+      "id": "S01",
+      "label": "conventions",
+      "title": "Measurable representatives and compensation",
+      "comment": "Changing a density on a null set preserves the relevant integrals.",
+      "title_zh": "密度代表、零值和权的约定",
+      "entries": [
+        "P23081.V3.gas_iff_original",
+        "P23081.V3.Gas.signed_info",
+        "P23081.V3.controls_representatives"
+      ],
+      "proofs": [
+        "P23081.V3.gas_iff_original",
+        "P23081.V3.Gas.signed_info",
+        "P23081.V3.lebesgue_gas",
+        "P23081.V3.outgoing_ae",
+        "P23081.V3.diss_congr_ae",
+        "P23081.V3.entropy_congr_ae",
+        "P23081.V3.moment_congr_ae",
+        "P23081.V3.landau_congr_ae",
+        "P23081.V3.controls_representatives",
+        "P23081.V3.weight_convention"
+      ],
+      "definitions": [
+        "P23081.V3.OriginalGas",
+        "P23081.V3.LebesgueGas",
+        "P23081.V3.plusSpeed"
+      ],
+      "additional_modules": [],
+      "kind": "supplement"
+    },
+    {
+      "id": "S02",
+      "label": "orders",
+      "title": "Moment threshold and hard spheres",
+      "comment": "The predicted order can exceed two. In that case no allowed order reaches the threshold.",
+      "title_zh": "指数矩的临界阶与硬球特例",
+      "entries": [
+        "P23081.V3.PolarClass.strong_order",
+        "P23081.V3.strong_order_soft",
+        "P23081.V3.Angular.spheres"
+      ],
+      "proofs": [
+        "P23081.V3.PolarClass.strong_order",
+        "P23081.V3.strong_order_soft",
+        "P23081.V3.gaussian_exponent_identity",
+        "P23081.V3.strong_order_spheres",
+        "P23081.V3.Angular.spheres"
+      ],
+      "definitions": [
+        "P23081.V3.strongOrder"
+      ],
+      "additional_modules": [],
+      "kind": "supplement"
+    },
+    {
+      "id": "S03",
+      "label": "compact",
+      "title": "Compactness and quantitative stability",
+      "comment": "The square-root estimate, compactness, linearized limit and density spikes have separate roles.",
+      "title_zh": "从小耗散到定量稳定性",
+      "entries": [
+        "P23081.V3.Angular.fixed_gap",
+        "P23081.V3.compact_density",
+        "P23081.V3.compact_variation",
+        "P23081.V3.Angular.zero_limit",
+        "P23081.V3.HasBand.spikes"
+      ],
+      "proofs": [
+        "P23081.V3.Angular.fixed_gap",
+        "P23081.V3.Angular.uniform_gap",
+        "P23081.V3.Angular.a_tail",
+        "P23081.V3.compact_density",
+        "P23081.V3.compact_variation",
+        "P23081.V3.Angular.zero_limit",
+        "P23081.V3.Angular.exp_zero_limit",
+        "P23081.V3.Angular.free_stable",
+        "P23081.V3.Angular.heavy_stability",
+        "P23081.V3.HasBand.spikes"
+      ],
+      "definitions": [
+        "P23081.V3.HasBand"
+      ],
+      "additional_modules": [],
+      "kind": "supplement"
+    },
+    {
+      "id": "S04",
+      "label": "temperatures",
+      "title": "Two temperature tests",
+      "comment": "A cold core obstructs the inequality. A fast shell bounds the power of the weight.",
+      "title_zh": "两温度族与两种失效机制",
+      "entries": [
+        "P23081.V3.HeatAngular.two_temperature",
+        "P23081.V3.HeatPath.in_class",
+        "P23081.V3.PolarClass.heat_witnesses"
+      ],
+      "proofs": [
+        "P23081.V3.HeatTest.gas",
+        "P23081.V3.HeatAngular.two_temperature",
+        "P23081.V3.HeatPath.in_class",
+        "P23081.V3.HeatPath.local_limit",
+        "P23081.V3.HeatPath.core",
+        "P23081.V3.HeatTest.regular",
+        "P23081.V3.PolarClass.heat_index",
+        "P23081.V3.PolarClass.heat_witnesses",
+        "P23081.V3.HeatFailure.uncontrolled"
+      ],
+      "definitions": [
+        "P23081.V3.twoMix",
+        "P23081.V3.coldVar",
+        "P23081.V3.bulkShare",
+        "P23081.V3.rareShare",
+        "P23081.V3.HeatFailure"
+      ],
+      "additional_modules": [],
+      "kind": "supplement"
+    },
+    {
+      "id": "S05",
+      "label": "radial-law",
+      "title": "Other radial factors",
+      "comment": "Retain local integrability at zero, a lower bound on compact annuli and power comparison at infinity.",
+      "title_zh": "一般径向碰撞因子",
+      "entries": [
+        "P23081.V3.RadialFactor.exact",
+        "P23081.V3.RadialFactor.power_law"
+      ],
+      "proofs": [
+        "P23081.V3.RadialFactor.exact",
+        "P23081.V3.RadialFactor.power_law"
+      ],
+      "definitions": [
+        "P23081.V3.RadialFactor"
+      ],
+      "additional_modules": [],
+      "kind": "supplement"
+    },
+    {
+      "id": "S06",
+      "label": "decay",
+      "title": "Exponential decay along a given trajectory",
+      "comment": "Assume conservation, absolutely continuous entropy and the entropy inequality. General existence is outside this implication.",
+      "title_zh": "沿给定轨道的指数衰减",
+      "entries": [
+        "P23081.V3.Controls.relaxation",
+        "P23081.V3.Angular.relaxation",
+        "P23081.Alignment.decayFromSublevel",
+        "P23081.Alignment.zeroInitial"
+      ],
+      "proofs": [
+        "P23081.V3.EntropyTrajectory.decreasing",
+        "P23081.V3.EntropyTrajectory.level",
+        "P23081.V3.EntropyTrajectory.loss",
+        "P23081.V3.Controls.relaxation",
+        "P23081.V3.Angular.relaxation"
+      ],
+      "definitions": [
+        "P23081.V3.EntropyTrajectory"
+      ],
+      "additional_modules": [
+        "InitialEntropy"
+      ],
+      "kind": "supplement"
+    },
+    {
+      "id": "S07",
+      "label": "counts",
+      "title": "Angular integrals and logarithmic corrections",
+      "comment": "The two angular counts can have different orders.",
+      "title_zh": "截断积分、二倍尺度估计和临界对数修正",
+      "entries": [
+        "P23081.V3.Angular.cumulative",
+        "P23081.V3.Angular.cut_double",
+        "P23081.V3.Angular.table"
+      ],
+      "proofs": [
+        "P23081.V3.Angular.cumulative",
+        "P23081.V3.Angular.cut_gap",
+        "P23081.V3.Angular.cut_double",
+        "P23081.V3.Angular.vanish_count",
+        "P23081.V3.Angular.vanish_log",
+        "P23081.V3.Angular.cost_to_count",
+        "P23081.V3.Angular.count_floor",
+        "P23081.V3.Angular.table",
+        "P23081.V3.NearLog.orders",
+        "P23081.V3.NearLog.exact_limits",
+        "P23081.V3.NearLog.borderline"
+      ],
+      "definitions": [
+        "P23081.V3.NearLog"
+      ],
+      "additional_modules": [],
+      "kind": "supplement"
+    },
+    {
+      "id": "S08",
+      "label": "border",
+      "title": "A borderline singularity",
+      "comment": "For the displayed logarithmically softened inverse cube the strong threshold is strict.",
+      "title_zh": "近二次奇异性的边界例子",
+      "entries": [
+        "P23081.V3.NearLog.border_count",
+        "P23081.V3.NearLog.strong_border"
+      ],
+      "proofs": [
+        "P23081.V3.invLog_integral",
+        "P23081.V3.NearLog.border_count",
+        "P23081.V3.NearLog.border_orders",
+        "P23081.V3.NearLog.borderkinetic",
+        "P23081.V3.NearLog.strong_border"
+      ],
+      "definitions": [
+        "P23081.V3.invLogMoment"
+      ],
+      "additional_modules": [],
+      "kind": "supplement"
+    },
+    {
+      "id": "S09",
+      "label": "created",
+      "title": "Decay after moment production",
+      "comment": "Use the quoted moment bounds at positive times and the corresponding change of variables. See the literature note.",
+      "title_zh": "给定矩产生估计后的衰减",
+      "entries": [
+        "P23081.V3.PolarClass.rate_of_creation",
+        "P23081.V3.dilate_moment"
+      ],
+      "proofs": [
+        "P23081.V3.created_cutoff",
+        "P23081.V3.created_gain",
+        "P23081.V3.PolarClass.positive_time",
+        "P23081.V3.PolarClass.rate_of_creation",
+        "P23081.V3.dilate_energy",
+        "P23081.V3.dilate_moment",
+        "P23081.V3.dilate_product"
+      ],
+      "definitions": [
+        "P23081.V3.createdOrder",
+        "P23081.V3.stateLaw",
+        "P23081.V3.lawWeight"
+      ],
+      "additional_modules": [],
+      "kind": "supplement"
+    },
+    {
+      "id": "S10",
+      "label": "diffusion",
+      "title": "Grazing and Landau estimates",
+      "comment": "The passage to weak derivatives is away from the diagonal. The converse uses translated Gaussians.",
+      "title_zh": "掠射归一化、弱导数和最优性",
+      "entries": [
+        "P23081.V3.grazing_mass",
+        "P23081.V3.landau_belts",
+        "P23081.V3.landau_trial"
+      ],
+      "proofs": [
+        "P23081.V3.grazing_angular",
+        "P23081.V3.grazing_mass",
+        "P23081.V3.uniform_boltzmann",
+        "P23081.V3.belt_limit",
+        "P23081.V3.landau_belts",
+        "P23081.V3.landau_trial",
+        "P23081.V3.landau_necessary"
+      ],
+      "definitions": [
+        "P23081.V3.GrazingBound",
+        "P23081.V3.classicalField"
+      ],
+      "additional_modules": [],
+      "kind": "supplement"
+    },
+    {
+      "id": "S11",
+      "label": "windows",
+      "title": "Displacements and the window transition",
+      "comment": "Both the kinetic factor and the angular support vary with speed.",
+      "title_zh": "收缩角窗的过渡速度和位移",
+      "entries": [
+        "P23081.V3.Window.transitions",
+        "P23081.V3.Window.singular_step",
+        "P23081.V3.Window.two_example"
+      ],
+      "proofs": [
+        "P23081.V3.Window.transitions",
+        "P23081.V3.Window.singular_step",
+        "P23081.V3.narrow_step_limit",
+        "P23081.V3.Window.order_one",
+        "P23081.V3.Window.two_example",
+        "P23081.V3.Window.p_one",
+        "P23081.V3.Window.p_two"
+      ],
+      "definitions": [
+        "P23081.V3.stepLog",
+        "P23081.V3.wpIndex"
+      ],
+      "additional_modules": [],
+      "kind": "supplement"
+    },
+    {
+      "id": "S12",
+      "label": "peaks",
+      "title": "Dips between speed shells",
+      "comment": "Dyadic comparability alone does not guarantee the indicated inward comparison.",
+      "title_zh": "壳层间的陡降例子",
+      "entries": [
+        "P23081.V3.peak_profiles",
+        "P23081.V3.peak_limits",
+        "P23081.V3.no_inward_both"
+      ],
+      "proofs": [
+        "P23081.V3.peak_floor",
+        "P23081.V3.peak_profiles",
+        "P23081.V3.peak_both",
+        "P23081.V3.no_inward_both",
+        "P23081.V3.peak_limits",
+        "P23081.V3.peak_not_strong",
+        "P23081.V3.peak_exponential"
+      ],
+      "definitions": [
+        "P23081.V3.peakB",
+        "P23081.V3.PeakContrast"
+      ],
+      "additional_modules": [],
+      "kind": "supplement"
+    },
+    {
+      "id": "S13",
+      "label": "signs",
+      "title": "Signed logarithms and variations",
+      "comment": "The entropy difference can also contain a weighted mass term. The splitting identities include their integrability conditions.",
+      "title_zh": "二阶展开、符号与扰动的正则性",
+      "entries": [
+        "P23081.weightedIdentity",
+        "P23081.Family.weightedSigns",
+        "P23081.V3.second_order",
+        "P23081.Alignment.finiteSplit",
+        "P23081.Alignment.compensatedForm",
+        "P23081.Alignment.powerSplit",
+        "P23081.Alignment.entropyIdentity",
+        "P23081.Alignment.fixedBoth"
+      ],
+      "proofs": [
+        "P23081.V3.denominator_expansions",
+        "P23081.V3.second_order",
+        "P23081.V3.weighted_cubic",
+        "P23081.Family.weightedSlope",
+        "P23081.Family.weightedSigns",
+        "P23081.weightedIdentity",
+        "P23081.sphereMain",
+        "P23081.SphereWitness.normalized",
+        "P23081.SphereWitness.uniformBounds"
+      ],
+      "definitions": [
+        "P23081.V3.SecondOrder",
+        "P23081.energy",
+        "P23081.entropyChange",
+        "P23081.weightedH",
+        "P23081.Family",
+        "P23081.SphereFailure"
+      ],
+      "additional_modules": [
+        "FiniteWeightedSplit",
+        "ArbitraryWeight"
+      ],
+      "kind": "supplement"
+    },
+    {
+      "id": "S14",
+      "label": "fold",
+      "title": "Folding the collision sphere",
+      "comment": "The two hemispheres and the factor in the dissipation are kept in the comparison.",
+      "title_zh": "全角积分与折叠约定",
+      "entries": [
+        "P23081.V3.diss_folding",
+        "P23081.V3.sphereQ_agrees",
+        "P23081.V3.kernel_angular"
+      ],
+      "proofs": [
+        "P23081.V3.maxwell_three",
+        "P23081.V3.sphere_three",
+        "P23081.V3.full_moment",
+        "P23081.V3.kernel_angular",
+        "P23081.V3.fold_angular",
+        "P23081.V3.sphere_agrees",
+        "P23081.V3.sphere_smooth",
+        "P23081.V3.sphereQ_agrees",
+        "P23081.V3.diss_folding"
+      ],
+      "definitions": [
+        "P23081.V3.foldDensity",
+        "P23081.Kernel",
+        "P23081.sphereD",
+        "P23081.sphereQ"
+      ],
+      "additional_modules": [],
+      "kind": "supplement"
+    },
+    {
+      "id": "S15",
+      "label": "near-gaussian",
+      "title": "Upper envelope and logarithmic weights",
+      "comment": "Square-root distance and compensated entropy are comparable under the upper bound. Zeros are allowed.",
+      "title_zh": "密度上界、补偿熵及 Debye–Yukawa 例子",
+      "entries": [
+        "P23081.V3.Capped.equivalent",
+        "P23081.V3.NearLog.debye_tail"
+      ],
+      "proofs": [
+        "P23081.V3.Capped.log_bound",
+        "P23081.V3.Capped.equivalent",
+        "P23081.V3.capped_every_gaussian",
+        "P23081.V3.NearLog.debye_count",
+        "P23081.V3.NearLog.debye_delta",
+        "P23081.V3.NearLog.debye_double",
+        "P23081.V3.NearLog.debye_profile",
+        "P23081.V3.NearLog.debye_tail"
+      ],
+      "definitions": [
+        "P23081.V3.Capped",
+        "P23081.V3.normCost"
+      ],
+      "additional_modules": [],
+      "kind": "supplement"
+    },
+    {
+      "id": "S16",
+      "label": "energy-examples",
+      "title": "Energy tails and diffusion",
+      "comment": "A time-integrated estimate assumes the indicated trajectory and entropy inequality. The lower examples concern single states.",
+      "title_zh": "能量尾的特例和扩散端点",
+      "entries": [
+        "P23081.V3.Angular.instant",
+        "P23081.V3.Angular.finite_energy",
+        "P23081.V3.PowerAngular.border_energy",
+        "P23081.V3.landau_shell"
+      ],
+      "proofs": [
+        "P23081.V3.Angular.instant",
+        "P23081.V3.Angular.finite_energy",
+        "P23081.V3.PowerAngular.border_energy",
+        "P23081.V3.PowerAngular.critical_energy",
+        "P23081.V3.landau_shell"
+      ],
+      "definitions": [
+        "P23081.V3.InstantTail",
+        "P23081.V3.SharpTail"
+      ],
+      "additional_modules": [],
+      "kind": "supplement"
+    },
+    {
+      "id": "S17",
+      "label": "inverse-powers",
+      "title": "Inverse-power potentials",
+      "comment": "The relation between a potential and the scattering exponents is a physical input. The stated thresholds follow by substitution.",
+      "title_zh": "逆幂势的临界阶和例外参数",
+      "entries": [
+        "P23081.V3.inverse_exponents",
+        "P23081.V3.inverse_strong",
+        "P23081.V3.inverse_capped_three"
+      ],
+      "proofs": [
+        "P23081.V3.model_interaction",
+        "P23081.V3.inverse_exponents",
+        "P23081.V3.critical_powers",
+        "P23081.V3.inverse_failure",
+        "P23081.V3.inverse_moment",
+        "P23081.V3.inverse_strong",
+        "P23081.V3.inverse_capped_three",
+        "P23081.V3.order_decreases",
+        "P23081.V3.order_tends"
+      ],
+      "definitions": [
+        "P23081.V3.kineticExponent",
+        "P23081.V3.angularExponent",
+        "P23081.V3.inverseGain",
+        "P23081.V3.criticalOrder"
+      ],
+      "additional_modules": [],
+      "kind": "supplement"
+    },
+    {
+      "id": "S18",
+      "label": "cloud-model",
+      "title": "Collision law for the cloud",
+      "comment": "Includes normalization, local moments and entropy balance for the constructed family.",
+      "title_zh": "硬球云的碰撞测度与熵收支",
+      "entries": [
+        "P23081.V3.cloud_int",
+        "P23081.V3.cloud_budget",
+        "P23081.CloudWindow.paperBudget",
+        "P23081.GasMild.weightedRelative"
+      ],
+      "proofs": [
+        "P23081.V3.cloud_int",
+        "P23081.V3.cloud_point",
+        "P23081.V3.cloud_rate",
+        "P23081.V3.cloud_budget",
+        "P23081.V3.continuous_cloud",
+        "P23081.GasMild.weightedRelative",
+        "P23081.CloudWindow.paperBudget",
+        "P23081.SphereWitness.localMoments"
+      ],
+      "definitions": [
+        "P23081.V3.cloudKernel",
+        "P23081.V3.cloudEntropy",
+        "P23081.initialCloud",
+        "P23081.freeCloud"
+      ],
+      "additional_modules": [],
+      "kind": "supplement"
+    },
+    {
+      "id": "S19",
+      "label": "information",
+      "title": "Testing and information",
+      "comment": "The time argument uses the law of the microscopic flow. Information about a complete cloud has a different normalization from an ordinary sample.",
+      "title_zh": "统计信息、流不变性和观测",
+      "entries": [
+        "P23081.kineticCubic",
+        "P23081.cloudCubic",
+        "P23081.CloudWindow.testingInformation"
+      ],
+      "proofs": [
+        "P23081.kineticCubic",
+        "P23081.cloudCubic",
+        "P23081.CloudWindow.testingInformation",
+        "P23081.GasProfile.informationPos",
+        "P23081.kineticInitialEq",
+        "P23081.CloudWindow.evolvedInformation",
+        "P23081.PaperCloud.fixedInformation"
+      ],
+      "definitions": [
+        "P23081.initialEnsemble",
+        "P23081.evolve",
+        "P23081.countLaw"
+      ],
+      "additional_modules": [],
+      "kind": "supplement"
+    },
+    {
+      "id": "S20",
+      "label": "limits",
+      "title": "Small samples versus the entire cloud",
+      "comment": "The sample size and time may vary with diameter. A positive full-cloud increment is asserted for fixed small ε at time T.",
+      "title_zh": "随直径变化的抽样极限",
+      "entries": [
+        "P23081.V3.sampling_limits",
+        "P23081.PaperCloud.bestLimit",
+        "P23081.V3.SelectedCloud.defect_limit"
+      ],
+      "proofs": [
+        "P23081.V3.sampling_limits",
+        "P23081.PaperCloud.bestLimit",
+        "P23081.V3.SelectedCloud.defect_limit"
+      ],
+      "definitions": [
+        "P23081.V3.sampleInf",
+        "P23081.V3.OrdinaryBounds"
+      ],
+      "additional_modules": [],
+      "kind": "supplement"
+    }
+  ],
+  "extra": {
+    "ArbitraryWeight": [
+      "P23081.Alignment.entropyIdentity",
+      "P23081.Alignment.fixedBoth"
+    ],
+    "ComparableCollisions": [
+      "P23081.Alignment.agrees",
+      "P23081.Alignment.compareAE",
+      "P23081.Alignment.transferAE",
+      "P23081.Alignment.comparableCriterion",
+      "P23081.Alignment.CollisionWeight",
+      "P23081.Alignment.asCollision",
+      "P23081.Alignment.collisionD",
+      "P23081.Alignment.collisionControls"
+    ],
+    "FiniteWeightedSplit": [
+      "P23081.Alignment.finiteSplit",
+      "P23081.Alignment.compensatedForm",
+      "P23081.Alignment.powerSplit"
+    ],
+    "InitialEntropy": [
+      "P23081.Alignment.decayFromSublevel",
+      "P23081.Alignment.zeroInitial"
+    ],
+    "MomentSquare": [
+      "P23081.Alignment.segmentLog",
+      "P23081.Alignment.shortLog",
+      "P23081.Alignment.nearLoss",
+      "P23081.Alignment.momentSquare",
+      "P23081.Alignment.coversSquared",
+      "P23081.Alignment.partData",
+      "P23081.Alignment.apart",
+      "P23081.Alignment.shellCost",
+      "P23081.Alignment.component"
+    ],
+    "AuthorAlgebra": [
+      "P23081.Alignment.supportDefectExact",
+      "P23081.Alignment.invariantPositivePart"
+    ]
+  },
+  "locations": {
+    "P23081.Alignment.CollisionWeight": {
+      "module": "ComparableCollisions",
+      "line": 12,
+      "kind": "definition",
+      "source": "extra/ComparableCollisions.lean",
+      "type_line": 3618
+    },
+    "P23081.Alignment.agrees": {
+      "module": "ComparableCollisions",
+      "line": 22,
+      "kind": "theorem",
+      "source": "extra/ComparableCollisions.lean",
+      "type_line": 3593
+    },
+    "P23081.Alignment.apart": {
+      "module": "MomentSquare",
+      "line": 170,
+      "kind": "theorem",
+      "source": "extra/MomentSquare.lean",
+      "type_line": 3715
+    },
+    "P23081.Alignment.asCollision": {
+      "module": "ComparableCollisions",
+      "line": 14,
+      "kind": "definition",
+      "source": "extra/ComparableCollisions.lean",
+      "type_line": 3621
+    },
+    "P23081.Alignment.collisionControls": {
+      "module": "ComparableCollisions",
+      "line": 25,
+      "kind": "definition",
+      "source": "extra/ComparableCollisions.lean",
+      "type_line": 3633
+    },
+    "P23081.Alignment.collisionD": {
+      "module": "ComparableCollisions",
+      "line": 17,
+      "kind": "definition",
+      "source": "extra/ComparableCollisions.lean",
+      "type_line": 3624
+    },
+    "P23081.Alignment.comparableCriterion": {
+      "module": "ComparableCollisions",
+      "line": 58,
+      "kind": "theorem",
+      "source": "extra/ComparableCollisions.lean",
+      "type_line": 3609
+    },
+    "P23081.Alignment.compareAE": {
+      "module": "ComparableCollisions",
+      "line": 28,
+      "kind": "theorem",
+      "source": "extra/ComparableCollisions.lean",
+      "type_line": 3596
+    },
+    "P23081.Alignment.compensatedForm": {
+      "module": "FiniteWeightedSplit",
+      "line": 28,
+      "kind": "theorem",
+      "source": "extra/FiniteWeightedSplit.lean",
+      "type_line": 3647
+    },
+    "P23081.Alignment.component": {
+      "module": "MomentSquare",
+      "line": 154,
+      "kind": "definition",
+      "source": "extra/MomentSquare.lean",
+      "type_line": 3744
+    },
+    "P23081.Alignment.coversSquared": {
+      "module": "MomentSquare",
+      "line": 141,
+      "kind": "theorem",
+      "source": "extra/MomentSquare.lean",
+      "type_line": 3702
+    },
+    "P23081.Alignment.decayFromSublevel": {
+      "module": "InitialEntropy",
+      "line": 11,
+      "kind": "theorem",
+      "source": "extra/InitialEntropy.lean",
+      "type_line": 3662
+    },
+    "P23081.Alignment.entropyIdentity": {
+      "module": "ArbitraryWeight",
+      "line": 9,
+      "kind": "theorem",
+      "source": "extra/ArbitraryWeight.lean",
+      "type_line": 3571
+    },
+    "P23081.Alignment.finiteSplit": {
+      "module": "FiniteWeightedSplit",
+      "line": 10,
+      "kind": "theorem",
+      "source": "extra/FiniteWeightedSplit.lean",
+      "type_line": 3638
+    },
+    "P23081.Alignment.fixedBoth": {
+      "module": "ArbitraryWeight",
+      "line": 41,
+      "kind": "theorem",
+      "source": "extra/ArbitraryWeight.lean",
+      "type_line": 3582
+    },
+    "P23081.Alignment.invariantPositivePart": {
+      "module": "AuthorAlgebra",
+      "line": 27,
+      "kind": "theorem",
+      "source": "extra/AuthorAlgebra.lean",
+      "type_line": 3756
+    },
+    "P23081.Alignment.momentSquare": {
+      "module": "MomentSquare",
+      "line": 87,
+      "kind": "theorem",
+      "source": "extra/MomentSquare.lean",
+      "type_line": 3691
+    },
+    "P23081.Alignment.nearLoss": {
+      "module": "MomentSquare",
+      "line": 60,
+      "kind": "theorem",
+      "source": "extra/MomentSquare.lean",
+      "type_line": 3683
+    },
+    "P23081.Alignment.partData": {
+      "module": "MomentSquare",
+      "line": 161,
+      "kind": "theorem",
+      "source": "extra/MomentSquare.lean",
+      "type_line": 3709
+    },
+    "P23081.Alignment.powerSplit": {
+      "module": "FiniteWeightedSplit",
+      "line": 33,
+      "kind": "theorem",
+      "source": "extra/FiniteWeightedSplit.lean",
+      "type_line": 3650
+    },
+    "P23081.Alignment.segmentLog": {
+      "module": "MomentSquare",
+      "line": 13,
+      "kind": "theorem",
+      "source": "extra/MomentSquare.lean",
+      "type_line": 3675
+    },
+    "P23081.Alignment.shellCost": {
+      "module": "MomentSquare",
+      "line": 181,
+      "kind": "theorem",
+      "source": "extra/MomentSquare.lean",
+      "type_line": 3718
+    },
+    "P23081.Alignment.shortLog": {
+      "module": "MomentSquare",
+      "line": 52,
+      "kind": "theorem",
+      "source": "extra/MomentSquare.lean",
+      "type_line": 3679
+    },
+    "P23081.Alignment.supportDefectExact": {
+      "module": "AuthorAlgebra",
+      "line": 10,
+      "kind": "theorem",
+      "source": "extra/AuthorAlgebra.lean",
+      "type_line": 3751
+    },
+    "P23081.Alignment.transferAE": {
+      "module": "ComparableCollisions",
+      "line": 47,
+      "kind": "theorem",
+      "source": "extra/ComparableCollisions.lean",
+      "type_line": 3602
+    },
+    "P23081.Alignment.zeroInitial": {
+      "module": "InitialEntropy",
+      "line": 26,
+      "kind": "theorem",
+      "source": "extra/InitialEntropy.lean",
+      "type_line": 3670
+    },
+    "P23081.BothEnergies": {
+      "module": "SphereMain",
+      "line": 22,
+      "kind": "definition",
+      "source": "lean/src/SphereMain.lean",
+      "type_line": 1188
+    },
+    "P23081.CloudWindow": {
+      "module": "CloudWindow",
+      "line": 4,
+      "kind": "definition",
+      "source": "lean/src/CloudWindow.lean",
+      "type_line": 1902
+    },
+    "P23081.CloudWindow.evolved": {
+      "module": "EvolvePath",
+      "line": 43,
+      "kind": "theorem",
+      "source": "lean/src/EvolvePath.lean",
+      "type_line": 2012
+    },
+    "P23081.CloudWindow.evolvedInformation": {
+      "module": "PhysicalVolume",
+      "line": 19,
+      "kind": "theorem",
+      "source": "lean/src/PhysicalVolume.lean",
+      "type_line": 3488
+    },
+    "P23081.CloudWindow.hTheorem": {
+      "module": "HardSphereBalance",
+      "line": 9,
+      "kind": "theorem",
+      "source": "lean/src/HardSphereBalance.lean",
+      "type_line": 1823
+    },
+    "P23081.CloudWindow.initialPool": {
+      "module": "ReviewBest",
+      "line": 12,
+      "kind": "theorem",
+      "source": "lean/src/ReviewBest.lean",
+      "type_line": 2317
+    },
+    "P23081.CloudWindow.paperBudget": {
+      "module": "ReviewSampler",
+      "line": 30,
+      "kind": "theorem",
+      "source": "lean/src/ReviewSampler.lean",
+      "type_line": 3436
+    },
+    "P23081.CloudWindow.paperOptimizer": {
+      "module": "ReviewSampler",
+      "line": 10,
+      "kind": "theorem",
+      "source": "lean/src/ReviewSampler.lean",
+      "type_line": 2329
+    },
+    "P23081.CloudWindow.physicalDensity": {
+      "module": "PhysicalSeries",
+      "line": 18,
+      "kind": "theorem",
+      "source": "lean/src/PhysicalSeries.lean",
+      "type_line": 1995
+    },
+    "P23081.CloudWindow.samplingBounds": {
+      "module": "PowerCost",
+      "line": 40,
+      "kind": "theorem",
+      "source": "lean/src/PowerCost.lean",
+      "type_line": 2340
+    },
+    "P23081.CloudWindow.testingInformation": {
+      "module": "ReviewTesting",
+      "line": 7,
+      "kind": "theorem",
+      "source": "lean/src/ReviewTesting.lean",
+      "type_line": 2071
+    },
+    "P23081.CloudWindow.unorderedInformation": {
+      "module": "UnorderedInformation",
+      "line": 9,
+      "kind": "theorem",
+      "source": "lean/src/UnorderedInformation.lean",
+      "type_line": 2135
+    },
+    "P23081.Family": {
+      "module": "MainTheorem",
+      "line": 6,
+      "kind": "definition",
+      "source": "lean/src/MainTheorem.lean",
+      "type_line": 3168
+    },
+    "P23081.Family.weightedSigns": {
+      "module": "WeightedSigns",
+      "line": 21,
+      "kind": "theorem",
+      "source": "lean/src/WeightedSigns.lean",
+      "type_line": 3118
+    },
+    "P23081.Family.weightedSlope": {
+      "module": "WeightedSlope",
+      "line": 11,
+      "kind": "theorem",
+      "source": "lean/src/WeightedSlope.lean",
+      "type_line": 3111
+    },
+    "P23081.FiniteAngular": {
+      "module": "InactiveAngle",
+      "line": 6,
+      "kind": "definition",
+      "source": "lean/src/InactiveAngle.lean",
+      "type_line": 1327
+    },
+    "P23081.FirstOrder": {
+      "module": "Branches",
+      "line": 36,
+      "kind": "definition",
+      "source": "lean/src/Branches.lean",
+      "type_line": 1200
+    },
+    "P23081.FixedMoments": {
+      "module": "FamilyMoments",
+      "line": 25,
+      "kind": "definition",
+      "source": "lean/src/FamilyMoments.lean",
+      "type_line": 1192
+    },
+    "P23081.FixedWeightedEnergy": {
+      "module": "FamilyMoments",
+      "line": 28,
+      "kind": "definition",
+      "source": "lean/src/FamilyMoments.lean",
+      "type_line": 1197
+    },
+    "P23081.GasMild": {
+      "module": "GasMild",
+      "line": 10,
+      "kind": "definition",
+      "source": "lean/src/GasMild.lean",
+      "type_line": 1947
+    },
+    "P23081.GasMild.impactLaw": {
+      "module": "ImpactOperator",
+      "line": 45,
+      "kind": "theorem",
+      "source": "lean/src/ImpactOperator.lean",
+      "type_line": 1817
+    },
+    "P23081.GasMild.unique": {
+      "module": "GasMild",
+      "line": 40,
+      "kind": "theorem",
+      "source": "lean/src/GasMild.lean",
+      "type_line": 1813
+    },
+    "P23081.GasMild.weightedRelative": {
+      "module": "GasRemainder",
+      "line": 44,
+      "kind": "theorem",
+      "source": "lean/src/GasRemainder.lean",
+      "type_line": 3429
+    },
+    "P23081.GasProfile": {
+      "module": "GasProfile",
+      "line": 7,
+      "kind": "definition",
+      "source": "lean/src/GasProfile.lean",
+      "type_line": 1845
+    },
+    "P23081.GasProfile.informationPos": {
+      "module": "GasProfile",
+      "line": 45,
+      "kind": "theorem",
+      "source": "lean/src/GasProfile.lean",
+      "type_line": 3482
+    },
+    "P23081.InformationBounds": {
+      "module": "UniformInformation",
+      "line": 10,
+      "kind": "definition",
+      "source": "lean/src/UniformInformation.lean",
+      "type_line": 2170
+    },
+    "P23081.InitialSamplingBounds": {
+      "module": "SamplingTheorem",
+      "line": 21,
+      "kind": "definition",
+      "source": "lean/src/SamplingTheorem.lean",
+      "type_line": 2370
+    },
+    "P23081.JointScale": {
+      "module": "JointScale",
+      "line": 8,
+      "kind": "definition",
+      "source": "lean/src/JointScale.lean",
+      "type_line": 2265
+    },
+    "P23081.Kernel": {
+      "module": "Kernel",
+      "line": 11,
+      "kind": "definition",
+      "source": "lean/src/Kernel.lean",
+      "type_line": 3230
+    },
+    "P23081.Matches": {
+      "module": "Necessary",
+      "line": 70,
+      "kind": "definition",
+      "source": "lean/src/Necessary.lean",
+      "type_line": 1706
+    },
+    "P23081.PaperCloud": {
+      "module": "UniformInformation",
+      "line": 23,
+      "kind": "definition",
+      "source": "lean/src/UniformInformation.lean",
+      "type_line": 1865
+    },
+    "P23081.PaperCloud.bestLimit": {
+      "module": "ReviewLimits",
+      "line": 7,
+      "kind": "theorem",
+      "source": "lean/src/ReviewLimits.lean",
+      "type_line": 2322
+    },
+    "P23081.PaperCloud.fixedInformation": {
+      "module": "FixedInformation",
+      "line": 20,
+      "kind": "theorem",
+      "source": "lean/src/FixedInformation.lean",
+      "type_line": 3502
+    },
+    "P23081.PaperCloud.paperDefect": {
+      "module": "ReviewDefect",
+      "line": 20,
+      "kind": "theorem",
+      "source": "lean/src/ReviewDefect.lean",
+      "type_line": 2145
+    },
+    "P23081.PaperCloud.particles": {
+      "module": "CommonWindow",
+      "line": 8,
+      "kind": "theorem",
+      "source": "lean/src/CommonWindow.lean",
+      "type_line": 1985
+    },
+    "P23081.PaperCloud.uniformTwoScores": {
+      "module": "ReviewUniform",
+      "line": 8,
+      "kind": "theorem",
+      "source": "lean/src/ReviewUniform.lean",
+      "type_line": 2215
+    },
+    "P23081.Physical": {
+      "module": "Projection",
+      "line": 5,
+      "kind": "definition",
+      "source": "lean/src/Projection.lean",
+      "type_line": 1542
+    },
+    "P23081.PhysicalPower": {
+      "module": "PhysicalPower",
+      "line": 19,
+      "kind": "definition",
+      "source": "lean/src/PhysicalPower.lean",
+      "type_line": 2020
+    },
+    "P23081.Projects": {
+      "module": "OrthogonalMode",
+      "line": 8,
+      "kind": "definition",
+      "source": "lean/src/OrthogonalMode.lean",
+      "type_line": 1570
+    },
+    "P23081.RatioClass": {
+      "module": "Nonlinear",
+      "line": 89,
+      "kind": "definition",
+      "source": "lean/src/Nonlinear.lean",
+      "type_line": 1528
+    },
+    "P23081.RationalOn": {
+      "module": "Criterion",
+      "line": 7,
+      "kind": "definition",
+      "source": "lean/src/Criterion.lean",
+      "type_line": 1403
+    },
+    "P23081.Realizes": {
+      "module": "ReviewRange",
+      "line": 9,
+      "kind": "definition",
+      "source": "lean/src/ReviewRange.lean",
+      "type_line": 1247
+    },
+    "P23081.Relation": {
+      "module": "Profiles",
+      "line": 5,
+      "kind": "definition",
+      "source": "lean/src/Profiles.lean",
+      "type_line": 1258
+    },
+    "P23081.SamplerProfile": {
+      "module": "SamplerProfile",
+      "line": 4,
+      "kind": "definition",
+      "source": "lean/src/SamplerProfile.lean",
+      "type_line": 2345
+    },
+    "P23081.SamplingBounds": {
+      "module": "PowerCost",
+      "line": 20,
+      "kind": "definition",
+      "source": "lean/src/PowerCost.lean",
+      "type_line": 2382
+    },
+    "P23081.SphereFailure": {
+      "module": "SphereMain",
+      "line": 18,
+      "kind": "definition",
+      "source": "lean/src/SphereMain.lean",
+      "type_line": 3187
+    },
+    "P23081.SphereWitness": {
+      "module": "SphereMain",
+      "line": 5,
+      "kind": "definition",
+      "source": "lean/src/SphereMain.lean",
+      "type_line": 1164
+    },
+    "P23081.SphereWitness.localMoments": {
+      "module": "LocalCloudMoments",
+      "line": 23,
+      "kind": "theorem",
+      "source": "lean/src/LocalCloudMoments.lean",
+      "type_line": 3440
+    },
+    "P23081.SphereWitness.normalized": {
+      "module": "AbsoluteMoments",
+      "line": 27,
+      "kind": "theorem",
+      "source": "lean/src/AbsoluteMoments.lean",
+      "type_line": 3137
+    },
+    "P23081.SphereWitness.schwartz": {
+      "module": "SchwartzFamily",
+      "line": 43,
+      "kind": "theorem",
+      "source": "lean/src/SchwartzFamily.lean",
+      "type_line": 1146
+    },
+    "P23081.SphereWitness.uniformBounds": {
+      "module": "UniformDerivatives",
+      "line": 45,
+      "kind": "theorem",
+      "source": "lean/src/UniformDerivatives.lean",
+      "type_line": 3142
+    },
+    "P23081.V3.A": {
+      "module": "AngularV3",
+      "line": 8,
+      "kind": "definition",
+      "source": "lean/src/AngularV3.lean",
+      "type_line": 680
+    },
+    "P23081.V3.Angular": {
+      "module": "AngularMass",
+      "line": 11,
+      "kind": "definition",
+      "source": "lean/src/AngularMass.lean",
+      "type_line": 580
+    },
+    "P23081.V3.Angular.a_tail": {
+      "module": "ProductProfiles",
+      "line": 66,
+      "kind": "theorem",
+      "source": "lean/src/ProductProfiles.lean",
+      "type_line": 2616
+    },
+    "P23081.V3.Angular.accumulate": {
+      "module": "Accumulation",
+      "line": 40,
+      "kind": "theorem",
+      "source": "lean/src/Accumulation.lean",
+      "type_line": 744
+    },
+    "P23081.V3.Angular.angular_tail": {
+      "module": "AngularSharp",
+      "line": 15,
+      "kind": "theorem",
+      "source": "lean/src/AngularSharp.lean",
+      "type_line": 1608
+    },
+    "P23081.V3.Angular.capped_criterion": {
+      "module": "BareThresholds",
+      "line": 26,
+      "kind": "theorem",
+      "source": "lean/src/BareThresholds.lean",
+      "type_line": 1597
+    },
+    "P23081.V3.Angular.capped_from_one": {
+      "module": "FromOne",
+      "line": 36,
+      "kind": "theorem",
+      "source": "lean/src/FromOne.lean",
+      "type_line": 1586
+    },
+    "P23081.V3.Angular.capped_moments": {
+      "module": "BareThresholds",
+      "line": 32,
+      "kind": "theorem",
+      "source": "lean/src/BareThresholds.lean",
+      "type_line": 1602
+    },
+    "P23081.V3.Angular.cost_to_count": {
+      "module": "CountFloor",
+      "line": 10,
+      "kind": "theorem",
+      "source": "lean/src/CountFloor.lean",
+      "type_line": 2844
+    },
+    "P23081.V3.Angular.count_floor": {
+      "module": "CountFloor",
+      "line": 31,
+      "kind": "theorem",
+      "source": "lean/src/CountFloor.lean",
+      "type_line": 2847
+    },
+    "P23081.V3.Angular.cumulative": {
+      "module": "CutComparison",
+      "line": 10,
+      "kind": "theorem",
+      "source": "lean/src/CutComparison.lean",
+      "type_line": 2822
+    },
+    "P23081.V3.Angular.cut_double": {
+      "module": "CutRecurrence",
+      "line": 25,
+      "kind": "theorem",
+      "source": "lean/src/CutRecurrence.lean",
+      "type_line": 2834
+    },
+    "P23081.V3.Angular.cut_gap": {
+      "module": "CountGap",
+      "line": 12,
+      "kind": "theorem",
+      "source": "lean/src/CountGap.lean",
+      "type_line": 2829
+    },
+    "P23081.V3.Angular.cutoff_order_one": {
+      "module": "ProductThresholds",
+      "line": 40,
+      "kind": "theorem",
+      "source": "lean/src/ProductThresholds.lean",
+      "type_line": 795
+    },
+    "P23081.V3.Angular.exact": {
+      "module": "AngularCriterion",
+      "line": 42,
+      "kind": "theorem",
+      "source": "lean/src/AngularCriterion.lean",
+      "type_line": 653
+    },
+    "P23081.V3.Angular.exp_zero_limit": {
+      "module": "ZeroDissipation",
+      "line": 17,
+      "kind": "theorem",
+      "source": "lean/src/ZeroDissipation.lean",
+      "type_line": 2646
+    },
+    "P23081.V3.Angular.expo": {
+      "module": "ExponentialCriterion",
+      "line": 38,
+      "kind": "theorem",
+      "source": "lean/src/ExponentialCriterion.lean",
+      "type_line": 774
+    },
+    "P23081.V3.Angular.finite_energy": {
+      "module": "ShellExamples",
+      "line": 12,
+      "kind": "theorem",
+      "source": "lean/src/ShellExamples.lean",
+      "type_line": 3318
+    },
+    "P23081.V3.Angular.fixed_gap": {
+      "module": "AngularGap",
+      "line": 55,
+      "kind": "theorem",
+      "source": "lean/src/AngularGap.lean",
+      "type_line": 2611
+    },
+    "P23081.V3.Angular.free_stable": {
+      "module": "TwoRegimes",
+      "line": 39,
+      "kind": "theorem",
+      "source": "lean/src/TwoRegimes.lean",
+      "type_line": 2651
+    },
+    "P23081.V3.Angular.heavy_stability": {
+      "module": "TwoRegimes",
+      "line": 48,
+      "kind": "theorem",
+      "source": "lean/src/TwoRegimes.lean",
+      "type_line": 2660
+    },
+    "P23081.V3.Angular.instant": {
+      "module": "InstantEnergy",
+      "line": 15,
+      "kind": "theorem",
+      "source": "lean/src/InstantEnergy.lean",
+      "type_line": 1730
+    },
+    "P23081.V3.Angular.moments_from_one": {
+      "module": "FromOne",
+      "line": 42,
+      "kind": "theorem",
+      "source": "lean/src/FromOne.lean",
+      "type_line": 1591
+    },
+    "P23081.V3.Angular.relaxation": {
+      "module": "Relaxation",
+      "line": 29,
+      "kind": "theorem",
+      "source": "lean/src/Relaxation.lean",
+      "type_line": 2791
+    },
+    "P23081.V3.Angular.shell": {
+      "module": "EnergyThreshold",
+      "line": 30,
+      "kind": "theorem",
+      "source": "lean/src/EnergyThreshold.lean",
+      "type_line": 1720
+    },
+    "P23081.V3.Angular.spectral": {
+      "module": "LinearTailTheorem",
+      "line": 20,
+      "kind": "theorem",
+      "source": "lean/src/LinearTailTheorem.lean",
+      "type_line": 1558
+    },
+    "P23081.V3.Angular.spheres": {
+      "module": "StrongOrder",
+      "line": 30,
+      "kind": "theorem",
+      "source": "lean/src/StrongOrder.lean",
+      "type_line": 2601
+    },
+    "P23081.V3.Angular.strong": {
+      "module": "StrongAngular",
+      "line": 21,
+      "kind": "theorem",
+      "source": "lean/src/StrongAngular.lean",
+      "type_line": 659
+    },
+    "P23081.V3.Angular.table": {
+      "module": "TableProfiles",
+      "line": 29,
+      "kind": "theorem",
+      "source": "lean/src/TableProfiles.lean",
+      "type_line": 2851
+    },
+    "P23081.V3.Angular.uniform_gap": {
+      "module": "AngularGap",
+      "line": 52,
+      "kind": "theorem",
+      "source": "lean/src/AngularGap.lean",
+      "type_line": 2613
+    },
+    "P23081.V3.Angular.vanish_count": {
+      "module": "SubquadraticLaw",
+      "line": 40,
+      "kind": "theorem",
+      "source": "lean/src/SubquadraticLaw.lean",
+      "type_line": 2838
+    },
+    "P23081.V3.Angular.vanish_log": {
+      "module": "SubquadraticLaw",
+      "line": 44,
+      "kind": "theorem",
+      "source": "lean/src/SubquadraticLaw.lean",
+      "type_line": 2841
+    },
+    "P23081.V3.Angular.zero_limit": {
+      "module": "ZeroDissipation",
+      "line": 10,
+      "kind": "theorem",
+      "source": "lean/src/ZeroDissipation.lean",
+      "type_line": 2640
+    },
+    "P23081.V3.AngularFamily": {
+      "module": "AngularFamily",
+      "line": 8,
+      "kind": "definition",
+      "source": "lean/src/AngularFamily.lean",
+      "type_line": 1055
+    },
+    "P23081.V3.AngularFamily.marginals": {
+      "module": "AngularFamily",
+      "line": 49,
+      "kind": "theorem",
+      "source": "lean/src/AngularFamily.lean",
+      "type_line": 751
+    },
+    "P23081.V3.AngularFamily.shell": {
+      "module": "EnergyThreshold",
+      "line": 35,
+      "kind": "theorem",
+      "source": "lean/src/EnergyThreshold.lean",
+      "type_line": 1723
+    },
+    "P23081.V3.AngularFloor": {
+      "module": "CoupledSuffices",
+      "line": 8,
+      "kind": "definition",
+      "source": "lean/src/CoupledSuffices.lean",
+      "type_line": 1032
+    },
+    "P23081.V3.AngularFloor.exponential": {
+      "module": "ExponentialCriterion",
+      "line": 11,
+      "kind": "theorem",
+      "source": "lean/src/ExponentialCriterion.lean",
+      "type_line": 986
+    },
+    "P23081.V3.AngularFloor.ordinary": {
+      "module": "AngularCriterion",
+      "line": 48,
+      "kind": "theorem",
+      "source": "lean/src/AngularCriterion.lean",
+      "type_line": 979
+    },
+    "P23081.V3.Below": {
+      "module": "ThresholdV3",
+      "line": 6,
+      "kind": "definition",
+      "source": "lean/src/ThresholdV3.lean",
+      "type_line": 712
+    },
+    "P23081.V3.Capped": {
+      "module": "CappedDensity",
+      "line": 9,
+      "kind": "definition",
+      "source": "lean/src/CappedDensity.lean",
+      "type_line": 1499
+    },
+    "P23081.V3.Capped.equivalent": {
+      "module": "CappedEntropy",
+      "line": 27,
+      "kind": "theorem",
+      "source": "lean/src/CappedEntropy.lean",
+      "type_line": 3259
+    },
+    "P23081.V3.Capped.log_bound": {
+      "module": "CappedEntropy",
+      "line": 12,
+      "kind": "theorem",
+      "source": "lean/src/CappedEntropy.lean",
+      "type_line": 3254
+    },
+    "P23081.V3.Controls": {
+      "module": "GasV3",
+      "line": 47,
+      "kind": "definition",
+      "source": "lean/src/GasV3.lean",
+      "type_line": 627
+    },
+    "P23081.V3.Controls.relaxation": {
+      "module": "Relaxation",
+      "line": 11,
+      "kind": "theorem",
+      "source": "lean/src/Relaxation.lean",
+      "type_line": 2784
+    },
+    "P23081.V3.CountLaw.gain_index": {
+      "module": "ProductThresholds",
+      "line": 14,
+      "kind": "theorem",
+      "source": "lean/src/ProductThresholds.lean",
+      "type_line": 786
+    },
+    "P23081.V3.DyadComparable": {
+      "module": "PrintedCoupled",
+      "line": 8,
+      "kind": "definition",
+      "source": "lean/src/PrintedCoupled.lean",
+      "type_line": 1029
+    },
+    "P23081.V3.EntropyTrajectory": {
+      "module": "TrajectoryLaw",
+      "line": 10,
+      "kind": "definition",
+      "source": "lean/src/TrajectoryLaw.lean",
+      "type_line": 2799
+    },
+    "P23081.V3.EntropyTrajectory.decreasing": {
+      "module": "TrajectoryLaw",
+      "line": 22,
+      "kind": "theorem",
+      "source": "lean/src/TrajectoryLaw.lean",
+      "type_line": 2773
+    },
+    "P23081.V3.EntropyTrajectory.level": {
+      "module": "TrajectoryLaw",
+      "line": 27,
+      "kind": "theorem",
+      "source": "lean/src/TrajectoryLaw.lean",
+      "type_line": 2776
+    },
+    "P23081.V3.EntropyTrajectory.loss": {
+      "module": "TrajectoryLaw",
+      "line": 35,
+      "kind": "theorem",
+      "source": "lean/src/TrajectoryLaw.lean",
+      "type_line": 2780
+    },
+    "P23081.V3.Gas": {
+      "module": "GasV3",
+      "line": 16,
+      "kind": "definition",
+      "source": "lean/src/GasV3.lean",
+      "type_line": 603
+    },
+    "P23081.V3.Gas.signed_info": {
+      "module": "EntropyConvention",
+      "line": 25,
+      "kind": "theorem",
+      "source": "lean/src/EntropyConvention.lean",
+      "type_line": 2531
+    },
+    "P23081.V3.GaussianL2": {
+      "module": "ProjectionThree",
+      "line": 11,
+      "kind": "definition",
+      "source": "lean/src/ProjectionThree.lean",
+      "type_line": 1576
+    },
+    "P23081.V3.GrazingBound": {
+      "module": "AdaptiveBelts",
+      "line": 34,
+      "kind": "definition",
+      "source": "lean/src/AdaptiveBelts.lean",
+      "type_line": 3008
+    },
+    "P23081.V3.H": {
+      "module": "AngularV3",
+      "line": 6,
+      "kind": "definition",
+      "source": "lean/src/AngularV3.lean",
+      "type_line": 674
+    },
+    "P23081.V3.HasBand": {
+      "module": "BandSpikes",
+      "line": 11,
+      "kind": "definition",
+      "source": "lean/src/BandSpikes.lean",
+      "type_line": 2672
+    },
+    "P23081.V3.HasBand.spikes": {
+      "module": "SpikeBound",
+      "line": 32,
+      "kind": "theorem",
+      "source": "lean/src/SpikeBound.lean",
+      "type_line": 2669
+    },
+    "P23081.V3.HeatAngular.two_temperature": {
+      "module": "HeatDissipation",
+      "line": 11,
+      "kind": "theorem",
+      "source": "lean/src/HeatDissipation.lean",
+      "type_line": 2683
+    },
+    "P23081.V3.HeatFailure": {
+      "module": "HeatFailures",
+      "line": 12,
+      "kind": "definition",
+      "source": "lean/src/HeatFailures.lean",
+      "type_line": 2736
+    },
+    "P23081.V3.HeatFailure.uncontrolled": {
+      "module": "HeatWitnesses",
+      "line": 31,
+      "kind": "theorem",
+      "source": "lean/src/HeatWitnesses.lean",
+      "type_line": 2721
+    },
+    "P23081.V3.HeatPath.core": {
+      "module": "HeatCore",
+      "line": 46,
+      "kind": "theorem",
+      "source": "lean/src/HeatCore.lean",
+      "type_line": 2700
+    },
+    "P23081.V3.HeatPath.in_class": {
+      "module": "HeatSublevel",
+      "line": 42,
+      "kind": "theorem",
+      "source": "lean/src/HeatSublevel.lean",
+      "type_line": 2691
+    },
+    "P23081.V3.HeatPath.local_limit": {
+      "module": "HeatIntegral",
+      "line": 30,
+      "kind": "theorem",
+      "source": "lean/src/HeatIntegral.lean",
+      "type_line": 2694
+    },
+    "P23081.V3.HeatTest.gas": {
+      "module": "ThermalGas",
+      "line": 38,
+      "kind": "theorem",
+      "source": "lean/src/ThermalGas.lean",
+      "type_line": 2680
+    },
+    "P23081.V3.HeatTest.regular": {
+      "module": "ThermalRegular",
+      "line": 25,
+      "kind": "theorem",
+      "source": "lean/src/ThermalRegular.lean",
+      "type_line": 2706
+    },
+    "P23081.V3.InstantTail": {
+      "module": "InstantEnergy",
+      "line": 10,
+      "kind": "definition",
+      "source": "lean/src/InstantEnergy.lean",
+      "type_line": 3333
+    },
+    "P23081.V3.J": {
+      "module": "AngularV3",
+      "line": 7,
+      "kind": "definition",
+      "source": "lean/src/AngularV3.lean",
+      "type_line": 677
+    },
+    "P23081.V3.K": {
+      "module": "AngularV3",
+      "line": 9,
+      "kind": "definition",
+      "source": "lean/src/AngularV3.lean",
+      "type_line": 671
+    },
+    "P23081.V3.LabelOptimizer": {
+      "module": "DrawOptimizer",
+      "line": 14,
+      "kind": "definition",
+      "source": "lean/src/DrawOptimizer.lean",
+      "type_line": 2487
+    },
+    "P23081.V3.LandRep": {
+      "module": "LandauForm",
+      "line": 23,
+      "kind": "definition",
+      "source": "lean/src/LandauForm.lean",
+      "type_line": 857
+    },
+    "P23081.V3.LandRep.integral": {
+      "module": "LandauValue",
+      "line": 29,
+      "kind": "theorem",
+      "source": "lean/src/LandauValue.lean",
+      "type_line": 843
+    },
+    "P23081.V3.LandauControls": {
+      "module": "LandauControls",
+      "line": 11,
+      "kind": "definition",
+      "source": "lean/src/LandauControls.lean",
+      "type_line": 902
+    },
+    "P23081.V3.LebesgueGas": {
+      "module": "GasRepresentatives",
+      "line": 13,
+      "kind": "definition",
+      "source": "lean/src/GasRepresentatives.lean",
+      "type_line": 2573
+    },
+    "P23081.V3.MomentProfiles": {
+      "module": "RadialMoments",
+      "line": 12,
+      "kind": "definition",
+      "source": "lean/src/RadialMoments.lean",
+      "type_line": 1489
+    },
+    "P23081.V3.NearLog": {
+      "module": "LogSections",
+      "line": 10,
+      "kind": "definition",
+      "source": "lean/src/LogSections.lean",
+      "type_line": 2871
+    },
+    "P23081.V3.NearLog.border_count": {
+      "module": "BorderCount",
+      "line": 9,
+      "kind": "theorem",
+      "source": "lean/src/BorderCount.lean",
+      "type_line": 2903
+    },
+    "P23081.V3.NearLog.border_orders": {
+      "module": "LogQuadratic",
+      "line": 10,
+      "kind": "theorem",
+      "source": "lean/src/LogQuadratic.lean",
+      "type_line": 2906
+    },
+    "P23081.V3.NearLog.borderkinetic": {
+      "module": "LogQuadratic",
+      "line": 30,
+      "kind": "theorem",
+      "source": "lean/src/LogQuadratic.lean",
+      "type_line": 2910
+    },
+    "P23081.V3.NearLog.borderline": {
+      "module": "LogCriticalLine",
+      "line": 26,
+      "kind": "theorem",
+      "source": "lean/src/LogCriticalLine.lean",
+      "type_line": 2867
+    },
+    "P23081.V3.NearLog.debye_count": {
+      "module": "DebyeCount",
+      "line": 11,
+      "kind": "theorem",
+      "source": "lean/src/DebyeCount.lean",
+      "type_line": 3267
+    },
+    "P23081.V3.NearLog.debye_delta": {
+      "module": "DebyeDouble",
+      "line": 11,
+      "kind": "theorem",
+      "source": "lean/src/DebyeDouble.lean",
+      "type_line": 3270
+    },
+    "P23081.V3.NearLog.debye_double": {
+      "module": "DebyeDouble",
+      "line": 21,
+      "kind": "theorem",
+      "source": "lean/src/DebyeDouble.lean",
+      "type_line": 3274
+    },
+    "P23081.V3.NearLog.debye_profile": {
+      "module": "DebyeCriterion",
+      "line": 11,
+      "kind": "theorem",
+      "source": "lean/src/DebyeCriterion.lean",
+      "type_line": 3281
+    },
+    "P23081.V3.NearLog.debye_tail": {
+      "module": "DebyeCriterion",
+      "line": 26,
+      "kind": "theorem",
+      "source": "lean/src/DebyeCriterion.lean",
+      "type_line": 3284
+    },
+    "P23081.V3.NearLog.exact_limits": {
+      "module": "LogRates",
+      "line": 16,
+      "kind": "theorem",
+      "source": "lean/src/LogRates.lean",
+      "type_line": 2861
+    },
+    "P23081.V3.NearLog.orders": {
+      "module": "LogRates",
+      "line": 10,
+      "kind": "theorem",
+      "source": "lean/src/LogRates.lean",
+      "type_line": 2857
+    },
+    "P23081.V3.NearLog.strong_border": {
+      "module": "LogQuadratic",
+      "line": 35,
+      "kind": "theorem",
+      "source": "lean/src/LogQuadratic.lean",
+      "type_line": 2913
+    },
+    "P23081.V3.NormalGas": {
+      "module": "NormalGas",
+      "line": 27,
+      "kind": "definition",
+      "source": "lean/src/NormalGas.lean",
+      "type_line": 1637
+    },
+    "P23081.V3.OrdinaryBounds": {
+      "module": "UniformSampling",
+      "line": 40,
+      "kind": "definition",
+      "source": "lean/src/UniformSampling.lean",
+      "type_line": 2473
+    },
+    "P23081.V3.OriginalGas": {
+      "module": "GasEquiv",
+      "line": 10,
+      "kind": "definition",
+      "source": "lean/src/GasEquiv.lean",
+      "type_line": 2561
+    },
+    "P23081.V3.PeakContrast": {
+      "module": "PeakRatio",
+      "line": 7,
+      "kind": "definition",
+      "source": "lean/src/PeakRatio.lean",
+      "type_line": 3088
+    },
+    "P23081.V3.PolarClass": {
+      "module": "PolarClass",
+      "line": 8,
+      "kind": "definition",
+      "source": "lean/src/PolarClass.lean",
+      "type_line": 558
+    },
+    "P23081.V3.PolarClass.expo_power": {
+      "module": "PolarClass",
+      "line": 36,
+      "kind": "theorem",
+      "source": "lean/src/PolarClass.lean",
+      "type_line": 780
+    },
+    "P23081.V3.PolarClass.heat_index": {
+      "module": "HeatWitnesses",
+      "line": 9,
+      "kind": "theorem",
+      "source": "lean/src/HeatWitnesses.lean",
+      "type_line": 2711
+    },
+    "P23081.V3.PolarClass.heat_witnesses": {
+      "module": "HeatWitnesses",
+      "line": 19,
+      "kind": "theorem",
+      "source": "lean/src/HeatWitnesses.lean",
+      "type_line": 510
+    },
+    "P23081.V3.PolarClass.positive_time": {
+      "module": "PositiveTime",
+      "line": 31,
+      "kind": "theorem",
+      "source": "lean/src/PositiveTime.lean",
+      "type_line": 2926
+    },
+    "P23081.V3.PolarClass.rate_of_creation": {
+      "module": "CreatedRate",
+      "line": 12,
+      "kind": "theorem",
+      "source": "lean/src/CreatedRate.lean",
+      "type_line": 2936
+    },
+    "P23081.V3.PolarClass.same_order": {
+      "module": "PolarClass",
+      "line": 24,
+      "kind": "theorem",
+      "source": "lean/src/PolarClass.lean",
+      "type_line": 505
+    },
+    "P23081.V3.PolarClass.strong_order": {
+      "module": "StrongOrder",
+      "line": 12,
+      "kind": "theorem",
+      "source": "lean/src/StrongOrder.lean",
+      "type_line": 2589
+    },
+    "P23081.V3.PolarClass.sublevel_power": {
+      "module": "PolarClass",
+      "line": 18,
+      "kind": "theorem",
+      "source": "lean/src/PolarClass.lean",
+      "type_line": 501
+    },
+    "P23081.V3.PositiveC1.landau_formula": {
+      "module": "LandauIdentity",
+      "line": 47,
+      "kind": "theorem",
+      "source": "lean/src/LandauIdentity.lean",
+      "type_line": 850
+    },
+    "P23081.V3.PowerAngular": {
+      "module": "PowerAngular",
+      "line": 12,
+      "kind": "definition",
+      "source": "lean/src/PowerAngular.lean",
+      "type_line": 562
+    },
+    "P23081.V3.PowerAngular.border_energy": {
+      "module": "ShellExamples",
+      "line": 20,
+      "kind": "theorem",
+      "source": "lean/src/ShellExamples.lean",
+      "type_line": 3322
+    },
+    "P23081.V3.PowerAngular.critical_energy": {
+      "module": "ShellExamples",
+      "line": 27,
+      "kind": "theorem",
+      "source": "lean/src/ShellExamples.lean",
+      "type_line": 3326
+    },
+    "P23081.V3.PrintedFloor": {
+      "module": "PrintedFloor",
+      "line": 8,
+      "kind": "definition",
+      "source": "lean/src/PrintedFloor.lean",
+      "type_line": 994
+    },
+    "P23081.V3.PrintedFloor.exponential": {
+      "module": "PrintedCoupled",
+      "line": 26,
+      "kind": "theorem",
+      "source": "lean/src/PrintedCoupled.lean",
+      "type_line": 962
+    },
+    "P23081.V3.PrintedFloor.floor": {
+      "module": "PrintedFloor",
+      "line": 19,
+      "kind": "theorem",
+      "source": "lean/src/PrintedFloor.lean",
+      "type_line": 970
+    },
+    "P23081.V3.PrintedFloor.ordinary": {
+      "module": "PrintedCoupled",
+      "line": 17,
+      "kind": "theorem",
+      "source": "lean/src/PrintedCoupled.lean",
+      "type_line": 955
+    },
+    "P23081.V3.PrintedPolar": {
+      "module": "PrintedPolar",
+      "line": 9,
+      "kind": "definition",
+      "source": "lean/src/PrintedPolar.lean",
+      "type_line": 517
+    },
+    "P23081.V3.PrintedPolar.main": {
+      "module": "PrintedPolar",
+      "line": 32,
+      "kind": "theorem",
+      "source": "lean/src/PrintedPolar.lean",
+      "type_line": 484
+    },
+    "P23081.V3.PrintedPolar.polar": {
+      "module": "PrintedPolar",
+      "line": 27,
+      "kind": "theorem",
+      "source": "lean/src/PrintedPolar.lean",
+      "type_line": 488
+    },
+    "P23081.V3.PrintedPolar.sharp": {
+      "module": "PrintedPolar",
+      "line": 20,
+      "kind": "theorem",
+      "source": "lean/src/PrintedPolar.lean",
+      "type_line": 1424
+    },
+    "P23081.V3.Profile": {
+      "module": "RadialProfile",
+      "line": 11,
+      "kind": "definition",
+      "source": "lean/src/RadialProfile.lean",
+      "type_line": 686
+    },
+    "P23081.V3.Radial": {
+      "module": "RadialWeight",
+      "line": 10,
+      "kind": "definition",
+      "source": "lean/src/RadialWeight.lean",
+      "type_line": 696
+    },
+    "P23081.V3.Radial.from_one": {
+      "module": "FromOne",
+      "line": 17,
+      "kind": "theorem",
+      "source": "lean/src/FromOne.lean",
+      "type_line": 1614
+    },
+    "P23081.V3.RadialFactor": {
+      "module": "RadialFactor",
+      "line": 8,
+      "kind": "definition",
+      "source": "lean/src/RadialFactor.lean",
+      "type_line": 2756
+    },
+    "P23081.V3.RadialFactor.exact": {
+      "module": "RadialCriterion",
+      "line": 10,
+      "kind": "theorem",
+      "source": "lean/src/RadialCriterion.lean",
+      "type_line": 2746
+    },
+    "P23081.V3.RadialFactor.power_law": {
+      "module": "RadialCriterion",
+      "line": 16,
+      "kind": "theorem",
+      "source": "lean/src/RadialCriterion.lean",
+      "type_line": 2752
+    },
+    "P23081.V3.RawLog": {
+      "module": "SignedLog",
+      "line": 10,
+      "kind": "definition",
+      "source": "lean/src/SignedLog.lean",
+      "type_line": 1716
+    },
+    "P23081.V3.RawLog.split": {
+      "module": "SignedCancel",
+      "line": 11,
+      "kind": "theorem",
+      "source": "lean/src/SignedCancel.lean",
+      "type_line": 1695
+    },
+    "P23081.V3.SatisfiesMoments": {
+      "module": "MomentClassification",
+      "line": 13,
+      "kind": "definition",
+      "source": "lean/src/MomentClassification.lean",
+      "type_line": 1493
+    },
+    "P23081.V3.SecondBound": {
+      "module": "AngularUpper",
+      "line": 8,
+      "kind": "definition",
+      "source": "lean/src/AngularUpper.lean",
+      "type_line": 1064
+    },
+    "P23081.V3.SecondOrder": {
+      "module": "DenominatorExpansion",
+      "line": 31,
+      "kind": "definition",
+      "source": "lean/src/DenominatorExpansion.lean",
+      "type_line": 1213
+    },
+    "P23081.V3.SelectedCloud": {
+      "module": "CloudFamily",
+      "line": 13,
+      "kind": "definition",
+      "source": "lean/src/CloudFamily.lean",
+      "type_line": 1829
+    },
+    "P23081.V3.SelectedCloud.best": {
+      "module": "ObservedSamples",
+      "line": 12,
+      "kind": "theorem",
+      "source": "lean/src/ObservedSamples.lean",
+      "type_line": 2283
+    },
+    "P23081.V3.SelectedCloud.defect": {
+      "module": "ObservedCost",
+      "line": 27,
+      "kind": "theorem",
+      "source": "lean/src/ObservedCost.lean",
+      "type_line": 2118
+    },
+    "P23081.V3.SelectedCloud.defect_limit": {
+      "module": "ObservedCost",
+      "line": 41,
+      "kind": "theorem",
+      "source": "lean/src/ObservedCost.lean",
+      "type_line": 2129
+    },
+    "P23081.V3.SelectedCloud.optimizer": {
+      "module": "ObservedSamples",
+      "line": 40,
+      "kind": "theorem",
+      "source": "lean/src/ObservedSamples.lean",
+      "type_line": 2308
+    },
+    "P23081.V3.SelectedCloud.readings": {
+      "module": "CloudFamily",
+      "line": 47,
+      "kind": "theorem",
+      "source": "lean/src/CloudFamily.lean",
+      "type_line": 1972
+    },
+    "P23081.V3.SelectedCloud.regular": {
+      "module": "CloudFamily",
+      "line": 35,
+      "kind": "theorem",
+      "source": "lean/src/CloudFamily.lean",
+      "type_line": 1796
+    },
+    "P23081.V3.SelectedCloud.twoscores": {
+      "module": "ObservedScores",
+      "line": 10,
+      "kind": "theorem",
+      "source": "lean/src/ObservedScores.lean",
+      "type_line": 2186
+    },
+    "P23081.V3.SharpLaw": {
+      "module": "SharpLogLaw",
+      "line": 8,
+      "kind": "definition",
+      "source": "lean/src/SharpLogLaw.lean",
+      "type_line": 1454
+    },
+    "P23081.V3.SharpLaw.classification": {
+      "module": "SignedClassification",
+      "line": 11,
+      "kind": "theorem",
+      "source": "lean/src/SignedClassification.lean",
+      "type_line": 1679
+    },
+    "P23081.V3.SharpLaw.linear_tail": {
+      "module": "LinearTailTheorem",
+      "line": 37,
+      "kind": "theorem",
+      "source": "lean/src/LinearTailTheorem.lean",
+      "type_line": 1546
+    },
+    "P23081.V3.SharpLaw.moment_classification": {
+      "module": "MomentClassification",
+      "line": 35,
+      "kind": "theorem",
+      "source": "lean/src/MomentClassification.lean",
+      "type_line": 1665
+    },
+    "P23081.V3.SharpLaw.moment_threshold": {
+      "module": "MomentClassification",
+      "line": 28,
+      "kind": "theorem",
+      "source": "lean/src/MomentClassification.lean",
+      "type_line": 1432
+    },
+    "P23081.V3.SharpLaw.sharp_radial": {
+      "module": "SharpThreshold",
+      "line": 26,
+      "kind": "theorem",
+      "source": "lean/src/SharpThreshold.lean",
+      "type_line": 1438
+    },
+    "P23081.V3.SharpLaw.threshold": {
+      "module": "SharpThreshold",
+      "line": 11,
+      "kind": "theorem",
+      "source": "lean/src/SharpThreshold.lean",
+      "type_line": 1444
+    },
+    "P23081.V3.SharpLaw.unconstrained": {
+      "module": "BareThresholds",
+      "line": 20,
+      "kind": "theorem",
+      "source": "lean/src/BareThresholds.lean",
+      "type_line": 1427
+    },
+    "P23081.V3.SharpTail": {
+      "module": "EnergyThreshold",
+      "line": 10,
+      "kind": "definition",
+      "source": "lean/src/EnergyThreshold.lean",
+      "type_line": 1734
+    },
+    "P23081.V3.Window": {
+      "module": "ShrinkingLaw",
+      "line": 14,
+      "kind": "definition",
+      "source": "lean/src/ShrinkingLaw.lean",
+      "type_line": 928
+    },
+    "P23081.V3.Window.grazing": {
+      "module": "WpEnergy",
+      "line": 38,
+      "kind": "theorem",
+      "source": "lean/src/WpEnergy.lean",
+      "type_line": 921
+    },
+    "P23081.V3.Window.high_speed": {
+      "module": "WpEnergy",
+      "line": 27,
+      "kind": "theorem",
+      "source": "lean/src/WpEnergy.lean",
+      "type_line": 917
+    },
+    "P23081.V3.Window.order_one": {
+      "module": "WindowTransition",
+      "line": 38,
+      "kind": "theorem",
+      "source": "lean/src/WindowTransition.lean",
+      "type_line": 1096
+    },
+    "P23081.V3.Window.p_one": {
+      "module": "WindowExamples",
+      "line": 33,
+      "kind": "theorem",
+      "source": "lean/src/WindowExamples.lean",
+      "type_line": 3037
+    },
+    "P23081.V3.Window.p_two": {
+      "module": "WindowExamples",
+      "line": 39,
+      "kind": "theorem",
+      "source": "lean/src/WindowExamples.lean",
+      "type_line": 3040
+    },
+    "P23081.V3.Window.singular_step": {
+      "module": "WindowTransition",
+      "line": 17,
+      "kind": "theorem",
+      "source": "lean/src/WindowTransition.lean",
+      "type_line": 3020
+    },
+    "P23081.V3.Window.strong": {
+      "module": "WpCriteria",
+      "line": 18,
+      "kind": "theorem",
+      "source": "lean/src/WpCriteria.lean",
+      "type_line": 913
+    },
+    "P23081.V3.Window.symbol": {
+      "module": "SymbolLaw",
+      "line": 22,
+      "kind": "theorem",
+      "source": "lean/src/SymbolLaw.lean",
+      "type_line": 925
+    },
+    "P23081.V3.Window.transitions": {
+      "module": "WindowTransition",
+      "line": 10,
+      "kind": "theorem",
+      "source": "lean/src/WindowTransition.lean",
+      "type_line": 3015
+    },
+    "P23081.V3.Window.two_example": {
+      "module": "WindowExamples",
+      "line": 10,
+      "kind": "theorem",
+      "source": "lean/src/WindowExamples.lean",
+      "type_line": 3031
+    },
+    "P23081.V3.Window.wp": {
+      "module": "WpCriteria",
+      "line": 10,
+      "kind": "theorem",
+      "source": "lean/src/WpCriteria.lean",
+      "type_line": 908
+    },
+    "P23081.V3.Window.wp_energy": {
+      "module": "WpEnergy",
+      "line": 10,
+      "kind": "theorem",
+      "source": "lean/src/WpEnergy.lean",
+      "type_line": 1757
+    },
+    "P23081.V3.Window.wp_exp": {
+      "module": "WpCriteria",
+      "line": 30,
+      "kind": "theorem",
+      "source": "lean/src/WpCriteria.lean",
+      "type_line": 1083
+    },
+    "P23081.V3.Window.wp_exp_power": {
+      "module": "WpCriteria",
+      "line": 39,
+      "kind": "theorem",
+      "source": "lean/src/WpCriteria.lean",
+      "type_line": 1089
+    },
+    "P23081.V3.accumulation": {
+      "module": "Accumulation",
+      "line": 66,
+      "kind": "theorem",
+      "source": "lean/src/Accumulation.lean",
+      "type_line": 719
+    },
+    "P23081.V3.advance": {
+      "module": "Advance",
+      "line": 10,
+      "kind": "definition",
+      "source": "lean/src/Advance.lean",
+      "type_line": 755
+    },
+    "P23081.V3.angularExponent": {
+      "module": "CriticalOrders",
+      "line": 10,
+      "kind": "definition",
+      "source": "lean/src/CriticalOrders.lean",
+      "type_line": 3397
+    },
+    "P23081.V3.angular_of_cutoff": {
+      "module": "PrintedMoment",
+      "line": 42,
+      "kind": "theorem",
+      "source": "lean/src/PrintedMoment.lean",
+      "type_line": 491
+    },
+    "P23081.V3.angular_of_power": {
+      "module": "PrintedPower",
+      "line": 9,
+      "kind": "theorem",
+      "source": "lean/src/PrintedPower.lean",
+      "type_line": 495
+    },
+    "P23081.V3.angular_of_secondMass": {
+      "module": "PrintedMoment",
+      "line": 35,
+      "kind": "theorem",
+      "source": "lean/src/PrintedMoment.lean",
+      "type_line": 650
+    },
+    "P23081.V3.annular_criterion": {
+      "module": "ShellIntegrable",
+      "line": 26,
+      "kind": "theorem",
+      "source": "lean/src/ShellIntegrable.lean",
+      "type_line": 1369
+    },
+    "P23081.V3.belt_limit": {
+      "module": "BeltLimit",
+      "line": 42,
+      "kind": "theorem",
+      "source": "lean/src/BeltLimit.lean",
+      "type_line": 2986
+    },
+    "P23081.V3.beta": {
+      "module": "AngularMass",
+      "line": 8,
+      "kind": "definition",
+      "source": "lean/src/AngularMass.lean",
+      "type_line": 593
+    },
+    "P23081.V3.border_gain": {
+      "module": "TableProfiles",
+      "line": 40,
+      "kind": "theorem",
+      "source": "lean/src/TableProfiles.lean",
+      "type_line": 789
+    },
+    "P23081.V3.bracket": {
+      "module": "GasV3",
+      "line": 15,
+      "kind": "definition",
+      "source": "lean/src/GasV3.lean",
+      "type_line": 646
+    },
+    "P23081.V3.bulkShare": {
+      "module": "HeatPaths",
+      "line": 7,
+      "kind": "definition",
+      "source": "lean/src/HeatPaths.lean",
+      "type_line": 2730
+    },
+    "P23081.V3.capped_every_gaussian": {
+      "module": "CappedEntropy",
+      "line": 40,
+      "kind": "theorem",
+      "source": "lean/src/CappedEntropy.lean",
+      "type_line": 3264
+    },
+    "P23081.V3.changeField": {
+      "module": "RadialMoments",
+      "line": 16,
+      "kind": "definition",
+      "source": "lean/src/RadialMoments.lean",
+      "type_line": 1712
+    },
+    "P23081.V3.change_field_int": {
+      "module": "RadialMoments",
+      "line": 19,
+      "kind": "theorem",
+      "source": "lean/src/RadialMoments.lean",
+      "type_line": 1691
+    },
+    "P23081.V3.classicalField": {
+      "module": "LandauForm",
+      "line": 20,
+      "kind": "definition",
+      "source": "lean/src/LandauForm.lean",
+      "type_line": 3011
+    },
+    "P23081.V3.cloud": {
+      "module": "CloudStatement",
+      "line": 16,
+      "kind": "theorem",
+      "source": "lean/src/CloudStatement.lean",
+      "type_line": 1775
+    },
+    "P23081.V3.cloudEntropy": {
+      "module": "CloudStatement",
+      "line": 11,
+      "kind": "definition",
+      "source": "lean/src/CloudStatement.lean",
+      "type_line": 3446
+    },
+    "P23081.V3.cloudKernel": {
+      "module": "CloudDissipation",
+      "line": 11,
+      "kind": "definition",
+      "source": "lean/src/CloudDissipation.lean",
+      "type_line": 3443
+    },
+    "P23081.V3.cloud_budget": {
+      "module": "CloudDissipation",
+      "line": 39,
+      "kind": "theorem",
+      "source": "lean/src/CloudDissipation.lean",
+      "type_line": 1806
+    },
+    "P23081.V3.cloud_int": {
+      "module": "CloudDissipation",
+      "line": 13,
+      "kind": "theorem",
+      "source": "lean/src/CloudDissipation.lean",
+      "type_line": 3407
+    },
+    "P23081.V3.cloud_point": {
+      "module": "CloudDissipation",
+      "line": 25,
+      "kind": "theorem",
+      "source": "lean/src/CloudDissipation.lean",
+      "type_line": 3412
+    },
+    "P23081.V3.cloud_rate": {
+      "module": "CloudDissipation",
+      "line": 32,
+      "kind": "theorem",
+      "source": "lean/src/CloudDissipation.lean",
+      "type_line": 3416
+    },
+    "P23081.V3.coldVar": {
+      "module": "MixtureV3",
+      "line": 6,
+      "kind": "definition",
+      "source": "lean/src/MixtureV3.lean",
+      "type_line": 2727
+    },
+    "P23081.V3.common_family": {
+      "module": "CloudFamily",
+      "line": 20,
+      "kind": "theorem",
+      "source": "lean/src/CloudFamily.lean",
+      "type_line": 1772
+    },
+    "P23081.V3.compact_density": {
+      "module": "InvariantLimit",
+      "line": 38,
+      "kind": "theorem",
+      "source": "lean/src/InvariantLimit.lean",
+      "type_line": 2624
+    },
+    "P23081.V3.compact_variation": {
+      "module": "VariationLimit",
+      "line": 41,
+      "kind": "theorem",
+      "source": "lean/src/VariationLimit.lean",
+      "type_line": 2633
+    },
+    "P23081.V3.continuous_cloud": {
+      "module": "ContinuousCloud",
+      "line": 35,
+      "kind": "theorem",
+      "source": "lean/src/ContinuousCloud.lean",
+      "type_line": 1802
+    },
+    "P23081.V3.controls_representatives": {
+      "module": "GasRepresentatives",
+      "line": 47,
+      "kind": "theorem",
+      "source": "lean/src/GasRepresentatives.lean",
+      "type_line": 2555
+    },
+    "P23081.V3.coupled": {
+      "module": "AngularFamily",
+      "line": 12,
+      "kind": "definition",
+      "source": "lean/src/AngularFamily.lean",
+      "type_line": 1067
+    },
+    "P23081.V3.createdOrder": {
+      "module": "PositiveTime",
+      "line": 8,
+      "kind": "definition",
+      "source": "lean/src/PositiveTime.lean",
+      "type_line": 2957
+    },
+    "P23081.V3.created_cutoff": {
+      "module": "PositiveTime",
+      "line": 17,
+      "kind": "theorem",
+      "source": "lean/src/PositiveTime.lean",
+      "type_line": 2921
+    },
+    "P23081.V3.created_gain": {
+      "module": "PositiveTime",
+      "line": 21,
+      "kind": "theorem",
+      "source": "lean/src/PositiveTime.lean",
+      "type_line": 2923
+    },
+    "P23081.V3.criticalOrder": {
+      "module": "CriticalOrders",
+      "line": 11,
+      "kind": "definition",
+      "source": "lean/src/CriticalOrders.lean",
+      "type_line": 3403
+    },
+    "P23081.V3.critical_grazing": {
+      "module": "LandauCriterion",
+      "line": 44,
+      "kind": "theorem",
+      "source": "lean/src/LandauCriterion.lean",
+      "type_line": 834
+    },
+    "P23081.V3.critical_powers": {
+      "module": "CriticalOrders",
+      "line": 39,
+      "kind": "theorem",
+      "source": "lean/src/CriticalOrders.lean",
+      "type_line": 3363
+    },
+    "P23081.V3.denominator_expansions": {
+      "module": "DenominatorExpansion",
+      "line": 63,
+      "kind": "theorem",
+      "source": "lean/src/DenominatorExpansion.lean",
+      "type_line": 1105
+    },
+    "P23081.V3.dilate_energy": {
+      "module": "EnergyUnits",
+      "line": 20,
+      "kind": "theorem",
+      "source": "lean/src/EnergyUnits.lean",
+      "type_line": 2946
+    },
+    "P23081.V3.dilate_moment": {
+      "module": "EnergyUnits",
+      "line": 27,
+      "kind": "theorem",
+      "source": "lean/src/EnergyUnits.lean",
+      "type_line": 2950
+    },
+    "P23081.V3.dilate_product": {
+      "module": "EnergyUnits",
+      "line": 42,
+      "kind": "theorem",
+      "source": "lean/src/EnergyUnits.lean",
+      "type_line": 2954
+    },
+    "P23081.V3.diss": {
+      "module": "GasV3",
+      "line": 39,
+      "kind": "definition",
+      "source": "lean/src/GasV3.lean",
+      "type_line": 634
+    },
+    "P23081.V3.diss_congr_ae": {
+      "module": "RepresentativeCosts",
+      "line": 15,
+      "kind": "theorem",
+      "source": "lean/src/RepresentativeCosts.lean",
+      "type_line": 2543
+    },
+    "P23081.V3.diss_folding": {
+      "module": "FoldDissipation",
+      "line": 29,
+      "kind": "theorem",
+      "source": "lean/src/FoldDissipation.lean",
+      "type_line": 1323
+    },
+    "P23081.V3.drawEx": {
+      "module": "DrawData",
+      "line": 14,
+      "kind": "definition",
+      "source": "lean/src/DrawData.lean",
+      "type_line": 2500
+    },
+    "P23081.V3.energyCeiling": {
+      "module": "EnergySup",
+      "line": 11,
+      "kind": "definition",
+      "source": "lean/src/EnergySup.lean",
+      "type_line": 1740
+    },
+    "P23081.V3.energySup": {
+      "module": "EnergySup",
+      "line": 8,
+      "kind": "definition",
+      "source": "lean/src/EnergySup.lean",
+      "type_line": 1743
+    },
+    "P23081.V3.entropy": {
+      "module": "GasV3",
+      "line": 13,
+      "kind": "definition",
+      "source": "lean/src/GasV3.lean",
+      "type_line": 630
+    },
+    "P23081.V3.entropy_congr_ae": {
+      "module": "RepresentativeCosts",
+      "line": 43,
+      "kind": "theorem",
+      "source": "lean/src/RepresentativeCosts.lean",
+      "type_line": 2546
+    },
+    "P23081.V3.exact_moments": {
+      "module": "MomentClassification",
+      "line": 19,
+      "kind": "theorem",
+      "source": "lean/src/MomentClassification.lean",
+      "type_line": 1450
+    },
+    "P23081.V3.expGas": {
+      "module": "GasV3",
+      "line": 30,
+      "kind": "definition",
+      "source": "lean/src/GasV3.lean",
+      "type_line": 803
+    },
+    "P23081.V3.first_variations": {
+      "module": "MainVariations",
+      "line": 54,
+      "kind": "theorem",
+      "source": "lean/src/MainVariations.lean",
+      "type_line": 1112
+    },
+    "P23081.V3.foldB": {
+      "module": "OrbitBound",
+      "line": 33,
+      "kind": "definition",
+      "source": "lean/src/OrbitBound.lean",
+      "type_line": 770
+    },
+    "P23081.V3.foldDensity": {
+      "module": "FoldMoment",
+      "line": 9,
+      "kind": "definition",
+      "source": "lean/src/FoldMoment.lean",
+      "type_line": 3227
+    },
+    "P23081.V3.fold_angular": {
+      "module": "AngularFolding",
+      "line": 24,
+      "kind": "theorem",
+      "source": "lean/src/AngularFolding.lean",
+      "type_line": 3206
+    },
+    "P23081.V3.fromPolar_eq": {
+      "module": "PrintedFloor",
+      "line": 39,
+      "kind": "theorem",
+      "source": "lean/src/PrintedFloor.lean",
+      "type_line": 976
+    },
+    "P23081.V3.fromPolar_meas": {
+      "module": "PrintedFloor",
+      "line": 35,
+      "kind": "theorem",
+      "source": "lean/src/PrintedFloor.lean",
+      "type_line": 973
+    },
+    "P23081.V3.full_moment": {
+      "module": "FoldMoment",
+      "line": 22,
+      "kind": "theorem",
+      "source": "lean/src/FoldMoment.lean",
+      "type_line": 3200
+    },
+    "P23081.V3.gain": {
+      "module": "AngularV3",
+      "line": 10,
+      "kind": "definition",
+      "source": "lean/src/AngularV3.lean",
+      "type_line": 800
+    },
+    "P23081.V3.gas_iff_original": {
+      "module": "GasEquiv",
+      "line": 15,
+      "kind": "theorem",
+      "source": "lean/src/GasEquiv.lean",
+      "type_line": 2529
+    },
+    "P23081.V3.gaussian_exponent_identity": {
+      "module": "StrongOrder",
+      "line": 26,
+      "kind": "theorem",
+      "source": "lean/src/StrongOrder.lean",
+      "type_line": 2597
+    },
+    "P23081.V3.gaussian_gain": {
+      "module": "ThresholdV3",
+      "line": 97,
+      "kind": "theorem",
+      "source": "lean/src/ThresholdV3.lean",
+      "type_line": 792
+    },
+    "P23081.V3.generator": {
+      "module": "LandauForm",
+      "line": 18,
+      "kind": "definition",
+      "source": "lean/src/LandauForm.lean",
+      "type_line": 886
+    },
+    "P23081.V3.grazingD": {
+      "module": "UniformGrazing",
+      "line": 33,
+      "kind": "definition",
+      "source": "lean/src/UniformGrazing.lean",
+      "type_line": 892
+    },
+    "P23081.V3.grazingLaw": {
+      "module": "GrazingLaw",
+      "line": 9,
+      "kind": "definition",
+      "source": "lean/src/GrazingLaw.lean",
+      "type_line": 889
+    },
+    "P23081.V3.grazing_angular": {
+      "module": "GrazingMass",
+      "line": 41,
+      "kind": "theorem",
+      "source": "lean/src/GrazingMass.lean",
+      "type_line": 2967
+    },
+    "P23081.V3.grazing_mass": {
+      "module": "GrazingMass",
+      "line": 19,
+      "kind": "theorem",
+      "source": "lean/src/GrazingMass.lean",
+      "type_line": 853
+    },
+    "P23081.V3.inc": {
+      "module": "OrbitSum",
+      "line": 8,
+      "kind": "definition",
+      "source": "lean/src/OrbitSum.lean",
+      "type_line": 761
+    },
+    "P23081.V3.invLogMoment": {
+      "module": "InverseLogIntegral",
+      "line": 10,
+      "kind": "definition",
+      "source": "lean/src/InverseLogIntegral.lean",
+      "type_line": 2917
+    },
+    "P23081.V3.invLog_integral": {
+      "module": "InverseLogIntegral",
+      "line": 29,
+      "kind": "theorem",
+      "source": "lean/src/InverseLogIntegral.lean",
+      "type_line": 2899
+    },
+    "P23081.V3.inverseGain": {
+      "module": "CriticalOrders",
+      "line": 12,
+      "kind": "definition",
+      "source": "lean/src/CriticalOrders.lean",
+      "type_line": 3400
+    },
+    "P23081.V3.inverse_capped_three": {
+      "module": "InverseGas",
+      "line": 33,
+      "kind": "theorem",
+      "source": "lean/src/InverseGas.lean",
+      "type_line": 3384
+    },
+    "P23081.V3.inverse_exponents": {
+      "module": "CriticalOrders",
+      "line": 16,
+      "kind": "theorem",
+      "source": "lean/src/CriticalOrders.lean",
+      "type_line": 3357
+    },
+    "P23081.V3.inverse_failure": {
+      "module": "InverseGas",
+      "line": 10,
+      "kind": "theorem",
+      "source": "lean/src/InverseGas.lean",
+      "type_line": 3366
+    },
+    "P23081.V3.inverse_moment": {
+      "module": "InverseGas",
+      "line": 17,
+      "kind": "theorem",
+      "source": "lean/src/InverseGas.lean",
+      "type_line": 3370
+    },
+    "P23081.V3.inverse_strong": {
+      "module": "InverseGas",
+      "line": 25,
+      "kind": "theorem",
+      "source": "lean/src/InverseGas.lean",
+      "type_line": 3377
+    },
+    "P23081.V3.jump": {
+      "module": "GasV3",
+      "line": 33,
+      "kind": "definition",
+      "source": "lean/src/GasV3.lean",
+      "type_line": 643
+    },
+    "P23081.V3.kernel_angular": {
+      "module": "FoldMoment",
+      "line": 33,
+      "kind": "theorem",
+      "source": "lean/src/FoldMoment.lean",
+      "type_line": 3204
+    },
+    "P23081.V3.kineticExponent": {
+      "module": "CriticalOrders",
+      "line": 9,
+      "kind": "definition",
+      "source": "lean/src/CriticalOrders.lean",
+      "type_line": 3394
+    },
+    "P23081.V3.landau": {
+      "module": "LandauForm",
+      "line": 38,
+      "kind": "definition",
+      "source": "lean/src/LandauForm.lean",
+      "type_line": 896
+    },
+    "P23081.V3.landau_belts": {
+      "module": "UniformGrazing",
+      "line": 19,
+      "kind": "theorem",
+      "source": "lean/src/UniformGrazing.lean",
+      "type_line": 2991
+    },
+    "P23081.V3.landau_congr_ae": {
+      "module": "RepresentativeCosts",
+      "line": 37,
+      "kind": "theorem",
+      "source": "lean/src/RepresentativeCosts.lean",
+      "type_line": 2552
+    },
+    "P23081.V3.landau_criterion": {
+      "module": "LandauCriterion",
+      "line": 23,
+      "kind": "theorem",
+      "source": "lean/src/LandauCriterion.lean",
+      "type_line": 831
+    },
+    "P23081.V3.landau_inf": {
+      "module": "LandauValue",
+      "line": 36,
+      "kind": "theorem",
+      "source": "lean/src/LandauValue.lean",
+      "type_line": 847
+    },
+    "P23081.V3.landau_necessary": {
+      "module": "LandauControls",
+      "line": 26,
+      "kind": "theorem",
+      "source": "lean/src/LandauControls.lean",
+      "type_line": 3003
+    },
+    "P23081.V3.landau_shell": {
+      "module": "LandauShell",
+      "line": 47,
+      "kind": "theorem",
+      "source": "lean/src/LandauShell.lean",
+      "type_line": 3330
+    },
+    "P23081.V3.landau_trial": {
+      "module": "LandauTrial",
+      "line": 10,
+      "kind": "theorem",
+      "source": "lean/src/LandauTrial.lean",
+      "type_line": 2994
+    },
+    "P23081.V3.lawWeight": {
+      "module": "EnergyUnits",
+      "line": 12,
+      "kind": "definition",
+      "source": "lean/src/EnergyUnits.lean",
+      "type_line": 2963
+    },
+    "P23081.V3.lebesgue_gas": {
+      "module": "GasRepresentatives",
+      "line": 28,
+      "kind": "theorem",
+      "source": "lean/src/GasRepresentatives.lean",
+      "type_line": 2536
+    },
+    "P23081.V3.linearForm": {
+      "module": "LinearProjection",
+      "line": 27,
+      "kind": "definition",
+      "source": "lean/src/LinearProjection.lean",
+      "type_line": 1365
+    },
+    "P23081.V3.logWeight": {
+      "module": "LogProfile",
+      "line": 9,
+      "kind": "definition",
+      "source": "lean/src/LogProfile.lean",
+      "type_line": 1475
+    },
+    "P23081.V3.lowerTail": {
+      "module": "EnvelopeV3",
+      "line": 6,
+      "kind": "definition",
+      "source": "lean/src/EnvelopeV3.lean",
+      "type_line": 1747
+    },
+    "P23081.V3.massEnergy": {
+      "module": "MassEnergyProfiles",
+      "line": 11,
+      "kind": "definition",
+      "source": "lean/src/MassEnergyProfiles.lean",
+      "type_line": 1709
+    },
+    "P23081.V3.maxwell_three": {
+      "module": "SphereConvention",
+      "line": 11,
+      "kind": "theorem",
+      "source": "lean/src/SphereConvention.lean",
+      "type_line": 3195
+    },
+    "P23081.V3.model_interaction": {
+      "module": "PowerInteraction",
+      "line": 35,
+      "kind": "theorem",
+      "source": "lean/src/PowerInteraction.lean",
+      "type_line": 3352
+    },
+    "P23081.V3.moment": {
+      "module": "GasV3",
+      "line": 28,
+      "kind": "definition",
+      "source": "lean/src/GasV3.lean",
+      "type_line": 806
+    },
+    "P23081.V3.momentCost": {
+      "module": "CollisionCharge",
+      "line": 10,
+      "kind": "definition",
+      "source": "lean/src/CollisionCharge.lean",
+      "type_line": 1079
+    },
+    "P23081.V3.momentRatios": {
+      "module": "MomentClassification",
+      "line": 16,
+      "kind": "definition",
+      "source": "lean/src/MomentClassification.lean",
+      "type_line": 1481
+    },
+    "P23081.V3.moment_congr_ae": {
+      "module": "RepresentativeCosts",
+      "line": 49,
+      "kind": "theorem",
+      "source": "lean/src/RepresentativeCosts.lean",
+      "type_line": 2549
+    },
+    "P23081.V3.narrow_step_limit": {
+      "module": "WindowTransition",
+      "line": 27,
+      "kind": "theorem",
+      "source": "lean/src/WindowTransition.lean",
+      "type_line": 3024
+    },
+    "P23081.V3.nearBound": {
+      "module": "PowerAngular",
+      "line": 8,
+      "kind": "definition",
+      "source": "lean/src/PowerAngular.lean",
+      "type_line": 554
+    },
+    "P23081.V3.no_inward_both": {
+      "module": "NoInward",
+      "line": 24,
+      "kind": "theorem",
+      "source": "lean/src/NoInward.lean",
+      "type_line": 3062
+    },
+    "P23081.V3.normCost": {
+      "module": "WeightedDeviation",
+      "line": 13,
+      "kind": "definition",
+      "source": "lean/src/WeightedDeviation.lean",
+      "type_line": 3310
+    },
+    "P23081.V3.normMW": {
+      "module": "LinearTailTheorem",
+      "line": 8,
+      "kind": "definition",
+      "source": "lean/src/LinearTailTheorem.lean",
+      "type_line": 1579
+    },
+    "P23081.V3.order_decreases": {
+      "module": "CriticalOrders",
+      "line": 52,
+      "kind": "theorem",
+      "source": "lean/src/CriticalOrders.lean",
+      "type_line": 3390
+    },
+    "P23081.V3.order_tends": {
+      "module": "CriticalOrders",
+      "line": 58,
+      "kind": "theorem",
+      "source": "lean/src/CriticalOrders.lean",
+      "type_line": 3392
+    },
+    "P23081.V3.ordinary_optimum": {
+      "module": "DrawOptimizer",
+      "line": 21,
+      "kind": "theorem",
+      "source": "lean/src/DrawOptimizer.lean",
+      "type_line": 2442
+    },
+    "P23081.V3.outgoing_ae": {
+      "module": "NullCollision",
+      "line": 8,
+      "kind": "theorem",
+      "source": "lean/src/NullCollision.lean",
+      "type_line": 2539
+    },
+    "P23081.V3.paper_family": {
+      "module": "CloudFamily",
+      "line": 32,
+      "kind": "theorem",
+      "source": "lean/src/CloudFamily.lean",
+      "type_line": 1770
+    },
+    "P23081.V3.peakB": {
+      "module": "PeakLaw",
+      "line": 10,
+      "kind": "definition",
+      "source": "lean/src/PeakLaw.lean",
+      "type_line": 3085
+    },
+    "P23081.V3.peak_both": {
+      "module": "PeakRatio",
+      "line": 45,
+      "kind": "theorem",
+      "source": "lean/src/PeakRatio.lean",
+      "type_line": 3058
+    },
+    "P23081.V3.peak_exponential": {
+      "module": "PeakLimits",
+      "line": 45,
+      "kind": "theorem",
+      "source": "lean/src/PeakLimits.lean",
+      "type_line": 3082
+    },
+    "P23081.V3.peak_floor": {
+      "module": "PeakFloor",
+      "line": 47,
+      "kind": "theorem",
+      "source": "lean/src/PeakFloor.lean",
+      "type_line": 3051
+    },
+    "P23081.V3.peak_limits": {
+      "module": "PeakLimits",
+      "line": 7,
+      "kind": "theorem",
+      "source": "lean/src/PeakLimits.lean",
+      "type_line": 3073
+    },
+    "P23081.V3.peak_not_strong": {
+      "module": "PeakLimits",
+      "line": 30,
+      "kind": "theorem",
+      "source": "lean/src/PeakLimits.lean",
+      "type_line": 3079
+    },
+    "P23081.V3.peak_profiles": {
+      "module": "PeakProfiles",
+      "line": 23,
+      "kind": "theorem",
+      "source": "lean/src/PeakProfiles.lean",
+      "type_line": 3053
+    },
+    "P23081.V3.physical_matches": {
+      "module": "MassEnergyProfiles",
+      "line": 47,
+      "kind": "theorem",
+      "source": "lean/src/MassEnergyProfiles.lean",
+      "type_line": 1685
+    },
+    "P23081.V3.plusSpeed": {
+      "module": "WeightConvention",
+      "line": 31,
+      "kind": "definition",
+      "source": "lean/src/WeightConvention.lean",
+      "type_line": 2585
+    },
+    "P23081.V3.polarWeight": {
+      "module": "PolarField",
+      "line": 8,
+      "kind": "definition",
+      "source": "lean/src/PolarField.lean",
+      "type_line": 551
+    },
+    "P23081.V3.positiveRatio": {
+      "module": "AngularCriterion",
+      "line": 10,
+      "kind": "definition",
+      "source": "lean/src/AngularCriterion.lean",
+      "type_line": 683
+    },
+    "P23081.V3.product": {
+      "module": "GasV3",
+      "line": 44,
+      "kind": "definition",
+      "source": "lean/src/GasV3.lean",
+      "type_line": 597
+    },
+    "P23081.V3.quotientCost": {
+      "module": "RadialWeight",
+      "line": 8,
+      "kind": "definition",
+      "source": "lean/src/RadialWeight.lean",
+      "type_line": 715
+    },
+    "P23081.V3.radialTests": {
+      "module": "CappedTests",
+      "line": 11,
+      "kind": "definition",
+      "source": "lean/src/CappedTests.lean",
+      "type_line": 1519
+    },
+    "P23081.V3.rareShare": {
+      "module": "HeatPaths",
+      "line": 8,
+      "kind": "definition",
+      "source": "lean/src/HeatPaths.lean",
+      "type_line": 2733
+    },
+    "P23081.V3.ratio_iff": {
+      "module": "AngularCriterion",
+      "line": 13,
+      "kind": "theorem",
+      "source": "lean/src/AngularCriterion.lean",
+      "type_line": 663
+    },
+    "P23081.V3.rawA": {
+      "module": "AngularFamily",
+      "line": 13,
+      "kind": "definition",
+      "source": "lean/src/AngularFamily.lean",
+      "type_line": 1070
+    },
+    "P23081.V3.rawK": {
+      "module": "AngularFamily",
+      "line": 14,
+      "kind": "definition",
+      "source": "lean/src/AngularFamily.lean",
+      "type_line": 1073
+    },
+    "P23081.V3.rawQ": {
+      "module": "CollisionCharge",
+      "line": 14,
+      "kind": "definition",
+      "source": "lean/src/CollisionCharge.lean",
+      "type_line": 1076
+    },
+    "P23081.V3.sameOrder": {
+      "module": "KernelOrder",
+      "line": 11,
+      "kind": "definition",
+      "source": "lean/src/KernelOrder.lean",
+      "type_line": 600
+    },
+    "P23081.V3.sampleInf": {
+      "module": "DrawOptimizer",
+      "line": 11,
+      "kind": "definition",
+      "source": "lean/src/DrawOptimizer.lean",
+      "type_line": 2503
+    },
+    "P23081.V3.sampling_limits": {
+      "module": "SampleLimits",
+      "line": 12,
+      "kind": "theorem",
+      "source": "lean/src/SampleLimits.lean",
+      "type_line": 2422
+    },
+    "P23081.V3.sandwich": {
+      "module": "BareThresholds",
+      "line": 10,
+      "kind": "definition",
+      "source": "lean/src/BareThresholds.lean",
+      "type_line": 1478
+    },
+    "P23081.V3.secondMass": {
+      "module": "PowerAngular",
+      "line": 39,
+      "kind": "definition",
+      "source": "lean/src/PowerAngular.lean",
+      "type_line": 668
+    },
+    "P23081.V3.second_order": {
+      "module": "DenominatorExpansion",
+      "line": 35,
+      "kind": "theorem",
+      "source": "lean/src/DenominatorExpansion.lean",
+      "type_line": 3104
+    },
+    "P23081.V3.single_scale": {
+      "module": "AngularCriterion",
+      "line": 31,
+      "kind": "theorem",
+      "source": "lean/src/AngularCriterion.lean",
+      "type_line": 665
+    },
+    "P23081.V3.sphereLaw": {
+      "module": "MainVariations",
+      "line": 12,
+      "kind": "definition",
+      "source": "lean/src/MainVariations.lean",
+      "type_line": 1210
+    },
+    "P23081.V3.sphereQ_agrees": {
+      "module": "FormConvention",
+      "line": 41,
+      "kind": "theorem",
+      "source": "lean/src/FormConvention.lean",
+      "type_line": 1320
+    },
+    "P23081.V3.sphere_agrees": {
+      "module": "WholeComparison",
+      "line": 49,
+      "kind": "theorem",
+      "source": "lean/src/WholeComparison.lean",
+      "type_line": 3212
+    },
+    "P23081.V3.sphere_smooth": {
+      "module": "WholeComparison",
+      "line": 55,
+      "kind": "theorem",
+      "source": "lean/src/WholeComparison.lean",
+      "type_line": 3216
+    },
+    "P23081.V3.sphere_three": {
+      "module": "SphereConvention",
+      "line": 29,
+      "kind": "theorem",
+      "source": "lean/src/SphereConvention.lean",
+      "type_line": 3197
+    },
+    "P23081.V3.stateLaw": {
+      "module": "EnergyUnits",
+      "line": 10,
+      "kind": "definition",
+      "source": "lean/src/EnergyUnits.lean",
+      "type_line": 2960
+    },
+    "P23081.V3.stepLog": {
+      "module": "WindowSymbol",
+      "line": 8,
+      "kind": "definition",
+      "source": "lean/src/WindowSymbol.lean",
+      "type_line": 3044
+    },
+    "P23081.V3.strongOrder": {
+      "module": "StrongOrder",
+      "line": 8,
+      "kind": "definition",
+      "source": "lean/src/StrongOrder.lean",
+      "type_line": 2607
+    },
+    "P23081.V3.strong_order_soft": {
+      "module": "StrongOrder",
+      "line": 22,
+      "kind": "theorem",
+      "source": "lean/src/StrongOrder.lean",
+      "type_line": 2595
+    },
+    "P23081.V3.strong_order_spheres": {
+      "module": "StrongOrder",
+      "line": 28,
+      "kind": "theorem",
+      "source": "lean/src/StrongOrder.lean",
+      "type_line": 2599
+    },
+    "P23081.V3.sup_energy_fin": {
+      "module": "EnergySup",
+      "line": 29,
+      "kind": "theorem",
+      "source": "lean/src/EnergySup.lean",
+      "type_line": 1728
+    },
+    "P23081.V3.surf": {
+      "module": "OrbitSphere",
+      "line": 8,
+      "kind": "definition",
+      "source": "lean/src/OrbitSphere.lean",
+      "type_line": 764
+    },
+    "P23081.V3.surfPair": {
+      "module": "OrbitSphere",
+      "line": 10,
+      "kind": "definition",
+      "source": "lean/src/OrbitSphere.lean",
+      "type_line": 767
+    },
+    "P23081.V3.tailEnergy": {
+      "module": "EnergyV3",
+      "line": 43,
+      "kind": "definition",
+      "source": "lean/src/EnergyV3.lean",
+      "type_line": 1753
+    },
+    "P23081.V3.tailScale": {
+      "module": "EnvelopeV3",
+      "line": 7,
+      "kind": "definition",
+      "source": "lean/src/EnvelopeV3.lean",
+      "type_line": 1750
+    },
+    "P23081.V3.twoMix": {
+      "module": "TwoTemperatures",
+      "line": 16,
+      "kind": "definition",
+      "source": "lean/src/TwoTemperatures.lean",
+      "type_line": 2724
+    },
+    "P23081.V3.uniform": {
+      "module": "UniformGrazing",
+      "line": 36,
+      "kind": "theorem",
+      "source": "lean/src/UniformGrazing.lean",
+      "type_line": 821
+    },
+    "P23081.V3.uniform_boltzmann": {
+      "module": "UniformBoltzmann",
+      "line": 27,
+      "kind": "theorem",
+      "source": "lean/src/UniformBoltzmann.lean",
+      "type_line": 2974
+    },
+    "P23081.V3.uniform_lower": {
+      "module": "PrintedUniform",
+      "line": 7,
+      "kind": "theorem",
+      "source": "lean/src/PrintedUniform.lean",
+      "type_line": 810
+    },
+    "P23081.V3.uniform_ordinary": {
+      "module": "UniformSampling",
+      "line": 50,
+      "kind": "theorem",
+      "source": "lean/src/UniformSampling.lean",
+      "type_line": 2414
+    },
+    "P23081.V3.upperCost": {
+      "module": "LandauValue",
+      "line": 10,
+      "kind": "definition",
+      "source": "lean/src/LandauValue.lean",
+      "type_line": 899
+    },
+    "P23081.V3.weight_convention": {
+      "module": "WeightConvention",
+      "line": 38,
+      "kind": "theorem",
+      "source": "lean/src/WeightConvention.lean",
+      "type_line": 2558
+    },
+    "P23081.V3.weighted_cubic": {
+      "module": "WeightedCubic",
+      "line": 29,
+      "kind": "theorem",
+      "source": "lean/src/WeightedCubic.lean",
+      "type_line": 3107
+    },
+    "P23081.V3.windowB": {
+      "module": "ShrinkingLaw",
+      "line": 8,
+      "kind": "definition",
+      "source": "lean/src/ShrinkingLaw.lean",
+      "type_line": 944
+    },
+    "P23081.V3.windowWeight": {
+      "module": "WpWeight",
+      "line": 8,
+      "kind": "definition",
+      "source": "lean/src/WpWeight.lean",
+      "type_line": 950
+    },
+    "P23081.V3.witness_form": {
+      "module": "MainVariations",
+      "line": 19,
+      "kind": "theorem",
+      "source": "lean/src/MainVariations.lean",
+      "type_line": 1115
+    },
+    "P23081.V3.witness_moments": {
+      "module": "WitnessMoments",
+      "line": 17,
+      "kind": "theorem",
+      "source": "lean/src/WitnessMoments.lean",
+      "type_line": 1136
+    },
+    "P23081.V3.witness_nonzero": {
+      "module": "MainVariations",
+      "line": 14,
+      "kind": "theorem",
+      "source": "lean/src/MainVariations.lean",
+      "type_line": 1126
+    },
+    "P23081.V3.witness_sobolev": {
+      "module": "VariationRegularity",
+      "line": 32,
+      "kind": "theorem",
+      "source": "lean/src/VariationRegularity.lean",
+      "type_line": 1128
+    },
+    "P23081.V3.wpCritical": {
+      "module": "WpIndices",
+      "line": 9,
+      "kind": "definition",
+      "source": "lean/src/WpIndices.lean",
+      "type_line": 947
+    },
+    "P23081.V3.wpIndex": {
+      "module": "WpIndices",
+      "line": 8,
+      "kind": "definition",
+      "source": "lean/src/WpIndices.lean",
+      "type_line": 1101
+    },
+    "P23081.algebra": {
+      "module": "Algebra",
+      "line": 5,
+      "kind": "theorem",
+      "source": "lean/src/Algebra.lean",
+      "type_line": 1266
+    },
+    "P23081.allD": {
+      "module": "InactiveSphere",
+      "line": 35,
+      "kind": "definition",
+      "source": "lean/src/InactiveSphere.lean",
+      "type_line": 1348
+    },
+    "P23081.allQ": {
+      "module": "InactiveSphere",
+      "line": 39,
+      "kind": "definition",
+      "source": "lean/src/InactiveSphere.lean",
+      "type_line": 1356
+    },
+    "P23081.angularMoment": {
+      "module": "JumpMoment",
+      "line": 6,
+      "kind": "definition",
+      "source": "lean/src/JumpMoment.lean",
+      "type_line": 1340
+    },
+    "P23081.bayes": {
+      "module": "Bayes",
+      "line": 9,
+      "kind": "definition",
+      "source": "lean/src/Bayes.lean",
+      "type_line": 2088
+    },
+    "P23081.bridgeScale": {
+      "module": "LogTest",
+      "line": 6,
+      "kind": "definition",
+      "source": "lean/src/LogTest.lean",
+      "type_line": 2167
+    },
+    "P23081.closedShell": {
+      "module": "ReviewRadial",
+      "line": 8,
+      "kind": "theorem",
+      "source": "lean/src/ReviewRadial.lean",
+      "type_line": 1244
+    },
+    "P23081.cloudCubic": {
+      "module": "InformationExpansion",
+      "line": 38,
+      "kind": "theorem",
+      "source": "lean/src/InformationExpansion.lean",
+      "type_line": 3460
+    },
+    "P23081.compared": {
+      "module": "ScoreComparison",
+      "line": 6,
+      "kind": "definition",
+      "source": "lean/src/ScoreComparison.lean",
+      "type_line": 2271
+    },
+    "P23081.countLaw": {
+      "module": "CountReference",
+      "line": 5,
+      "kind": "definition",
+      "source": "lean/src/CountReference.lean",
+      "type_line": 3516
+    },
+    "P23081.c₃": {
+      "module": "Witness",
+      "line": 39,
+      "kind": "definition",
+      "source": "lean/src/Witness.lean",
+      "type_line": 1158
+    },
+    "P23081.c₄": {
+      "module": "Witness",
+      "line": 40,
+      "kind": "definition",
+      "source": "lean/src/Witness.lean",
+      "type_line": 1161
+    },
+    "P23081.density": {
+      "module": "Polar",
+      "line": 38,
+      "kind": "definition",
+      "source": "lean/src/Polar.lean",
+      "type_line": 1207
+    },
+    "P23081.diameterPower": {
+      "module": "DiameterPower",
+      "line": 19,
+      "kind": "definition",
+      "source": "lean/src/DiameterPower.lean",
+      "type_line": 2017
+    },
+    "P23081.diameterPowerRange": {
+      "module": "DiameterPower",
+      "line": 21,
+      "kind": "theorem",
+      "source": "lean/src/DiameterPower.lean",
+      "type_line": 2010
+    },
+    "P23081.draw": {
+      "module": "UniformDraw",
+      "line": 9,
+      "kind": "definition",
+      "source": "lean/src/UniformDraw.lean",
+      "type_line": 2509
+    },
+    "P23081.drawNormalized": {
+      "module": "DrawMeasure",
+      "line": 8,
+      "kind": "definition",
+      "source": "lean/src/DrawMeasure.lean",
+      "type_line": 2514
+    },
+    "P23081.eligible": {
+      "module": "SelectionBound",
+      "line": 4,
+      "kind": "definition",
+      "source": "lean/src/SelectionBound.lean",
+      "type_line": 2518
+    },
+    "P23081.empiricalVelocity": {
+      "module": "VelocityReadout",
+      "line": 7,
+      "kind": "definition",
+      "source": "lean/src/VelocityReadout.lean",
+      "type_line": 2028
+    },
+    "P23081.energy": {
+      "module": "Nonlinear",
+      "line": 24,
+      "kind": "definition",
+      "source": "lean/src/Nonlinear.lean",
+      "type_line": 3159
+    },
+    "P23081.entropy3": {
+      "module": "Polar",
+      "line": 41,
+      "kind": "definition",
+      "source": "lean/src/Polar.lean",
+      "type_line": 1204
+    },
+    "P23081.entropyChange": {
+      "module": "WeightedSlope",
+      "line": 8,
+      "kind": "definition",
+      "source": "lean/src/WeightedSlope.lean",
+      "type_line": 3162
+    },
+    "P23081.eventTV": {
+      "module": "OrdinaryTV",
+      "line": 5,
+      "kind": "definition",
+      "source": "lean/src/OrdinaryTV.lean",
+      "type_line": 2521
+    },
+    "P23081.evolve": {
+      "module": "MeasuredFlight",
+      "line": 27,
+      "kind": "definition",
+      "source": "lean/src/MeasuredFlight.lean",
+      "type_line": 3513
+    },
+    "P23081.exceptional": {
+      "module": "Algebra",
+      "line": 39,
+      "kind": "theorem",
+      "source": "lean/src/Algebra.lean",
+      "type_line": 1269
+    },
+    "P23081.exceptionalCancellation": {
+      "module": "ForcedEntropy",
+      "line": 43,
+      "kind": "theorem",
+      "source": "lean/src/ForcedEntropy.lean",
+      "type_line": 1281
+    },
+    "P23081.fastScore": {
+      "module": "CloudScores",
+      "line": 7,
+      "kind": "definition",
+      "source": "lean/src/CloudScores.lean",
+      "type_line": 1965
+    },
+    "P23081.forcedOne": {
+      "module": "ForcedMoments",
+      "line": 24,
+      "kind": "theorem",
+      "source": "lean/src/ForcedMoments.lean",
+      "type_line": 1272
+    },
+    "P23081.forcedThree": {
+      "module": "ForcedMoments",
+      "line": 45,
+      "kind": "theorem",
+      "source": "lean/src/ForcedMoments.lean",
+      "type_line": 1277
+    },
+    "P23081.fourReadings": {
+      "module": "FourReadings",
+      "line": 32,
+      "kind": "definition",
+      "source": "lean/src/FourReadings.lean",
+      "type_line": 2031
+    },
+    "P23081.freeCloud": {
+      "module": "FreeCloud",
+      "line": 9,
+      "kind": "definition",
+      "source": "lean/src/FreeCloud.lean",
+      "type_line": 3452
+    },
+    "P23081.gasProfileExists": {
+      "module": "GasProfile",
+      "line": 18,
+      "kind": "theorem",
+      "source": "lean/src/GasProfile.lean",
+      "type_line": 1811
+    },
+    "P23081.informationRise": {
+      "module": "UniformInformation",
+      "line": 6,
+      "kind": "definition",
+      "source": "lean/src/UniformInformation.lean",
+      "type_line": 2179
+    },
+    "P23081.initialCloud": {
+      "module": "CloudScores",
+      "line": 4,
+      "kind": "definition",
+      "source": "lean/src/CloudScores.lean",
+      "type_line": 3449
+    },
+    "P23081.initialEnsemble": {
+      "module": "InitialReference",
+      "line": 44,
+      "kind": "definition",
+      "source": "lean/src/InitialReference.lean",
+      "type_line": 3510
+    },
+    "P23081.kineticCubic": {
+      "module": "InformationExpansion",
+      "line": 20,
+      "kind": "theorem",
+      "source": "lean/src/InformationExpansion.lean",
+      "type_line": 3456
+    },
+    "P23081.kineticInitial": {
+      "module": "ReviewThermal",
+      "line": 7,
+      "kind": "definition",
+      "source": "lean/src/ReviewThermal.lean",
+      "type_line": 2112
+    },
+    "P23081.kineticInitialEq": {
+      "module": "ReviewThermal",
+      "line": 19,
+      "kind": "theorem",
+      "source": "lean/src/ReviewThermal.lean",
+      "type_line": 2084
+    },
+    "P23081.mode": {
+      "module": "Invariant",
+      "line": 6,
+      "kind": "definition",
+      "source": "lean/src/Invariant.lean",
+      "type_line": 1573
+    },
+    "P23081.movie": {
+      "module": "WholeTrajectory",
+      "line": 5,
+      "kind": "definition",
+      "source": "lean/src/WholeTrajectory.lean",
+      "type_line": 2106
+    },
+    "P23081.movieSmall": {
+      "module": "WholeTrajectory",
+      "line": 43,
+      "kind": "theorem",
+      "source": "lean/src/WholeTrajectory.lean",
+      "type_line": 2064
+    },
+    "P23081.movingEntropy": {
+      "module": "GasMoving",
+      "line": 4,
+      "kind": "definition",
+      "source": "lean/src/GasMoving.lean",
+      "type_line": 1968
+    },
+    "P23081.movingSnapshotTesting": {
+      "module": "PhysicalTesting",
+      "line": 5,
+      "kind": "theorem",
+      "source": "lean/src/PhysicalTesting.lean",
+      "type_line": 2042
+    },
+    "P23081.normalCDF": {
+      "module": "GaussianTest",
+      "line": 5,
+      "kind": "definition",
+      "source": "lean/src/GaussianTest.lean",
+      "type_line": 2109
+    },
+    "P23081.observedError": {
+      "module": "ObservedLimit",
+      "line": 8,
+      "kind": "definition",
+      "source": "lean/src/ObservedLimit.lean",
+      "type_line": 2096
+    },
+    "P23081.optimalCost": {
+      "module": "ReviewBest",
+      "line": 7,
+      "kind": "definition",
+      "source": "lean/src/ReviewBest.lean",
+      "type_line": 2358
+    },
+    "P23081.ordinaryLaw": {
+      "module": "CloudSelection",
+      "line": 6,
+      "kind": "definition",
+      "source": "lean/src/CloudSelection.lean",
+      "type_line": 2506
+    },
+    "P23081.paperAllTargets": {
+      "module": "ReviewRange",
+      "line": 35,
+      "kind": "theorem",
+      "source": "lean/src/ReviewRange.lean",
+      "type_line": 1228
+    },
+    "P23081.paperCompatibility": {
+      "module": "ReviewRange",
+      "line": 15,
+      "kind": "theorem",
+      "source": "lean/src/ReviewRange.lean",
+      "type_line": 1222
+    },
+    "P23081.paperEstimate": {
+      "module": "PaperEstimate",
+      "line": 8,
+      "kind": "theorem",
+      "source": "lean/src/PaperEstimate.lean",
+      "type_line": 1300
+    },
+    "P23081.paperFailure": {
+      "module": "ReviewVariation",
+      "line": 35,
+      "kind": "theorem",
+      "source": "lean/src/ReviewVariation.lean",
+      "type_line": 1388
+    },
+    "P23081.paperJoint": {
+      "module": "Paper",
+      "line": 9,
+      "kind": "theorem",
+      "source": "lean/src/Paper.lean",
+      "type_line": 2239
+    },
+    "P23081.paperPower": {
+      "module": "ReviewVariation",
+      "line": 27,
+      "kind": "theorem",
+      "source": "lean/src/ReviewVariation.lean",
+      "type_line": 1415
+    },
+    "P23081.paperRange": {
+      "module": "ReviewRadial",
+      "line": 32,
+      "kind": "theorem",
+      "source": "lean/src/ReviewRadial.lean",
+      "type_line": 1234
+    },
+    "P23081.paperVariation": {
+      "module": "ReviewVariation",
+      "line": 7,
+      "kind": "theorem",
+      "source": "lean/src/ReviewVariation.lean",
+      "type_line": 1378
+    },
+    "P23081.physical": {
+      "module": "Algebra",
+      "line": 24,
+      "kind": "theorem",
+      "source": "lean/src/Algebra.lean",
+      "type_line": 1263
+    },
+    "P23081.pooledTuple": {
+      "module": "FewSamples",
+      "line": 4,
+      "kind": "definition",
+      "source": "lean/src/FewSamples.lean",
+      "type_line": 2410
+    },
+    "P23081.powerW": {
+      "module": "AnalyticSpan",
+      "line": 9,
+      "kind": "definition",
+      "source": "lean/src/AnalyticSpan.lean",
+      "type_line": 1417
+    },
+    "P23081.profiles": {
+      "module": "AnalyticSpan",
+      "line": 23,
+      "kind": "definition",
+      "source": "lean/src/AnalyticSpan.lean",
+      "type_line": 1703
+    },
+    "P23081.relativeMoment": {
+      "module": "JumpMoment",
+      "line": 9,
+      "kind": "definition",
+      "source": "lean/src/JumpMoment.lean",
+      "type_line": 1343
+    },
+    "P23081.represented": {
+      "module": "AnalyticSpan",
+      "line": 20,
+      "kind": "definition",
+      "source": "lean/src/AnalyticSpan.lean",
+      "type_line": 1700
+    },
+    "P23081.risks": {
+      "module": "Bayes",
+      "line": 6,
+      "kind": "definition",
+      "source": "lean/src/Bayes.lean",
+      "type_line": 2092
+    },
+    "P23081.slowScore": {
+      "module": "CloudScores",
+      "line": 6,
+      "kind": "definition",
+      "source": "lean/src/CloudScores.lean",
+      "type_line": 1962
+    },
+    "P23081.snapshotCost": {
+      "module": "ReviewDefect",
+      "line": 7,
+      "kind": "definition",
+      "source": "lean/src/ReviewDefect.lean",
+      "type_line": 2158
+    },
+    "P23081.snapshotFlow": {
+      "module": "SnapshotFlow",
+      "line": 24,
+      "kind": "definition",
+      "source": "lean/src/SnapshotFlow.lean",
+      "type_line": 2103
+    },
+    "P23081.speedReading": {
+      "module": "ScoreNoise",
+      "line": 6,
+      "kind": "definition",
+      "source": "lean/src/ScoreNoise.lean",
+      "type_line": 2279
+    },
+    "P23081.sphereD": {
+      "module": "ScatteringSphere",
+      "line": 14,
+      "kind": "definition",
+      "source": "lean/src/ScatteringSphere.lean",
+      "type_line": 3247
+    },
+    "P23081.sphereDEq": {
+      "module": "SphereForms",
+      "line": 7,
+      "kind": "theorem",
+      "source": "lean/src/SphereForms.lean",
+      "type_line": 1315
+    },
+    "P23081.sphereExceptional": {
+      "module": "SphereMain",
+      "line": 63,
+      "kind": "theorem",
+      "source": "lean/src/SphereMain.lean",
+      "type_line": 1151
+    },
+    "P23081.sphereMain": {
+      "module": "SphereMain",
+      "line": 34,
+      "kind": "theorem",
+      "source": "lean/src/SphereMain.lean",
+      "type_line": 3132
+    },
+    "P23081.spherePhysical": {
+      "module": "SphereMain",
+      "line": 56,
+      "kind": "theorem",
+      "source": "lean/src/SphereMain.lean",
+      "type_line": 1143
+    },
+    "P23081.sphereQ": {
+      "module": "ScatteringSphere",
+      "line": 16,
+      "kind": "definition",
+      "source": "lean/src/ScatteringSphere.lean",
+      "type_line": 3250
+    },
+    "P23081.sphereQEq": {
+      "module": "SphereForms",
+      "line": 22,
+      "kind": "theorem",
+      "source": "lean/src/SphereForms.lean",
+      "type_line": 1317
+    },
+    "P23081.strictSphereQ": {
+      "module": "NonradialStrict",
+      "line": 38,
+      "kind": "theorem",
+      "source": "lean/src/NonradialStrict.lean",
+      "type_line": 1312
+    },
+    "P23081.tests": {
+      "module": "Criterion",
+      "line": 10,
+      "kind": "definition",
+      "source": "lean/src/Criterion.lean",
+      "type_line": 1406
+    },
+    "P23081.trajectoryTesting": {
+      "module": "WholeTrajectory",
+      "line": 30,
+      "kind": "theorem",
+      "source": "lean/src/WholeTrajectory.lean",
+      "type_line": 2053
+    },
+    "P23081.tupleCount": {
+      "module": "TupleCount",
+      "line": 4,
+      "kind": "definition",
+      "source": "lean/src/TupleCount.lean",
+      "type_line": 2525
+    },
+    "P23081.uniformPower": {
+      "module": "UniformPower",
+      "line": 19,
+      "kind": "theorem",
+      "source": "lean/src/UniformPower.lean",
+      "type_line": 2001
+    },
+    "P23081.unorderedRisk": {
+      "module": "ReviewSampler",
+      "line": 7,
+      "kind": "definition",
+      "source": "lean/src/ReviewSampler.lean",
+      "type_line": 2364
+    },
+    "P23081.weighted3": {
+      "module": "SingleWeight",
+      "line": 6,
+      "kind": "definition",
+      "source": "lean/src/SingleWeight.lean",
+      "type_line": 1409
+    },
+    "P23081.weightedH": {
+      "module": "LogPrefactor",
+      "line": 30,
+      "kind": "definition",
+      "source": "lean/src/LogPrefactor.lean",
+      "type_line": 3165
+    },
+    "P23081.weightedIdentity": {
+      "module": "WeightedIdentity",
+      "line": 8,
+      "kind": "theorem",
+      "source": "lean/src/WeightedIdentity.lean",
+      "type_line": 3125
+    },
+    "P23081.windowAverage": {
+      "module": "ReadingsLimit",
+      "line": 4,
+      "kind": "definition",
+      "source": "lean/src/ReadingsLimit.lean",
+      "type_line": 2038
+    }
+  }
+}

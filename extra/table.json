@@ -1,0 +1,66 @@
+[
+  {
+    "label": "ArbitraryWeight",
+    "proofs": [
+      "@Alignment.entropyIdentity",
+      "@Alignment.fixedBoth"
+    ],
+    "definitions": []
+  },
+  {
+    "label": "ComparableCollisions",
+    "proofs": [
+      "@Alignment.agrees",
+      "@Alignment.compareAE",
+      "@Alignment.transferAE",
+      "@Alignment.comparableCriterion"
+    ],
+    "definitions": [
+      "@Alignment.CollisionWeight",
+      "@Alignment.asCollision",
+      "@Alignment.collisionD",
+      "@Alignment.collisionControls"
+    ]
+  },
+  {
+    "label": "FiniteWeightedSplit",
+    "proofs": [
+      "@Alignment.finiteSplit",
+      "@Alignment.compensatedForm",
+      "@Alignment.powerSplit"
+    ],
+    "definitions": []
+  },
+  {
+    "label": "InitialEntropy",
+    "proofs": [
+      "@Alignment.decayFromSublevel",
+      "@Alignment.zeroInitial"
+    ],
+    "definitions": []
+  },
+  {
+    "label": "MomentSquare",
+    "proofs": [
+      "@Alignment.segmentLog",
+      "@Alignment.shortLog",
+      "@Alignment.nearLoss",
+      "@Alignment.momentSquare",
+      "@Alignment.coversSquared",
+      "@Alignment.partData",
+      "@Alignment.apart",
+      "@Alignment.shellCost"
+    ],
+    "definitions": [
+      "@Alignment.component"
+    ]
+  },
+  {
+    "label": "AuthorAlgebra",
+    "proofs": [
+      "@Alignment.supportDefectExact",
+      "@Alignment.invariantPositivePart"
+    ],
+    "definitions": []
+  }
+]
