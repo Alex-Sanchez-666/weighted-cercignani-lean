@@ -1,5 +1,5 @@
 {
-  "zenodo_doi": "10.5281/zenodo.25298887",
+  "zenodo_doi": "10.5281/zenodo.25370100",
   "groups": [
     {
       "id": "1.1",
@@ -45,7 +45,7 @@
       "statement": "\\begin{theorem}[Strong inequality and sharp weights]\\label{sublevel-power}\nFor every real $q$, there exists a constant $c=c(d,B,H_0,q)>0$ such that\n\\[\n D_B(f)\\ge c E_q(f)\\qquad(f\\in\\mathcal F_{H_0})\n\\]\nif and only if\n\\[\n \\boxed{\\quad\\gamma+\\nu\\ge2\\qquad\\text{and}\\qquad q\\le\\gamma+\\nu-2.\\quad}\n\\]\nThe same criterion holds for kernels bounded above and below by positive multiples of $B$.\n\\end{theorem}",
       "sha256": "72efe28d70aec4b22b6e6f5b4c88ab911de58807055540a5b0c686cd2229990d",
       "zenodo": {
-        "page": 3,
+        "page": 4,
         "file": "opening.tex",
         "first": 49,
         "last": 59
@@ -88,7 +88,7 @@
       "statement": "\\begin{theorem}[Angular criterion]\\label{exact}\nUnder~\\eqref{moment-angle}, there exists $c>0$ such that $D_B(f)\\ge c E_W(f)$ for every $f\\in\\mathcal F_{H_0}$ if and only if\n\\begin{equation}\\label{optimal}\n \\liminf_{s\\to\\infty}\\frac{K(s)}{s^2}>0\n \\qquad\\text{and}\\qquad W(s)\\le C\\,\\frac{K(s)}{s^2}\\quad(s\\gg1).\n\\end{equation}\nIn particular, the first condition alone characterizes the strong inequality.\n\\end{theorem}",
       "sha256": "5d9fdd5a682007c56b653277fdee2e2dc1454de7501117348d7b8d65b8e2eba0",
       "zenodo": {
-        "page": 11,
+        "page": 13,
         "file": "endpoint.tex",
         "first": 28,
         "last": 35
@@ -120,10 +120,10 @@
       "statement": "\\begin{lemma}[Accumulation of small deflections]\\label{accumulate}\nFor $L\\ge1$ and $r\\ge4L$ there is a symmetric angular probability $p_r(k,\\dd\\sigma)$ supported on $L/r\\le\\theta\\le\\pi/2$ such that for every $Z\\in L^2(\\mathbb S^{d-1})$,\n\\[\n A(r)\\int\\dd k\\int p_r(k,\\dd\\sigma)|Z(k)-Z(\\sigma)|^2\n \\le C L^2 r^\\gamma\\iint b(\\theta)|Z(k)-Z(\\sigma)|^2\\dd k\\dd\\sigma .\n\\]\nHere the estimate itself holds for every fixed $\\gamma>-d$.\n\\end{lemma}",
       "sha256": "65546647631abcbf2f2d611728617e8598355b8aef322db3f14ffeadc794b864",
       "zenodo": {
-        "page": 12,
+        "page": 14,
         "file": "endpoint.tex",
-        "first": 66,
-        "last": 73
+        "first": 77,
+        "last": 84
       }
     },
     {
@@ -161,7 +161,7 @@
       "statement": "\\begin{theorem}[Sharp gain from an exponential moment]\\label{expo}\nLet $B=r^\\gamma b(\\theta)$ with $\\gamma>-d$ and assume~\\eqref{moment-angle}. For every profile $W$ as in Theorem~\\ref{exact},\n$D_B\\ge c E_W$ uniformly on $\\mathcal E$ for some $c>0$ if and only if\n\\[\n W(R)\\lesssim W_\\eta(R):=R^{\\gamma+\\eta-2} H_*(R^{1-\\eta/2})\n \\qquad(R\\ge1).\n\\]\nIn particular, for $0<\\nu<2$ and $\\beta(\\theta)\\asymp\\theta^{-1-\\nu}$ near zero the largest power is\n\\begin{equation}\\label{gain}\n q_\\eta=\\gamma+\\nu-2+(1-\\nu/2)\\eta .\n\\end{equation}\nFor finite angular mass the largest power is $\\gamma+\\eta-2$. For $\\beta(\\theta)\\asymp\\theta^{-1}$ near zero the optimal weight acquires an additional factor $\\log R$ if $\\eta<2$. At $\\eta=2$ the optimal weight is comparable to $R^\\gamma$ for every law satisfying~\\eqref{moment-angle}.\n\\end{theorem}",
       "sha256": "9fbccc73756f82a57cdd9801180dae9d64b5c1652279d698849b19165e1a753c",
       "zenodo": {
-        "page": 15,
+        "page": 17,
         "file": "moments.tex",
         "first": 12,
         "last": 24
@@ -203,7 +203,7 @@
       "statement": "\\begin{theorem}\\label{uniform}\nFix $\\Gamma>0$. There is $c=c(d,H_0,\\nu_0,\\Gamma)>0$ such that for all $f\\in\\mathcal F_{H_0}$, $0\\le\\gamma\\le\\Gamma$, $\\nu_0\\le\\nu\\le2$, $\\gamma+\\nu\\ge2$ and $0<\\delta\\le1$,\n\\[\n \\mathcal D(f)\\ge c E_{\\gamma+\\nu-2}(f),\\qquad\n \\mathcal D=\\begin{cases}\n D_{\\gamma,\\nu,\\delta}&\\nu<2,\\\\\n D_{L,\\gamma}&\\nu=2.\n \\end{cases}\n\\]\nFor each fixed $\\gamma>-d$ the uniform Landau inequality $D_{L,\\gamma}\\ge cE_q$ on $\\mathcal F_{H_0}$ holds exactly for $\\gamma\\ge0$ and $q\\le\\gamma$.\n\\end{theorem}",
       "sha256": "8a079caa68cbc8b5ce54ccf814de634e7ae11129a265586fd5c578187d4ca396",
       "zenodo": {
-        "page": 19,
+        "page": 21,
         "file": "grazing.tex",
         "first": 19,
         "last": 29
@@ -238,7 +238,7 @@
       "statement": "\\begin{theorem}[Shrinking angular range]\\label{wp}\nFor $B_p$ in~\\eqref{wp-kernel}, the strong inequality on $\\mathcal F_{H_0}$ holds if and only if $\\gamma\\ge h_p$. More generally, let $W$ be positive, measurable, bounded above on compact subsets of $[0,\\infty)$ and uniformly comparable on $[s,2s]$ for $s\\ge1$. Then\n\\[\n \\big[\\,\\exists c>0\\ \\forall f\\in\\mathcal F_{H_0}:\\ \n D_{B_p}(f)\\ge cE_W(f)\\,\\big]\n \\quad\\Longleftrightarrow\\quad\n \\gamma\\ge h_p\\ \\text{ and }\\ W(s)\\lesssim W_p(s)\\quad(s\\gg1).\n\\]\nAll constants may depend on the fixed kernel. No uniformity as $p$ varies is asserted.\n\\end{theorem}",
       "sha256": "1a39c53da3b2681e779eaa23bb0ba56e9926a842473ee474d68d75446e5603e6",
       "zenodo": {
-        "page": 21,
+        "page": 24,
         "file": "window.tex",
         "first": 26,
         "last": 35
@@ -280,10 +280,10 @@
       "statement": "\\begin{theorem}[Speed-dependent angular laws]\\label{coupled}\nAssume~\\eqref{floor}. Choose one row of the following table.\n\\[\n\\begin{array}{c|c|c}\n \\text{class} & \\text{angular cost }\\mathcal K & \\text{additional condition}\\\\ \\hline\n \\mathcal F_{H_0} & K_B & \\displaystyle\\liminf_{R\\to\\infty}\\mathcal K(R)/R^2>0\\\\[3pt]\n \\mathcal E\\ \\text{of Section~\\ref{moments-section}} & K_{B,\\eta} & \\text{none}\n\\end{array}\n\\]\nSuppose $A_B$ and $\\mathcal K$ are comparable on dyadic intervals. For each $W$ as in Theorem~\\ref{exact}, a uniform inequality $D_B\\ge c E_W$ holds on the chosen class if and only if the additional condition in that row holds and\n\\[\n W(R)\\lesssim \\mathcal K(R)/R^2\\qquad (R\\ge1).\n\\]\n\\end{theorem}",
       "sha256": "abb724a360bed2c851f86b5089887d2734853186b216d210c4f10d637bb65e16",
       "zenodo": {
-        "page": 24,
+        "page": 25,
         "file": "window.tex",
-        "first": 135,
-        "last": 148
+        "first": 79,
+        "last": 92
       }
     },
     {
@@ -309,10 +309,10 @@
       "statement": "\\begin{corollary}\\label{window-exp}\nFor $B_p$ and the exponential moment class, the optimal weight is comparable at infinity to $R^{\\gamma-h_{p,\\eta}}$, where\n\\[\n h_{p,\\eta}=\\min\\{2-\\eta,\\,(2-\\nu)\\max(1-\\eta/2,p)\\}.\n\\]\n\\end{corollary}",
       "sha256": "1ffb9f5c3c5c9b13419645ba977d0fd4b53b953b4056ebed8322900e780b210d",
       "zenodo": {
-        "page": 26,
+        "page": 27,
         "file": "window.tex",
-        "first": 261,
-        "last": 266
+        "first": 161,
+        "last": 166
       }
     },
     {
@@ -356,10 +356,10 @@
       "statement": "\\begin{theorem}[First variations of the two weights]\\label{main}\nLet $\\gamma>-3$ and assume~\\eqref{Jb}. For any real $\\kappa$ put $q_3=\\kappa-2$, $q_4=\\kappa$. There is a nonzero smooth radial $h$ supported on $1\\le |v|\\le2$ such that $f_\\eps=M(1+\\eps h)$ satisfies, for all sufficiently small $|\\eps|$,\n\\begin{align}\n &\\tfrac12 M\\leq f_\\eps\\leq\\tfrac32 M,\\qquad\n \\int_{\\R^3}(f_\\eps-M)(1,v,|v|^2)\\dd v=0, \\label{physical}\\\\\n &\\int_{\\R^3}(f_\\eps-M)|v|^2 w_q(|v|)\\dd v=0\n                 \\quad(q=q_3,q_4). \\label{extra}\n\\end{align}\nWith $Q_B$ defined in~\\eqref{Q}, we have $0<Q_B(h)<\\infty$ and\n\\begin{equation}\\label{asym}\n \\W_{q_i}(f_\\eps)=c_i\\eps+O(\\eps^2)\\quad(i=3,4),\\qquad\n \\D_B(f_\\eps)=\\eps^2 Q_B(h)+O(|\\eps|^3).\n\\end{equation}\nThe coefficients can be chosen as follows:\n\\[\n \\begin{array}{c|ccccc}\n \\kappa &0&1&2&3&\\text{all other values}\\\\ \\hline\n (c_3,c_4)&(1,0)&(-1,1)&(0,1)&(1,3)&(1,1)\n \\end{array}\n\\]\nWith~\\eqref{physical} alone one can take $(1,1)$ for all $\\kappa\\notin\\{0,2\\}$.\n\\end{theorem}",
       "sha256": "a6eb228615f685301bbcb56f651845ce2a75f2ade59724b5d25a1688faca2930",
       "zenodo": {
-        "page": 28,
+        "page": 29,
         "file": "weighted.tex",
-        "first": 49,
-        "last": 70
+        "first": 51,
+        "last": 72
       }
     },
     {
@@ -387,10 +387,10 @@
       "statement": "\\begin{proposition}\\label{range}\nLet $I=(a,b)$ with $0<a<b<\\infty$, and let $S$ be a finite-dimensional\nspace of smooth real functions on a neighborhood of $\\overline I$.\nLet $a_1,\\ldots,a_m$ be smooth there as well. A vector $y\\in\\R^m$ can be\nrealized as $(\\M_{a_j}(h))_{j=1}^m$ by a smooth radial $h$ supported\nin $\\overline I$ with $\\M_s(h)=0$ for every $s\\in S$ if and only if\n\\begin{equation}\\label{compat}\n \\sum_{j=1}^m z_ja_j\\in S\\ \\text{on }I\n \\quad\\Longrightarrow\\quad z\\cdot y=0 .\n\\end{equation}\nIn particular, every $y\\in\\R^m$ is attainable if and only if $a_1,\\ldots,a_m$ are linearly\nindependent modulo $S$ on $I$.\n\\end{proposition}",
       "sha256": "5e8f35e40b2d4e67389d9104359f8eb65e7e51be1fbeae4b0d06f5a6df18ebd1",
       "zenodo": {
-        "page": 29,
+        "page": 30,
         "file": "weighted.tex",
-        "first": 86,
-        "last": 98
+        "first": 88,
+        "last": 100
       }
     },
     {
@@ -422,10 +422,10 @@
       "statement": "\\begin{lemma}\\label{algebra}\nPut $x=1+r\\in(2,3)$.\n\\begin{enumerate}\n\\item Modulo $S_{\\rm phys}$, the pair $(w_{\\kappa-2},w_\\kappa)$ is linearly independent on $I$ for every $\\kappa\\in\\R\\setminus\\{0,2\\}$.\n\\item Modulo $S_\\kappa$, the pair $(w_{\\kappa-2},w_\\kappa)$ is linearly independent on $I$ for every $\\kappa\\in\\R\\setminus\\{0,1,2,3\\}$. At the four exceptional integers, the relations $\\sum_{j\\in\\{3,4\\}} z_j w_{q_j}\\in S_\\kappa$ on $I$ are generated as follows. At $\\kappa=0$ we have $w_0=1\\in S_0$. For $\\kappa=1,3$ the generators are\n\\begin{equation}\\label{rel13}\n w_1+w_{-1}=2+r^2w_{-1}\\in S_1\\quad(\\kappa=1),\\qquad\n w_3-3w_1=-2+2r^2+r^2w_1\\in S_3\\quad(\\kappa=3),\n\\end{equation}\nand the remaining relation is $w_0=1\\in S_2$ ($\\kappa=2$).\n\\end{enumerate}\n\\end{lemma}",
       "sha256": "05930090024be19661df5f6d0ef6f8e1a542cbec5b49edbd4fe99082d120db9b",
       "zenodo": {
-        "page": 30,
+        "page": 31,
         "file": "weighted.tex",
-        "first": 123,
-        "last": 134
+        "first": 125,
+        "last": 136
       }
     },
     {
@@ -460,10 +460,10 @@
       "statement": "\\begin{lemma}\\label{estimate}\nSuppose $B(u,\\sigma)=|u|^\\gamma b(\\theta)$ with $\\gamma>-3$, $b\\geq 0$ measurable, and $J_b<\\infty$ in~\\eqref{Jb}. If $h\\in C_c^\\infty(\\R^3)$ with $H=\\|h\\|_\\infty$ and $L=\\|\\nabla h\\|_\\infty$, then for $|\\eps|H\\leq 1/2$,\n\\begin{equation}\\label{bound}\n 0\\leq\\D_B(M(1+\\eps h))\n \\leq\\frac94\\eps^2 L^2 J_b\n      \\iint_{\\R^3\\times\\R^3} MM_*|u|^{\\gamma+2}\\dd v\\dd v_* < \\infty ,\n\\end{equation}\nand $\\D_B(M(1+\\eps h))=\\eps^2Q_B(h)+O(|\\eps|^3)$. Moreover, if $J_b>0$ and $h$ is not identically zero, then $0<Q_B(h)<\\infty$.\n\\end{lemma}",
       "sha256": "4291bcda0df58271b6f03e6af2247b157de40d7a91055b3f7b455d96cf60c29e",
       "zenodo": {
-        "page": 31,
+        "page": 32,
         "file": "weighted.tex",
-        "first": 186,
-        "last": 194
+        "first": 188,
+        "last": 196
       }
     },
     {
@@ -492,10 +492,10 @@
       "statement": "\\begin{proposition}\\label{criterion}\nOn a fixed open annulus $I=(a,b)$ with $0<a<b<\\infty$, the first variation\nof $\\mathcal{F}_w$ at $M$ vanishes along every smooth radial perturbation supported in\n$[a,b]$ preserving the moments $1,r^2,r^2w$ if and only if there exist real constants\n$\\alpha,\\beta,\\delta$ such that\n\\begin{equation}\\label{rational}\n (1-\\delta r^2)w(r)=\\alpha+\\beta r^2\\qquad(a<r<b).\n\\end{equation}\nWhenever~\\eqref{rational} fails on $I$, every kernel satisfying Lemma~\\ref{estimate} with $J_b>0$\nadmits a family $f_\\eps=M(1+\\eps h)$ ($\\operatorname{supp}h\\subset[a,b]$) preserving mass, momentum, energy, and the $w$-weighted energy such that\n$\\mathcal{F}_w(f_\\eps)\\geq\\eps$ and $\\D_B(f_\\eps)/\\mathcal{F}_w(f_\\eps)\\to 0$ as $\\eps\\downarrow 0$.\n\\end{proposition}",
       "sha256": "eea7b941f34efbb3af056e9806d7e585d103ede5a06fc5ce474b42f3547dded9",
       "zenodo": {
-        "page": 32,
+        "page": 33,
         "file": "weighted.tex",
-        "first": 238,
-        "last": 249
+        "first": 240,
+        "last": 251
       }
     },
     {
@@ -519,10 +519,10 @@
       "statement": "\\begin{corollary}\\label{powcor}\nFor $w_q(r)=(1+r)^q$ and every real $q\\neq 0$, condition~\\eqref{rational} fails on every annulus $0<a<b<\\infty$.\n\\end{corollary}",
       "sha256": "cab58cac51ad71bbb1db15eceea44c3c7aac3e650031dd7a17cad318bb34fa61",
       "zenodo": {
-        "page": 32,
+        "page": 33,
         "file": "weighted.tex",
-        "first": 255,
-        "last": 257
+        "first": 257,
+        "last": 259
       }
     },
     {
@@ -561,7 +561,7 @@
       "statement": "\\begin{theorem}\\label{threshold}\nFix $0<m<1<L$. Let $f=Mp$ have the mass, momentum and energy of $M$ and satisfy $m\\le p\\le L$ almost everywhere. For fixed $q,b\\in\\R$ the criterion on this class $\\mathcal C$ is\n\\[\n [\\,\\exists c>0\\ \\forall f\\in\\mathcal C:\\ \\D_B(f)\\ge c E_{W_{q,b}}(f)\\,]\n \\quad\\Longleftrightarrow\\quad\n q<\\kappa\\quad\\text{or}\\quad(q=\\kappa,\\ b\\le j).\n\\]\nHere the equivalence concerns existence of the uniform bound. It remains true under any finite collection of additional constraints $\\int(f-M)a(|v|)\\dd v=0$ for real-analytic profiles on $(0,\\infty)$ bounded near zero and of at most polynomial growth at infinity. The negative statements already hold for radial $p$ with $p-1$ smooth and compactly supported, allowing the support to vary.\n\\end{theorem}",
       "sha256": "a5002ee441614b5f83300467ddc99d38a0688aadef90501b62b3354106fadee7",
       "zenodo": {
-        "page": 33,
+        "page": 34,
         "file": "sharp.tex",
         "first": 25,
         "last": 33
@@ -592,7 +592,7 @@
       "statement": "\\begin{lemma}\\label{linear-tail}\nLet $\\Pi$ be the orthogonal projection in $L^2(M\\dd v)$ onto $\\spn\\{1,v_1,v_2,v_3,|v|^2\\}$. For $g$ in that space of square-integrable functions with $\\int MW_*g^2<\\infty$,\n\\begin{equation}\\label{gs}\n Q_B(g)\\ge c_B \\int M W_* (g-\\Pi g)^2 .\n\\end{equation}\n\\end{lemma}",
       "sha256": "e767a08020bcdc369ab77f4621207d5ca6c33750be4451f56126fd2cf4455059",
       "zenodo": {
-        "page": 34,
+        "page": 35,
         "file": "sharp.tex",
         "first": 37,
         "last": 42
@@ -627,10 +627,10 @@
       "statement": "\\begin{corollary}\\label{angular-tail}\nIn dimension three let $\\gamma>-3$ and assume only~\\eqref{moment-angle} for the folded density. Fix $L>1$. Among densities with the same mass, momentum and energy as $M$ and with $0\\le f\\le LM$, with or without the additional constraints of Theorem~\\ref{threshold}, one has $\\D_B\\ge cE_W$ uniformly for some $c>0$ if and only if\n\\[\n W(r)\\lesssim A(r) \\qquad(r\\ge1)\n\\]\nfor the profiles of Theorem~\\ref{exact}.\n\\end{corollary}",
       "sha256": "7236a00e2b7b26c48b551fdb9578af8706cf1c8f7bcde7e83a9af81489be1235",
       "zenodo": {
-        "page": 36,
+        "page": 37,
         "file": "sharp.tex",
-        "first": 129,
-        "last": 135
+        "first": 121,
+        "last": 127
       }
     },
     {
@@ -669,8 +669,8 @@
       "zenodo": {
         "page": 37,
         "file": "sharp.tex",
-        "first": 145,
-        "last": 150
+        "first": 137,
+        "last": 142
       }
     },
     {
@@ -730,10 +730,10 @@
       "statement": "\\begin{corollary}\\label{wp-energy}\nFor the nonproduct kernels~\\eqref{wp-kernel}, define $\\mathcal T_p(R)$ as in Theorem~\\ref{shell} with $B=B_p$. For every fixed $H_0,D_0>0$,\n\\[\n \\mathcal T_p(R)\\asymp\\frac{1}{1+W_p(R)}\\qquad(R\\to\\infty).\n\\]\n\\end{corollary}",
       "sha256": "9f8acf156cf08c3c245ed9bb99c139762fdd8c435ac6a256e837c5f9fb1f3e91",
       "zenodo": {
-        "page": 38,
+        "page": 39,
         "file": "closing.tex",
-        "first": 59,
-        "last": 64
+        "first": 72,
+        "last": 77
       }
     },
     {
@@ -775,10 +775,10 @@
       "statement": "\\begin{theorem}\\label{cloud}\nThere exist constants $T,c,C>0$ independent of $\\eps$ such that, for all sufficiently small $\\eps>0$, the mild solution $f_\\eps$ to the hard-sphere Boltzmann equation on $[0,T]\\times\\R^6$ satisfies\n\\begin{align}\n \\tfrac12\\eps\\leq S_a(t)&\\leq \\tfrac32\\eps\n       &&(a=a_-,a_+,\\quad 0\\leq t\\leq T),\\label{signal}\\\\\n c\\eps^2\\leq\\int_0^T\\mathcal P(t)\\dd t&\\leq C\\eps^2 .\\label{budget}\n\\end{align}\nMoreover, uniformly for $t\\in[0,T]$ and $q\\in\\{-1,1\\}$,\n\\begin{equation}\\label{moving}\n \\int_{\\R^6} w_q(|v|) f_\\eps(t,z)\\log\\frac{f_\\eps(t,z)}{F(t,z)}\\dd z\n   =\\int_{\\R^6} w_q(|v|)\\big(f_\\eps(t,z)-F(t,z)\\big)\\dd z+O(\\eps^2)\n   =\\eps+O(t\\eps+\\eps^2).\n\\end{equation}\n\\end{theorem}",
       "sha256": "33cc54aaa5f7f35b13dbfacc4c909414a73f771cbe7014f667b09eddbcc3416a",
       "zenodo": {
-        "page": 39,
+        "page": 41,
         "file": "hard-spheres.tex",
-        "first": 36,
-        "last": 49
+        "first": 38,
+        "last": 51
       }
     },
     {
@@ -812,10 +812,10 @@
       "statement": "\\begin{corollary}\\label{particles}\nThere exists an exponent $\\theta\\in(0,1]$ such that, uniformly for $t\\in[0,T]$ and small $\\eps,\\delta>0$,\n\\[\n \\mathbb E\\big|X_a(t)-S_a(t)\\big|^2 \\leq C\\|a\\|_\\infty^2\\delta^\\theta .\n\\]\nAt any prescribed time $t\\in[0,T]$, if $\\delta^\\theta=o(\\eps^2)$, both empirical readings $X_{a_-}(t)$ and $X_{a_+}(t)$ (as well as their time averages over $[0,T]$) simultaneously exceed $\\eps/4$ with probability tending to~$1$.\n\\end{corollary}",
       "sha256": "4102889b1273d09929ef5d16c5ae0142ddecd29e29afcdba9c8661820ad3588e",
       "zenodo": {
-        "page": 41,
+        "page": 42,
         "file": "hard-spheres.tex",
-        "first": 93,
-        "last": 99
+        "first": 111,
+        "last": 117
       }
     },
     {
@@ -850,10 +850,10 @@
       "statement": "\\begin{proposition}\\label{test}\nAssign the two preparations equal prior probabilities $1/2$. As $\\delta,\\eps\\downarrow 0$ with $\\eps/\\delta\\to\\tau\\in[0,\\infty]$, the minimal Bayes error probability for distinguishing $P_\\eps^\\delta(t)$ from $P_0^\\delta(t)$ at any time $t\\geq 0$ converges to\n\\[\n G\\!\\left(-\\tfrac12\\tau\\sqrt{I_h}\\right)\n\\]\n(interpreted as $0$ when $\\tau=\\infty$). Observing the entire microscopic trajectory over time yields the exact same optimal error probability.\n\\end{proposition}",
       "sha256": "dd944d85013b04b0125747554c88827e18a63ba3f7851823d0adff6131646cf5",
       "zenodo": {
-        "page": 41,
+        "page": 43,
         "file": "hard-spheres.tex",
-        "first": 120,
-        "last": 126
+        "first": 138,
+        "last": 144
       }
     },
     {
@@ -884,7 +884,7 @@
       "statement": "\\begin{theorem}\\label{defect}\nWith the exponent $\\theta\\in(0,1]$ of Corollary~\\ref{particles}, for all sufficiently small $\\delta>0$,\n\\begin{equation}\\label{bridge}\n \\sup_{0\\leq t\\leq T}\n \\left|J_\\delta(t)-J_\\delta(0)-\\int_0^t\\mathcal P(s)\\dd s\\right|\n \\leq C\\delta^\\theta(1+|\\log\\delta|),\\qquad\n J_\\delta(0)=\\frac{\\delta}{12\\sqrt\\pi}+O(\\delta^2) ,\n\\end{equation}\nwith constants uniform over the preparations in Theorem~\\ref{cloud}. In particular, at fixed small $\\eps>0$, the limiting dynamical increase in global information cost over $[0,T]$ is $\\Theta(\\eps^2)$, whereas both macroscopic speed signals $S_{a_\\pm}(t)$ remain $\\Theta(\\eps)$.\n\\end{theorem}",
       "sha256": "4a648176a8cf775661be80c73e0db4a35245c1893e4523f72aa53cead5439e99",
       "zenodo": {
-        "page": 43,
+        "page": 45,
         "file": "information.tex",
         "first": 16,
         "last": 25
@@ -915,7 +915,7 @@
       "statement": "\\begin{corollary}\\label{twoscores}\nIn the joint limit $\\delta,\\eps\\downarrow 0$ with $\\delta^\\theta(1+|\\log\\delta|)=o(\\eps^2)$, there exist constants $0<c<C$ such that with probability tending to~$1$ under $P_\\eps^\\delta$, simultaneously for $a=a_-$ and $a=a_+$,\n\\[\n c\\,X_a(T)^2\\leq J_\\delta(T)-J_\\delta(0)\\leq C\\,X_a(T)^2 ,\n\\]\nwhereas under the reference law $P_0^\\delta$ both readings satisfy $X_a(T)=o(\\eps)$ in probability.\n\\end{corollary}",
       "sha256": "61165a2ec7bdfe1089db9e50baf919f91682aa270974e28c16799ce1271a3f09",
       "zenodo": {
-        "page": 45,
+        "page": 46,
         "file": "information.tex",
         "first": 64,
         "last": 70
@@ -953,7 +953,7 @@
       "statement": "\\begin{theorem}\\label{best}\nAfter decreasing $T>0$ if necessary, let $L_\\delta=1+|\\log\\delta|$ and take $\\theta\\in(0,1]$ as in Corollary~\\ref{particles} (reducing $\\theta$ if needed). For all sufficiently small $\\eps,\\delta>0$, uniformly for $0\\leq t\\leq T$ and $1\\leq s\\leq|\\log\\delta|$, with $f_t=f_\\eps(t)$,\n\\begin{align}\n \\operatorname{KL}(g_{s,t}\\mid f_t^{\\otimes s})\n    &\\leq C\\delta^\\theta L_\\delta ,\\label{few}\\\\\n \\left|C_\\delta(t)-C_\\delta(0)-\\int_0^t\\mathcal P(r)\\dd r\\right|\n    &\\leq C\\delta^\\theta L_\\delta .\\label{many}\n\\end{align}\nFor each $t\\in[0,T]$, the infimum defining $C_\\delta(t)$ is uniquely attained (up to Lebesgue-null sets) at $g=g_{1,t}$. Moreover, at $t=0$ one has $\\operatorname{KL}(\\pi_\\delta\\mid\\operatorname{Pois}(\\delta^{-2}))=O(1)$, $\\operatorname{KL}(g_{1,0}\\mid f_0)=O(\\delta^2)$, and the exact initial correlation cost\n\\begin{equation}\\label{initC}\n C_\\delta(0)=\\frac{\\delta}{12\\sqrt\\pi}+O(\\delta^2).\n\\end{equation}\n\\end{theorem}",
       "sha256": "3207c718960c0d28135e41fed3a8560305166f5fcc451676121354206baec821",
       "zenodo": {
-        "page": 45,
+        "page": 47,
         "file": "sampling.tex",
         "first": 13,
         "last": 25
@@ -993,10 +993,10 @@
       "statement": "\\begin{corollary}\\label{ordinary}\nLet $U_{s,t}$ denote the law of an ordered uniform sample of $s$ particles drawn without replacement conditional on $N\\geq s$. In the regime of Theorem~\\ref{best}, uniformly for $0\\leq t\\leq T$ and $1\\leq s\\leq|\\log\\delta|$,\n\\[\n \\|U_{s,t}-g_{1,t}^{\\otimes s}\\|_{\\rm TV}\n \\leq C(\\delta^{\\theta/2}+s\\delta^\\theta).\n\\]\nFor the kinetic product there is also a relative entropy estimate. Put $\\xi=\\min(\\theta,1/3)$. Then\n\\[\n \\inf_g\\operatorname{KL}(U_{s,t}\\mid g^{\\otimes s})\n \\le\\operatorname{KL}(U_{s,t}\\mid f_t^{\\otimes s})\n \\le C\\delta^\\xi L_\\delta .\n\\]\nThe optimizer is the one-label marginal of this sampling protocol.\n\\end{corollary}",
       "sha256": "2b2f9859c8a3592522a0c291ef2250aecced1aeb528bfef5d2da6040946a4876",
       "zenodo": {
-        "page": 47,
+        "page": 49,
         "file": "sampling.tex",
-        "first": 105,
-        "last": 118
+        "first": 109,
+        "last": 122
       }
     },
     {
@@ -1028,7 +1028,11 @@
         "P23081.V3.plusSpeed"
       ],
       "additional_modules": [],
-      "kind": "supplement"
+      "kind": "supplement",
+      "zenodo": {
+        "passage": "§1.1",
+        "start_page": 3
+      }
     },
     {
       "id": "S02",
@@ -1052,7 +1056,11 @@
         "P23081.V3.strongOrder"
       ],
       "additional_modules": [],
-      "kind": "supplement"
+      "kind": "supplement",
+      "zenodo": {
+        "passage": "§§1.3–1.4",
+        "start_page": 4
+      }
     },
     {
       "id": "S03",
@@ -1083,7 +1091,11 @@
         "P23081.V3.HasBand"
       ],
       "additional_modules": [],
-      "kind": "supplement"
+      "kind": "supplement",
+      "zenodo": {
+        "passage": "§2",
+        "start_page": 6
+      }
     },
     {
       "id": "S04",
@@ -1115,7 +1127,11 @@
         "P23081.V3.HeatFailure"
       ],
       "additional_modules": [],
-      "kind": "supplement"
+      "kind": "supplement",
+      "zenodo": {
+        "passage": "§§3.1–3.3",
+        "start_page": 11
+      }
     },
     {
       "id": "S05",
@@ -1135,7 +1151,11 @@
         "P23081.V3.RadialFactor"
       ],
       "additional_modules": [],
-      "kind": "supplement"
+      "kind": "supplement",
+      "zenodo": {
+        "passage": "§3.4",
+        "start_page": 12
+      }
     },
     {
       "id": "S06",
@@ -1162,7 +1182,11 @@
       "additional_modules": [
         "InitialEntropy"
       ],
-      "kind": "supplement"
+      "kind": "supplement",
+      "zenodo": {
+        "passage": "§3.4",
+        "start_page": 12
+      }
     },
     {
       "id": "S07",
@@ -1192,7 +1216,11 @@
         "P23081.V3.NearLog"
       ],
       "additional_modules": [],
-      "kind": "supplement"
+      "kind": "supplement",
+      "zenodo": {
+        "passage": "§4.1",
+        "start_page": 12
+      }
     },
     {
       "id": "S08",
@@ -1215,7 +1243,11 @@
         "P23081.V3.invLogMoment"
       ],
       "additional_modules": [],
-      "kind": "supplement"
+      "kind": "supplement",
+      "zenodo": {
+        "passage": "§4.1",
+        "start_page": 12
+      }
     },
     {
       "id": "S09",
@@ -1242,7 +1274,11 @@
         "P23081.V3.lawWeight"
       ],
       "additional_modules": [],
-      "kind": "supplement"
+      "kind": "supplement",
+      "zenodo": {
+        "passage": "§5.4",
+        "start_page": 21
+      }
     },
     {
       "id": "S10",
@@ -1269,7 +1305,11 @@
         "P23081.V3.classicalField"
       ],
       "additional_modules": [],
-      "kind": "supplement"
+      "kind": "supplement",
+      "zenodo": {
+        "passage": "§6",
+        "start_page": 21
+      }
     },
     {
       "id": "S11",
@@ -1296,7 +1336,11 @@
         "P23081.V3.wpIndex"
       ],
       "additional_modules": [],
-      "kind": "supplement"
+      "kind": "supplement",
+      "zenodo": {
+        "passage": "§7",
+        "start_page": 24
+      }
     },
     {
       "id": "S12",
@@ -1323,7 +1367,11 @@
         "P23081.V3.PeakContrast"
       ],
       "additional_modules": [],
-      "kind": "supplement"
+      "kind": "supplement",
+      "zenodo": {
+        "passage": "§7, last example",
+        "start_page": 28
+      }
     },
     {
       "id": "S13",
@@ -1364,7 +1412,11 @@
         "FiniteWeightedSplit",
         "ArbitraryWeight"
       ],
-      "kind": "supplement"
+      "kind": "supplement",
+      "zenodo": {
+        "passage": "§8",
+        "start_page": 28
+      }
     },
     {
       "id": "S14",
@@ -1395,7 +1447,11 @@
         "P23081.sphereQ"
       ],
       "additional_modules": [],
-      "kind": "supplement"
+      "kind": "supplement",
+      "zenodo": {
+        "passage": "§8",
+        "start_page": 28
+      }
     },
     {
       "id": "S15",
@@ -1422,7 +1478,11 @@
         "P23081.V3.normCost"
       ],
       "additional_modules": [],
-      "kind": "supplement"
+      "kind": "supplement",
+      "zenodo": {
+        "passage": "§9",
+        "start_page": 34
+      }
     },
     {
       "id": "S16",
@@ -1448,7 +1508,11 @@
         "P23081.V3.SharpTail"
       ],
       "additional_modules": [],
-      "kind": "supplement"
+      "kind": "supplement",
+      "zenodo": {
+        "passage": "§10",
+        "start_page": 37
+      }
     },
     {
       "id": "S17",
@@ -1479,7 +1543,11 @@
         "P23081.V3.criticalOrder"
       ],
       "additional_modules": [],
-      "kind": "supplement"
+      "kind": "supplement",
+      "zenodo": {
+        "passage": "§10",
+        "start_page": 37
+      }
     },
     {
       "id": "S18",
@@ -1510,7 +1578,11 @@
         "P23081.freeCloud"
       ],
       "additional_modules": [],
-      "kind": "supplement"
+      "kind": "supplement",
+      "zenodo": {
+        "passage": "Appendix A",
+        "start_page": 40
+      }
     },
     {
       "id": "S19",
@@ -1538,7 +1610,11 @@
         "P23081.countLaw"
       ],
       "additional_modules": [],
-      "kind": "supplement"
+      "kind": "supplement",
+      "zenodo": {
+        "passage": "Appendices A–B",
+        "start_page": 40
+      }
     },
     {
       "id": "S20",
@@ -1561,7 +1637,11 @@
         "P23081.V3.OrdinaryBounds"
       ],
       "additional_modules": [],
-      "kind": "supplement"
+      "kind": "supplement",
+      "zenodo": {
+        "passage": "Appendix C",
+        "start_page": 46
+      }
     }
   ],
   "extra": {
@@ -4972,5 +5052,9 @@
       "source": "lean/src/ReadingsLimit.lean",
       "type_line": 2038
     }
-  }
+  },
+  "zenodo_pdf": "https://zenodo.org/records/25370100/files/Wang_Li_2026_Strong_Cercignani_v4.pdf",
+  "pdf_sha256": "05f4dea0cd3d0b75395721f289033fd6f24b0729f111979999293ac0c92305f0",
+  "source_sha256": "220ce4860fe76c643fb61bdc970601c20f78f49d3f4d07e5990774888903e6bd",
+  "proof_commit": "a75182a3f9d28a6876c96a6ca28631d60516dbea"
 }

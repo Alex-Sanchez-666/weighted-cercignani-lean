@@ -4,7 +4,7 @@ Formal proofs accompanying Qihang Wang and Zhiyi Li, *The strong Cercignani ineq
 
 [Zenodo v4](https://doi.org/10.5281/zenodo.25370100) · [Proofs cited in v4](https://github.com/Alex-Sanchez-666/weighted-cercignani-lean/tree/a75182a3f9d28a6876c96a6ca28631d60516dbea) · [Proof guide](Proof-Guide.md) · [Statement index](correspondence.json) · [Lean types](evidence/ReadFinal.log)
 
-The tag `cercignani-lean-r1` fixes the proofs for the published Zenodo v4 preprint. All 27 numbered statements are unchanged from v3. The guide uses the page numbers in [Zenodo v3](https://doi.org/10.5281/zenodo.25298887) and lists 20 additional groups of arguments, including the assumptions for the implications along solutions. The [v1 source tree](https://github.com/Alex-Sanchez-666/weighted-cercignani-lean/tree/zenodo-v1) remains available for [the earlier paper](https://doi.org/10.5281/zenodo.25115851).
+The tag `cercignani-lean-r1` fixes the proofs for the published Zenodo v4 preprint. The [v4 proof guide](Proof-Guide.md) links all 27 numbered results and 20 supplementary arguments to the published PDF and the Lean sources. The [v4 index](correspondence.json) also gives the TeX line ranges. The Lean namespace P23081.V3 reflects the development history. The proof sources are unchanged from the commit cited on page 50. The [v1 source tree](https://github.com/Alex-Sanchez-666/weighted-cercignani-lean/tree/zenodo-v1) remains available for [the earlier paper](https://doi.org/10.5281/zenodo.25115851).
 
 The authors used OpenAI's GPT-6.3 Astra to develop the Lean 4 formalization. The printed mathematical arguments and their correspondence to the formal statements remain the authors' responsibility.
 
