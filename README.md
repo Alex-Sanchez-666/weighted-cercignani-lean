@@ -2,9 +2,9 @@
 
 Formal proofs accompanying Qihang Wang and Zhiyi Li, *The strong Cercignani inequality for the Boltzmann equation with and without exponential moments*.
 
-[Proof guide](Proof-Guide.md) · [Statement index](correspondence.json) · [Lean types](evidence/ReadFinal.log) · [Zenodo v3](https://doi.org/10.5281/zenodo.25298887)
+[Zenodo v4](https://doi.org/10.5281/zenodo.25370100) · [Proofs cited in v4](https://github.com/Alex-Sanchez-666/weighted-cercignani-lean/tree/a75182a3f9d28a6876c96a6ca28631d60516dbea) · [Proof guide](Proof-Guide.md) · [Statement index](correspondence.json) · [Lean types](evidence/ReadFinal.log)
 
-The tag `cercignani-lean-r1` fixes the proofs for the author revision prepared for Zenodo v4. All 27 numbered statements are unchanged from v3. The guide uses the public v3 page numbers and lists 20 additional groups of arguments, including the assumptions for the implications along solutions. The [v1 source tree](https://github.com/Alex-Sanchez-666/weighted-cercignani-lean/tree/zenodo-v1) remains available for [the earlier paper](https://doi.org/10.5281/zenodo.25115851).
+The tag `cercignani-lean-r1` fixes the proofs for the published Zenodo v4 preprint. All 27 numbered statements are unchanged from v3. The guide uses the page numbers in [Zenodo v3](https://doi.org/10.5281/zenodo.25298887) and lists 20 additional groups of arguments, including the assumptions for the implications along solutions. The [v1 source tree](https://github.com/Alex-Sanchez-666/weighted-cercignani-lean/tree/zenodo-v1) remains available for [the earlier paper](https://doi.org/10.5281/zenodo.25115851).
 
 The authors used OpenAI's GPT-6.3 Astra to develop the Lean 4 formalization. The printed mathematical arguments and their correspondence to the formal statements remain the authors' responsibility.
 
