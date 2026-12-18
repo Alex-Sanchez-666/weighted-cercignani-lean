@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Check the v3 statement inventory, Lean declaration types and source links."""
+"""Check the Zenodo v4 statement inventory, Lean declaration types and source links."""
 import hashlib
 import json
 import re

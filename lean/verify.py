@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Replay the full P23081 v3 source set in a new, empty output directory."""
+"""Replay the proof sources for Zenodo v4 in a new, empty output directory."""
 import argparse
 from concurrent.futures import ThreadPoolExecutor, wait, FIRST_COMPLETED
 from datetime import datetime, timezone

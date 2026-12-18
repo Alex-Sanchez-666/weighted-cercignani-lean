@@ -17,6 +17,20 @@ for name, (module, line, kind) in locations.items():
     require(HERE/item['source']==sources/(module+'.lean'), name)
 for g, t in zip(index['groups'], table):
     require(g['label']==t['label'] and all(name in locations for name in g['entries']),g['id'])
+require(index['zenodo_doi'] == '10.5281/zenodo.25370100', 'Zenodo v4 DOI')
+claims = review.recorded(HERE/'lean/audit/claims.json')
+guide = [line for line in (HERE/'Proof-Guide.md').read_text().splitlines()
+         if line.startswith('| ') and '#page=' in line]
+require(len(claims) == 27 and len(guide) == 47, 'v4 inventory')
+for i, g in enumerate(index['groups']):
+    a = g['zenodo']
+    page = a.get('page', a.get('start_page'))
+    require(guide[i].split('|')[1].split()[-1] == g['id'] and
+            index['zenodo_pdf'] + '#page=' + str(page) + ')' in guide[i], g['id'])
+    if i < 27:
+        item = claims[i]
+        require((item['label'], item['tex'], item['source'], item['line'], item['last'], item['page']) ==
+                (g['label'], g['statement'], a['file'], a['first'], a['last'], page), g['id'])
 for name in ('README.md','Proof-Guide.md'):
     for url in re.findall(r'\]\(([^)]+)\)',(HERE/name).read_text()):
         if url.startswith('https://'):

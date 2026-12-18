@@ -734,7 +734,7 @@
     "ReviewUniform",
     "ReviewVariation"
   ],
-  "v3-foundations": [
+  "v4-foundations": [
     "AngleLawV3",
     "AngularV3",
     "DeflectionV3",
@@ -749,7 +749,7 @@
     "SampleV3",
     "ThresholdV3"
   ],
-  "v3": [
+  "v4": [
     "Accumulation",
     "ActiveJump",
     "AdaptiveBelts",

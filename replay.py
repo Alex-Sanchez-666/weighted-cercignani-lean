@@ -1,4 +1,4 @@
-"""Build the six companion modules and replay the complete P23081 collection.
+"""Build the six companion modules and replay the complete Zenodo v4 proof collection.
 
 Use a new writable directory for --output-root. Inputs are opened read-only.
 The base is the successful output directory printed by lean/verify.py.
@@ -13,7 +13,7 @@ sys.path.insert(0, str(ROOT))
 import verify, review, readback
 from verify import require, sha, stamp
 
-BASE_MANIFEST = '068b24617f2b16abd49f4b7f8ed2fa6bd5e95a94a04f651e68c28eaa7c54d9c8'
+BASE_MANIFEST = 'd29cc75c2d56d4e79038d728d1f54c9650f7f5c37ec373ff13b2dc793acc4d93'
 EXTRA_MANIFEST = '54cd04cf52439b597ed1c4eee2dc62b68d5417b367889bb2d5a205e2c3b46d51'
 REPORT = '4010d59cbec7266aefc517e59d3dc4ca582fb1ab45044a30f02da317ca0ef14f'
 EXPECTED = 'REPLAY_OK modules=1364 constants=9775 theorem_constants=7607 duplicates=13 compiler=8'
